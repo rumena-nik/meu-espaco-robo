@@ -1,0 +1,71 @@
+{
+ "fundo-5a": {
+  "titulo": "File:Shoshone Falls Idaho Thomas Moran.jpeg",
+  "artista": "Thomas Moran",
+  "data": "circa 1875date QS:P571,+1875-00-00T00:00:00Z/9,P1480,Q5727902",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Shoshone_Falls_Idaho_Thomas_Moran.jpeg"
+ },
+ "fundo-5b": {
+  "titulo": "File:Gilcrease - Shenandoah River.jpg",
+  "artista": "Thomas Moran",
+  "data": "1900date QS:P571,+1900-00-00T00:00:00Z/9",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Gilcrease_-_Shenandoah_River.jpg"
+ },
+ "capa-1a": {
+  "titulo": "File:Vincent Willem van Gogh - Cafe Terrace at Night (Yorck).jpg",
+  "artista": "Vincent van Gogh",
+  "data": "16 September 1888date QS:P571,+1888-09-16T00:00:00Z/11",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_(Yorck).jpg"
+ },
+ "peixes-2a": {
+  "titulo": "File:Claude Monet - Regattas at Argenteuil - Google Art Project.jpg",
+  "artista": "Claude Monet",
+  "data": "1872 ",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Regattas_at_Argenteuil_-_Google_Art_Project.jpg"
+ },
+ "peixes-2b": {
+  "titulo": "File:Monet - REGATES A ARGENTEUIL, 1872 vers.jpg",
+  "artista": "Claude Monet",
+  "data": "circa 1872date QS:P571,+1872-00-00T00:00:00Z/9,P1480,Q5727902",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Monet_-_REGATES_A_ARGENTEUIL,_1872_vers.jpg"
+ },
+ "doces-2a": {
+  "titulo": "File:Renoir - Still Life with Strawberries, 1914.jpg",
+  "artista": "Pierre-Auguste Renoir",
+  "data": "1914",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Renoir_-_Still_Life_with_Strawberries,_1914.jpg"
+ },
+ "doces-2b": {
+  "titulo": "File:Renoir - still-life-with-strawberries-1.jpg!PinterestLarge.jpg",
+  "artista": "Pierre-Auguste Renoir",
+  "data": "circa 1905date QS:P571,+1905-00-00T00:00:00Z/9,P1480,Q5727902",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Renoir_-_still-life-with-strawberries-1.jpg!PinterestLarge.jpg"
+ },
+ "mineiras0": {
+  "erro": "Unexpected token 'Y', \"You are ma\"... is not valid JSON",
+  "termo": "Almeida Junior Cozinha caipira"
+ },
+ "mineiras1": {
+  "erro": "Unexpected token 'Y', \"You are ma\"... is not valid JSON",
+  "termo": "Almeida Junior Caipira picando fumo"
+ },
+ "brasileiras0": {
+  "erro": "Unexpected token 'Y', \"You are ma\"... is not valid JSON",
+  "termo": "Estevao Silva natureza morta"
+ },
+ "brasileiras1": {
+  "erro": "Unexpected token 'Y', \"You are ma\"... is not valid JSON",
+  "termo": "Benedito Calixto painting beach"
+ },
+ "brasileiras2": {
+  "erro": "Unexpected token 'Y', \"You are ma\"... is not valid JSON",
+  "termo": "Antonio Parreiras painting landscape"
+ }
+}
