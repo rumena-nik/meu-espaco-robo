@@ -1,4 +1,4 @@
-name: Robô diário
+name: Lux · coleta diária
 on:
   schedule:
     - cron: '0 11 * * *' # todo dia, 8h de Brasília

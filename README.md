@@ -1,8 +1,8 @@
-# Meu Espaço · Robô de dados públicos
+# Lux · o robô de dados públicos do Meu Espaço
 
 **Criado por Nikolaya Macedo**
 
-Todo dia às 8h (horário de Brasília), este robô junta informações públicas da Região dos Lagos (RJ):
+Todo dia às 8h (horário de Brasília), o robô **Lux** junta informações públicas da Região dos Lagos (RJ):
 
 - **Preços dos encartes** de supermercados: a IA lê cada página duas vezes, e o preço só fica "verificado" quando as duas leituras batem. Página que não mudou não é lida de novo.
 - **Histórico de preços e promoções:** o que entrou no encarte e o que baixou de preço.
