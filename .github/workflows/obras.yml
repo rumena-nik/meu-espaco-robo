@@ -1,0 +1,19 @@
+name: Obras (temporário)
+on:
+  push:
+    branches: [obras-temporario]
+    paths: ['baixar.mjs']
+permissions: {}
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save --no-package-lock sharp@0.35.6 && node baixar.mjs
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fotos && git commit -qm "Obras em domínio público" && git push
