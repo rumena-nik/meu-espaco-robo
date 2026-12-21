@@ -1,0 +1,112 @@
+{
+ "versao": 1,
+ "atualizadoEm": "2026-12-21T22:06:47.368Z",
+ "encartes": {
+  "big-oferta": {
+   "fonte": "https://www.supermercadobigoferta.com/encarte.php",
+   "atualizadoEm": "2026-12-21T22:06:47.368Z",
+   "imagens": [
+    {
+     "origem": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+     "hash": "e226b8cb826a"
+    },
+    {
+     "origem": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+     "hash": "26aaa1f065e0"
+    },
+    {
+     "origem": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+     "hash": "596db48a68c3"
+    },
+    {
+     "origem": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+     "hash": "de97f9da4027"
+    }
+   ]
+  },
+  "rede-economia": {
+   "fonte": "https://www.redeconomia.com.br/encartes/",
+   "atualizadoEm": "2026-12-21T22:06:47.368Z",
+   "imagens": [
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+     "hash": "3d3adc490513"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-18-2.jpg",
+     "hash": "3a182d411c93"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/968d6c4a-e6a2-49cf-a9bc-d9f7a4a5e331.jpg",
+     "hash": "d6ca374917a4"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-02-2.jpg",
+     "hash": "85129e88c38d"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+     "hash": "fb3351c22fa2"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+     "hash": "7a3087805aaf"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+     "hash": "6ff01a32877e"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+     "hash": "0e20049e512c"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+     "hash": "08bc51f74d76"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+     "hash": "8a9b45f16542"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+     "hash": "7230dd43f97d"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+     "hash": "bbabd0b88b73"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+     "hash": "a4055e8ac43b"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+     "hash": "6bd9848260a5"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+     "hash": "fd0e0da58db1"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+     "hash": "8d5f9f35997c"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+     "hash": "e1185e32be7d"
+    },
+    {
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+     "hash": "40f8d5165222"
+    }
+   ]
+  },
+  "atacadao": {
+   "fonte": "https://www.atacadao.com.br/loja/cabo-frio",
+   "atualizadoEm": null,
+   "imagens": []
+  }
+ },
+ "itens": []
+}
