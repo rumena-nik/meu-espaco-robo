@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-21T22:46:45.125Z",
+ "atualizadoEm": "2026-12-21T23:24:29.784Z",
  "lugar": "Iguaba Grande, RJ",
  "credito": "Open-Meteo.com (CC BY 4.0)",
  "dias": [
@@ -24,7 +24,7 @@
    "chuvaPct": 57,
    "chuvaMm": 0.2,
    "ventoKmh": 19.9,
-   "uv": 9.55,
+   "uv": 9.5,
    "nascerSol": "05:01",
    "porSol": "18:33"
   },
@@ -36,7 +36,7 @@
    "chuvaPct": 4,
    "chuvaMm": 0,
    "ventoKmh": 23.1,
-   "uv": 9.65,
+   "uv": 9.6,
    "nascerSol": "05:01",
    "porSol": "18:34"
   },
@@ -48,7 +48,7 @@
    "chuvaPct": 2,
    "chuvaMm": 0,
    "ventoKmh": 23.4,
-   "uv": 9.4,
+   "uv": 9.65,
    "nascerSol": "05:02",
    "porSol": "18:34"
   },
@@ -84,7 +84,7 @@
    "chuvaPct": 10,
    "chuvaMm": 0,
    "ventoKmh": 16.7,
-   "uv": 9.4,
+   "uv": 9.45,
    "nascerSol": "05:03",
    "porSol": "18:35"
   }

@@ -1,122 +1,147 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-21T22:46:45.125Z",
+ "atualizadoEm": "2026-12-21T23:24:29.784Z",
  "encartes": {
   "big-oferta": {
    "fonte": "https://www.supermercadobigoferta.com/encarte.php",
-   "atualizadoEm": "2026-12-21T22:46:45.125Z",
+   "atualizadoEm": "2026-12-21T23:24:29.784Z",
    "imagens": [
     {
      "origem": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-     "hash": "e226b8cb826a"
+     "hash": "e226b8cb826a",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-     "hash": "26aaa1f065e0"
+     "hash": "26aaa1f065e0",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
-     "hash": "596db48a68c3"
+     "hash": "596db48a68c3",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
-     "hash": "de97f9da4027"
+     "hash": "de97f9da4027",
+     "desde": "2026-12-21"
     }
    ]
   },
   "rede-economia": {
    "fonte": "https://www.redeconomia.com.br/encartes/",
-   "atualizadoEm": "2026-12-21T22:46:45.125Z",
+   "atualizadoEm": "2026-12-21T23:24:29.784Z",
    "imagens": [
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
-     "hash": "3d3adc490513"
+     "hash": "3d3adc490513",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-18-2.jpg",
-     "hash": "3a182d411c93"
+     "hash": "3a182d411c93",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/968d6c4a-e6a2-49cf-a9bc-d9f7a4a5e331.jpg",
-     "hash": "d6ca374917a4"
+     "hash": "d6ca374917a4",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-02-2.jpg",
-     "hash": "85129e88c38d"
+     "hash": "85129e88c38d",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
-     "hash": "fb3351c22fa2"
+     "hash": "fb3351c22fa2",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
-     "hash": "7a3087805aaf"
+     "hash": "7a3087805aaf",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
-     "hash": "6ff01a32877e"
+     "hash": "6ff01a32877e",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
-     "hash": "0e20049e512c"
+     "hash": "0e20049e512c",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
-     "hash": "08bc51f74d76"
+     "hash": "08bc51f74d76",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
-     "hash": "8a9b45f16542"
+     "hash": "8a9b45f16542",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
-     "hash": "7230dd43f97d"
+     "hash": "7230dd43f97d",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
-     "hash": "bbabd0b88b73"
+     "hash": "bbabd0b88b73",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
-     "hash": "a4055e8ac43b"
+     "hash": "a4055e8ac43b",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
-     "hash": "6bd9848260a5"
+     "hash": "6bd9848260a5",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
-     "hash": "fd0e0da58db1"
+     "hash": "fd0e0da58db1",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
-     "hash": "8d5f9f35997c"
+     "hash": "8d5f9f35997c",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
-     "hash": "e1185e32be7d"
+     "hash": "e1185e32be7d",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
-     "hash": "40f8d5165222"
+     "hash": "40f8d5165222",
+     "desde": "2026-12-21"
     }
    ]
   },
   "atacadao": {
    "fonte": "https://www.atacadao.com.br/loja/cabo-frio",
-   "atualizadoEm": "2026-12-21T22:09:34.980Z",
+   "atualizadoEm": "2026-12-21T23:24:29.784Z",
    "imagens": [
     {
      "origem": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1OQTRpG9KvyiRCoFzrgGYYi0qvkVjBkME",
-     "hash": "c9cd9db7d8fa"
+     "hash": "c9cd9db7d8fa",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
-     "hash": "cbae9d1ccb7f"
+     "hash": "cbae9d1ccb7f",
+     "desde": "2026-12-21"
     },
     {
      "origem": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
-     "hash": "038fae91d18f"
+     "hash": "038fae91d18f",
+     "desde": "2026-12-21"
     }
    ]
   }
@@ -3658,6 +3683,236 @@
   },
   {
    "mercadoId": "rede-economia",
+   "nome": "Ninho GO NESTLÉ 100g",
+   "preco": 3.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Iogurte Ninho NESTLÉ 170g Sabores",
+   "preco": 4.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Iogurte Polpa NESTLÉ Ninho 540g",
+   "preco": 10.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Iogurte Zero NESTLÉ 90g Sabores",
+   "preco": 3.89,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Iogurte Grego NESTLÉ 540g Sabores",
+   "preco": 16.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Iogurte NESTLÉ 170g Sabores",
+   "preco": 3.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Iogurte Líquido NESTLÉ 1,15kg",
+   "preco": 18.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Iogurte NESTLÉ Zero 170g",
+   "preco": 4.49,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Iogurte Zero NESTLÉ 1,15kg",
+   "preco": 19.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Iogurte Polpa Zero NESTLÉ Morango 510g",
+   "preco": 12.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Iogurte Líquido Chambinho NESTLÉ 165g Morango",
+   "preco": 4.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Iogurte Polpa Chambinho NESTLÉ 510g Morango",
+   "preco": 9.98,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Petit Suisse Chambinho NESTLÉ 320g",
+   "preco": 9.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Iogurte Chamyto NESTLÉ Morango c/Cereais 130g Pote",
+   "preco": 4.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Leite Fermentado Chamyto NESTLÉ 450g Tradicional",
+   "preco": 8.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sobremesa NESTLÉ Beijinho Chandelle 90g/ Láctea Brigadeirão Chandelle 90g/Pudim Leite Condensado Calda de Caramelo 100g",
+   "preco": 3.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Chandelle NESTLÉ 180g Sabores",
+   "preco": 7.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Chandelle NESTLÉ 540g",
+   "preco": 16.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Creme de Ricota Tradicional/Light GALBANI 200g",
+   "preco": 7.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Manteiga GALBANI c/Sal ou s/Sal Pote 200g",
+   "preco": 12.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Manteiga GALBANI c/Sal ou s/Sal Tablete 200g",
+   "preco": 12.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Queijo Parmesão Ralado GALBANI 50g",
+   "preco": 6.49,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Queijo Mussarela Fatiado GALBANI 150g",
+   "preco": 9.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-06-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
    "nome": "Biscoito Wafer PIRAQUÊ 100g Sabores",
    "preco": 3.39,
    "validade": "2026-12-21",
@@ -6019,6 +6274,424 @@
    "validade": "2026-12-21",
    "conferir": false,
    "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Abacaxi Unidade",
+   "preco": 6.9,
+   "precoClube": 4.5,
+   "clube": "Aplicativo Meu Atacadão",
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1OQTRpG9KvyiRCoFzrgGYYi0qvkVjBkME",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Filé de Peito de Frango Lar Congelado Sem Osso e Sem Pele",
+   "preco": 14.99,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1OQTRpG9KvyiRCoFzrgGYYi0qvkVjBkME",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Hambúrguer Friboi Congelado Carne bovina e de Frango Caixeta com 36x56g",
+   "preco": 27.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1OQTRpG9KvyiRCoFzrgGYYi0qvkVjBkME",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Feijão Preto Kicaldo Tipo 1 Pacote com 1kg",
+   "preco": 7.89,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1OQTRpG9KvyiRCoFzrgGYYi0qvkVjBkME",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Bacalhau em Pedaço Bom Porto Congelado Dessalgado Pacote com 800g",
+   "preco": 55.9,
+   "precoClube": 47.9,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Sobrecoxa de Frango Sadia Congelada Assa Fácil Pacote com 800g",
+   "preco": 12.9,
+   "precoClube": 10.7,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Lombo Suíno Aurora Congelado Preço por quilo na peça",
+   "preco": 19.99,
+   "precoClube": 16.99,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Leite Longa Vida Capel Integral TP com 1L",
+   "preco": 4.49,
+   "precoClube": 4.09,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Milho Verde Predilecta Lata com 170g",
+   "preco": 2.99,
+   "precoClube": 2.49,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Leite Condensado Moça Semidesnatado TP com 395g",
+   "preco": 5.89,
+   "precoClube": 5.19,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Refrigerante Guaraná Antarctica Pet com 600ml",
+   "preco": 4.89,
+   "precoClube": 4.05,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Whisky Jack Daniel's Vários tipos Garrafa com 1L",
+   "preco": 149.9,
+   "precoClube": 116.9,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Sidra Cereser Tradicional Garrafa com 660ml",
+   "preco": 18.9,
+   "precoClube": 14.3,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Amaciante para Roupas Concentrado Comfort Várias fragrâncias Frasco com 500ml",
+   "preco": 9.49,
+   "precoClube": 7.79,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Desodorante Aerossol Nivea Várias fragrâncias Frasco com 200ml",
+   "preco": 13.5,
+   "precoClube": 10.4,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Papel Higiênico Bulnez Folha Dupla 30m Pacote com 12 rolos",
+   "preco": 15.49,
+   "precoClube": 13.49,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Ovo Branco Grande Bandeja com 20 unidades",
+   "preco": 10.9,
+   "precoClube": 9.2,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Alho a granel Quilo",
+   "preco": 18.9,
+   "precoClube": 16.9,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Batata Bolinha/Cebola para Conserva Quilo/Saco com 1kg",
+   "preco": 5.99,
+   "precoClube": 4.49,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Uva Passa Escura Pote com 200g",
+   "preco": 7.99,
+   "precoClube": 6.29,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Tâmara com caroço Bandeja com 200g",
+   "preco": 7.9,
+   "precoClube": 6.2,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Ameixa Seca Sem caroço Pote com 200g",
+   "preco": 11.9,
+   "precoClube": 9.8,
+   "clube": "Cartão Atacadão",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1iWJOPCNl8fjXOqoooPdtfWkKRKRjHdeg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Lombo Suíno Aurora Congelado",
+   "preco": 18.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Pernil Temperado com Osso Aurora Congelado",
+   "preco": 27.98,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Pernil Suíno com Osso Aurora Congelado",
+   "preco": 19.98,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Ave Cappone Nobre Congelada Temperada",
+   "preco": 14.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Pernil Sem Osso Aurora Congelado Temperado",
+   "preco": 35.98,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Lombo Suíno Temperado Aurora Congelado",
+   "preco": 37.98,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Blesser Aurora Congelado Temperado",
+   "preco": 24.98,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Tender Aurora Resfriado",
+   "preco": 67.98,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Pernil Sem Osso Nobre Congelado Temperado",
+   "preco": 35.98,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Tender Bolinha Nobre",
+   "preco": 51.98,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Ave Temperada Blesser Aurora Congelada Ao Vinho",
+   "preco": 51.99,
+   "validade": "2026-12-24",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Alcatra Suína Temperada Aurora Congelada",
+   "preco": 51.99,
+   "validade": "2026-12-24",
+   "conferir": true,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Ave Temperada Blesser Aurora Congelada Temperom Caseiro",
+   "preco": 27.98,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Filé Mignon Suíno Temperado Aurora Congelado",
+   "preco": 51.98,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Blesser Aurora Congelado Assa Fácil",
+   "preco": 34.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Copa Lombo Recheada Aurora Congelada",
+   "preco": 64.98,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Z-apORxhDeWnFTO9Ytv5VjSi9vr481gg",
    "vistoEm": "2026-12-21",
    "desde": "2026-12-21"
   }

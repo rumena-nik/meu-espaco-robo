@@ -3869,5 +3869,289 @@
    }
   ],
   "vistaEm": "2026-12-21"
+ },
+ "c9cd9db7d8fa": {
+  "lidaEm": "2026-12-21",
+  "itens": [
+   {
+    "nome": "Abacaxi Unidade",
+    "preco": 6.9,
+    "precoClube": 4.5,
+    "clube": "Aplicativo Meu Atacadão",
+    "validade": "2026-12-21",
+    "conferir": false
+   },
+   {
+    "nome": "Filé de Peito de Frango Lar Congelado Sem Osso e Sem Pele",
+    "preco": 14.99,
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Hambúrguer Friboi Congelado Carne bovina e de Frango Caixeta com 36x56g",
+    "preco": 27.99,
+    "validade": "2026-12-21",
+    "conferir": false
+   },
+   {
+    "nome": "Feijão Preto Kicaldo Tipo 1 Pacote com 1kg",
+    "preco": 7.89,
+    "validade": "2026-12-21",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-21"
+ },
+ "cbae9d1ccb7f": {
+  "lidaEm": "2026-12-21",
+  "itens": [
+   {
+    "nome": "Bacalhau em Pedaço Bom Porto Congelado Dessalgado Pacote com 800g",
+    "preco": 55.9,
+    "precoClube": 47.9,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Sobrecoxa de Frango Sadia Congelada Assa Fácil Pacote com 800g",
+    "preco": 12.9,
+    "precoClube": 10.7,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Lombo Suíno Aurora Congelado Preço por quilo na peça",
+    "preco": 19.99,
+    "precoClube": 16.99,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Leite Longa Vida Capel Integral TP com 1L",
+    "preco": 4.49,
+    "precoClube": 4.09,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Milho Verde Predilecta Lata com 170g",
+    "preco": 2.99,
+    "precoClube": 2.49,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Leite Condensado Moça Semidesnatado TP com 395g",
+    "preco": 5.89,
+    "precoClube": 5.19,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Refrigerante Guaraná Antarctica Pet com 600ml",
+    "preco": 4.89,
+    "precoClube": 4.05,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Whisky Jack Daniel's Vários tipos Garrafa com 1L",
+    "preco": 149.9,
+    "precoClube": 116.9,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Sidra Cereser Tradicional Garrafa com 660ml",
+    "preco": 18.9,
+    "precoClube": 14.3,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Amaciante para Roupas Concentrado Comfort Várias fragrâncias Frasco com 500ml",
+    "preco": 9.49,
+    "precoClube": 7.79,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Desodorante Aerossol Nivea Várias fragrâncias Frasco com 200ml",
+    "preco": 13.5,
+    "precoClube": 10.4,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Papel Higiênico Bulnez Folha Dupla 30m Pacote com 12 rolos",
+    "preco": 15.49,
+    "precoClube": 13.49,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Ovo Branco Grande Bandeja com 20 unidades",
+    "preco": 10.9,
+    "precoClube": 9.2,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Alho a granel Quilo",
+    "preco": 18.9,
+    "precoClube": 16.9,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Batata Bolinha/Cebola para Conserva Quilo/Saco com 1kg",
+    "preco": 5.99,
+    "precoClube": 4.49,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Uva Passa Escura Pote com 200g",
+    "preco": 7.99,
+    "precoClube": 6.29,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Tâmara com caroço Bandeja com 200g",
+    "preco": 7.9,
+    "precoClube": 6.2,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   },
+   {
+    "nome": "Ameixa Seca Sem caroço Pote com 200g",
+    "preco": 11.9,
+    "precoClube": 9.8,
+    "clube": "Cartão Atacadão",
+    "validade": "2026-12-21",
+    "conferir": true
+   }
+  ],
+  "vistaEm": "2026-12-21"
+ },
+ "038fae91d18f": {
+  "lidaEm": "2026-12-21",
+  "itens": [
+   {
+    "nome": "Lombo Suíno Aurora Congelado",
+    "preco": 18.99,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Pernil Temperado com Osso Aurora Congelado",
+    "preco": 27.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Pernil Suíno com Osso Aurora Congelado",
+    "preco": 19.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Ave Cappone Nobre Congelada Temperada",
+    "preco": 14.99,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Pernil Sem Osso Aurora Congelado Temperado",
+    "preco": 35.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Lombo Suíno Temperado Aurora Congelado",
+    "preco": 37.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Blesser Aurora Congelado Temperado",
+    "preco": 24.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Tender Aurora Resfriado",
+    "preco": 67.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Pernil Sem Osso Nobre Congelado Temperado",
+    "preco": 35.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Tender Bolinha Nobre",
+    "preco": 51.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Ave Temperada Blesser Aurora Congelada Ao Vinho",
+    "preco": 51.99,
+    "validade": "2026-12-24",
+    "conferir": true
+   },
+   {
+    "nome": "Alcatra Suína Temperada Aurora Congelada",
+    "preco": 51.99,
+    "validade": "2026-12-24",
+    "conferir": true
+   },
+   {
+    "nome": "Ave Temperada Blesser Aurora Congelada Temperom Caseiro",
+    "preco": 27.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Filé Mignon Suíno Temperado Aurora Congelado",
+    "preco": 51.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Blesser Aurora Congelado Assa Fácil",
+    "preco": 34.99,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Copa Lombo Recheada Aurora Congelada",
+    "preco": 64.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-21"
  }
 }

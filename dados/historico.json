@@ -1,11 +1,200 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-21T22:46:45.125Z",
+ "atualizadoEm": "2026-12-21T23:24:29.784Z",
  "inicio": {
   "big-oferta": "2026-12-21",
-  "rede-economia": "2026-12-21"
+  "rede-economia": "2026-12-21",
+  "atacadao": "2026-12-21"
  },
  "produtos": {
+  "atacadao|1kg com feijao kicaldo pacote preto tipo": {
+   "mercadoId": "atacadao",
+   "nome": "Feijão Preto Kicaldo Tipo 1 Pacote com 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.89
+    }
+   ]
+  },
+  "atacadao|36x56g bovina caixeta carne com congelado de frango friboi hamburguer": {
+   "mercadoId": "atacadao",
+   "nome": "Hambúrguer Friboi Congelado Carne bovina e de Frango Caixeta com 36x56g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 27.99
+    }
+   ]
+  },
+  "atacadao|abacaxi unidade": {
+   "mercadoId": "atacadao",
+   "nome": "Abacaxi Unidade",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.9,
+     "precoClube": 4.5
+    }
+   ]
+  },
+  "atacadao|assa aurora blesser congelado facil": {
+   "mercadoId": "atacadao",
+   "nome": "Blesser Aurora Congelado Assa Fácil",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 34.99
+    }
+   ]
+  },
+  "atacadao|aurora ave blesser caseiro congelada temperada temperom": {
+   "mercadoId": "atacadao",
+   "nome": "Ave Temperada Blesser Aurora Congelada Temperom Caseiro",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 27.98
+    }
+   ]
+  },
+  "atacadao|aurora blesser congelado temperado": {
+   "mercadoId": "atacadao",
+   "nome": "Blesser Aurora Congelado Temperado",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 24.98
+    }
+   ]
+  },
+  "atacadao|aurora com congelado osso pernil suino": {
+   "mercadoId": "atacadao",
+   "nome": "Pernil Suíno com Osso Aurora Congelado",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.98
+    }
+   ]
+  },
+  "atacadao|aurora com congelado osso pernil temperado": {
+   "mercadoId": "atacadao",
+   "nome": "Pernil Temperado com Osso Aurora Congelado",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 27.98
+    }
+   ]
+  },
+  "atacadao|aurora congelada copa lombo recheada": {
+   "mercadoId": "atacadao",
+   "nome": "Copa Lombo Recheada Aurora Congelada",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 64.98
+    }
+   ]
+  },
+  "atacadao|aurora congelado file mignon suino temperado": {
+   "mercadoId": "atacadao",
+   "nome": "Filé Mignon Suíno Temperado Aurora Congelado",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 51.98
+    }
+   ]
+  },
+  "atacadao|aurora congelado lombo suino": {
+   "mercadoId": "atacadao",
+   "nome": "Lombo Suíno Aurora Congelado",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 18.99
+    }
+   ]
+  },
+  "atacadao|aurora congelado lombo suino temperado": {
+   "mercadoId": "atacadao",
+   "nome": "Lombo Suíno Temperado Aurora Congelado",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 37.98
+    }
+   ]
+  },
+  "atacadao|aurora congelado osso pernil sem temperado": {
+   "mercadoId": "atacadao",
+   "nome": "Pernil Sem Osso Aurora Congelado Temperado",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 35.98
+    }
+   ]
+  },
+  "atacadao|aurora resfriado tender": {
+   "mercadoId": "atacadao",
+   "nome": "Tender Aurora Resfriado",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 67.98
+    }
+   ]
+  },
+  "atacadao|ave cappone congelada nobre temperada": {
+   "mercadoId": "atacadao",
+   "nome": "Ave Cappone Nobre Congelada Temperada",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 14.99
+    }
+   ]
+  },
+  "atacadao|bolinha nobre tender": {
+   "mercadoId": "atacadao",
+   "nome": "Tender Bolinha Nobre",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 51.98
+    }
+   ]
+  },
+  "atacadao|congelado nobre osso pernil sem temperado": {
+   "mercadoId": "atacadao",
+   "nome": "Pernil Sem Osso Nobre Congelado Temperado",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 35.98
+    }
+   ]
+  },
   "big-oferta|100 1l exceto nectar tial": {
    "mercadoId": "big-oferta",
    "nome": "Néctar Tial 1L (Exceto 100%)",
