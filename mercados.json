@@ -1,0 +1,27 @@
+[
+ {
+  "id": "big-oferta",
+  "urls": [
+   "https://www.supermercadobigoferta.com/encarte.php"
+  ],
+  "incluir": "imagem_encarte/",
+  "seguir": "^$"
+ },
+ {
+  "id": "rede-economia",
+  "urls": [
+   "https://www.redeconomia.com.br/encartes/"
+  ],
+  "incluir": "wp-content/uploads/",
+  "seguir": "^$"
+ },
+ {
+  "id": "atacadao",
+  "urls": [
+   "https://www.atacadao.com.br/loja/cabo-frio"
+  ],
+  "excluir": "/(logo|icon)",
+  "seguir": "^$",
+  "incluir": "Flyer/thumbnail"
+ }
+]

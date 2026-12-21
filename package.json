@@ -1,0 +1,17 @@
+{
+  "name": "meu-espaco-robo",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test testes/*.teste.mjs",
+    "coletar": "node src/coletar.mjs",
+    "validar": "node src/validar.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.66.1",
+    "sharp": "0.35.6"
+  }
+}

@@ -1,0 +1,43 @@
+name: Robô diário
+on:
+  schedule:
+    - cron: '0 11 * * *' # todo dia, 8h de Brasília
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: robo
+  cancel-in-progress: false
+jobs:
+  coletar:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    permissions:
+      contents: write # só para gravar a pasta dados/
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Testes do robô
+        run: npm test
+      - name: Coletar
+        run: npm run coletar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Conferir os dados antes de publicar
+        run: npm run validar
+      - name: Publicar os dados
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh auth setup-git
+          git add dados
+          git diff --cached --quiet && exit 0
+          git commit -m "Dados de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          for t in 1 2 3; do git push && exit 0; sleep 10; git pull --rebase; done
+          exit 1
