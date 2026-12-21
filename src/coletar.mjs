@@ -22,7 +22,10 @@ export async function executar({ mercados, visitar, ler, tempo, pasta, agora = n
   const histAntes = await abrir('historico.json', { inicio: {}, produtos: {} })
   const statusAntes = await abrir('status.json', { fontes: {} })
   const status = { versao: 1, atualizadoEm: carimbo, dia: hoje, fontes: {} }
-  const encartes = {}, itens = []
+  const encartes = {}, itens = [], inicio = { ...histAntes.inicio }
+  // Desde quando a página está no ar: página antiga lida só hoje (cota) não é promoção nova.
+  const diaAntes = antes.atualizadoEm ? hojeBrasilia(new Date(antes.atualizadoEm)) : hoje
+  const paginaDesde = (id, hash) => { const p = antes.encartes?.[id]?.imagens.find((i) => i.hash === hash); return p ? p.desde ?? diaAntes : hoje }
   let iaParada = ler ? '' : 'sem a chave da IA'
 
   for (const m of mercados) {
@@ -34,25 +37,30 @@ export async function executar({ mercados, visitar, ler, tempo, pasta, agora = n
       s.erros.push(...erros)
       s.imagens = imagens.length
       s.ultimaColeta = carimbo
-      encartes[m.id] = { fonte: m.urls[0], atualizadoEm: carimbo, imagens: imagens.map(({ origem, hash }) => ({ origem, hash })) }
+      encartes[m.id] = { fonte: m.urls[0], atualizadoEm: carimbo, imagens: imagens.map(({ origem, hash }) => ({ origem, hash, desde: paginaDesde(m.id, hash) })) }
+      inicio[m.id] ??= hoje
       for (const img of imagens) {
-        if (leituras[img.hash]) s.reaproveitadas++
+        const velha = leituras[img.hash]
+        // Leitura fraca (vazia ou com a maioria para conferir) ganha uma segunda chance em outro dia.
+        const fraca = velha && !velha.relida && velha.lidaEm < hoje && velha.itens.filter((i) => !i.conferir).length <= velha.itens.length / 2
+        if (velha && !fraca) s.reaproveitadas++
         else {
           if (!iaParada && Date.now() - comeco > prazoMs) iaParada = 'tempo do robô acabou por hoje'
-          if (iaParada) { s.pendentes++; continue }
-          try {
-            leituras[img.hash] = { lidaEm: hoje, itens: await ler(img.mime, img.dados) }
+          if (iaParada && !velha) { s.pendentes++; continue }
+          if (!iaParada) try {
+            const itens = await ler(img.mime, img.dados), boas = (l) => l.filter((i) => !i.conferir).length
+            leituras[img.hash] = velha && boas(velha.itens) >= boas(itens) ? { ...velha, relida: true } : { lidaEm: hoje, itens, ...(velha ? { relida: true } : {}) }
             s.lidasHoje++
           } catch (e) {
-            s.pendentes++
+            if (!velha) s.pendentes++
             if (e.semCota) iaParada = msg(e)
-            else s.erros.push(msg(e))
-            continue
+            else if (!velha) s.erros.push(msg(e))
+            if (!velha) continue
           }
         }
         const l = leituras[img.hash]
         l.vistaEm = hoje
-        for (const i of l.itens) doMercado.push({ mercadoId: m.id, ...conferirValidade(i, l.lidaEm), fonte: img.origem, vistoEm: hoje })
+        for (const i of l.itens) doMercado.push({ mercadoId: m.id, ...conferirValidade(i, l.lidaEm), fonte: img.origem, vistoEm: hoje, paginaDesde: paginaDesde(m.id, img.hash) })
       }
       completo = !erros.length && !s.pendentes
     } catch (e) { s.erros.push(msg(e)) }
@@ -71,8 +79,6 @@ export async function executar({ mercados, visitar, ler, tempo, pasta, agora = n
 
   const prontos = marcarDesde(marcarMudancas(semRepetir(itens), histAntes.produtos, hoje), antes.itens ?? [], hoje)
   for (const i of prontos) status.fontes[i.mercadoId].itens++
-  const inicio = { ...histAntes.inicio }
-  for (const i of prontos) inicio[i.mercadoId] ??= hoje
   const produtos = atualizarHistorico(histAntes.produtos, prontos, hoje)
 
   try {

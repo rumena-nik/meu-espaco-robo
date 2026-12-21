@@ -135,9 +135,9 @@ export function atualizarHistorico(historico, itens, hoje) {
 /** Desde quando este produto está com este preço neste mercado. */
 export function marcarDesde(itens, anteriores, hoje) {
   const antes = new Map(anteriores.map((i) => [chaveProduto(i.mercadoId, i.nome), i]))
-  return itens.map((i) => {
+  return itens.map(({ paginaDesde, ...i }) => {
     const a = antes.get(chaveProduto(i.mercadoId, i.nome))
-    return { ...i, desde: a?.desde && a.preco === i.preco && (a.precoClube ?? 0) === (i.precoClube ?? 0) ? a.desde : hoje }
+    return { ...i, desde: a?.desde && a.preco === i.preco && (a.precoClube ?? 0) === (i.precoClube ?? 0) ? a.desde : paginaDesde ?? hoje }
   })
 }
 

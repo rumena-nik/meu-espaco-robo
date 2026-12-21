@@ -19,7 +19,7 @@ export function criarLeitor({ chave, hoje, buscar = fetch, esperar = dormir, pau
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'x-goog-api-key': chave },
         body: JSON.stringify({ contents: [{ parts: [{ text: prompt }, { inline_data: { mime_type: mime, data: dados } }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0 } }),
-        signal: AbortSignal.timeout(180000),
+        signal: AbortSignal.timeout(120000),
       })
     } catch { throw erro('IA sem conexão', { passageiro: true }) }
     if (!r.ok) throw erro('IA ' + r.status, { status: r.status, passageiro: r.status >= 500 })

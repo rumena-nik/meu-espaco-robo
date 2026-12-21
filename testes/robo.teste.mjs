@@ -63,6 +63,19 @@ test('cota acaba no meio: guarda o que leu e continua no dia seguinte', async ()
   assert.deepEqual(w.lidas, ['h1', 'h2'], 'depois da cota não insiste')
   s = await w.dia('2026-12-22', { a: [img('h1'), img('h2')], b: [img('h3')] }, { h2: [arroz], h3: [arroz] })
   assert.deepEqual(w.lidas, ['h2', 'h3']); assert.ok(s.fontes.a.ok)
+  assert.equal((await w.abrir('promocoes.json')).itens.length, 0, 'página antiga lida depois não é promoção nova')
+})
+
+test('leitura fraca ganha uma segunda chance, uma vez só', async () => {
+  const w = await mundo(), sites = { a: [img('h1')], b: [img('h2')] }
+  await w.dia('2026-12-21', sites, { h1: [{ ...cafe(20), conferir: true }], h2: [arroz] })
+  await w.dia('2026-12-22', sites, { h1: () => falha('caiu') })
+  assert.equal((await w.abrir('precos.json')).itens.length, 2, 'se a releitura falha, fica a antiga')
+  await w.dia('2026-12-23', sites, { h1: [cafe(20)] })
+  assert.deepEqual(w.lidas, ['h1'])
+  assert.ok((await w.abrir('precos.json')).itens.every((i) => !i.conferir))
+  await w.dia('2026-12-24', sites, {})
+  assert.deepEqual(w.lidas, [])
 })
 
 test('encarte trocado no mesmo endereço substitui o antigo', async () => {
