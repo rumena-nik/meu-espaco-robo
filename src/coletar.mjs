@@ -3,7 +3,7 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { criarLeitor } from './ia.mjs'
 import { buscarTempo } from './tempo.mjs'
-import { acharPromocoes, aindaVale, atualizarHistorico, conferirValidade, hojeBrasilia, marcarDesde, marcarMudancas, semRepetir, somarDias } from './regras.mjs'
+import { acharPromocoes, aindaVale, atualizarHistorico, conferirValidade, corrigirMesErrado, hojeBrasilia, marcarDesde, marcarMudancas, semRepetir, somarDias } from './regras.mjs'
 
 const msg = (e) => String(e?.message ?? e).split('\n')[0].slice(0, 160)
 
@@ -65,7 +65,7 @@ export async function executar({ mercados, visitar, ler, tempo, pasta, agora = n
       completo = !erros.length && !s.pendentes
     } catch (e) { s.erros.push(msg(e)) }
     if (s.pendentes && iaParada) s.erros.push(iaParada)
-    const novos = semRepetir(doMercado.filter((i) => aindaVale(i, hoje)))
+    const novos = semRepetir(corrigirMesErrado(doMercado, hoje).filter((i) => aindaVale(i, hoje)))
     // Se algo faltou, os preços bons de antes continuam, enquanto estiverem na validade.
     let guardados = []
     if (!completo) {

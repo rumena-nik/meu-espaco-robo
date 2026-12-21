@@ -84,6 +84,17 @@ export function conferirValidade(item, dia) {
   const { validade: _, ...resto } = item
   return { ...resto, conferir: true }
 }
+/** O mercado às vezes erra o mês na data impressa (21/11 em vez de 21/12). Se a oferta parece vencida, mas outras
+ * páginas do mesmo mercado valem até o mesmo dia de outro mês, usa a data delas e deixa o preço para conferir. */
+export function corrigirMesErrado(itens, hoje) {
+  const conta = new Map()
+  for (const i of itens) if (i.validade >= hoje) conta.set(i.validade, (conta.get(i.validade) ?? 0) + 1)
+  const datas = [...conta].filter(([, n]) => n >= 10).map(([d]) => d)
+  return itens.map((i) => {
+    const certa = i.validade && i.validade < hoje && datas.find((d) => d.slice(0, 4) === i.validade.slice(0, 4) && d.slice(8) === i.validade.slice(8))
+    return certa ? { ...i, validade: certa, conferir: true } : i
+  })
+}
 /** O preço ainda vale hoje? Respeita a validade do encarte. */
 export const aindaVale = (i, hoje) => (i.validade ? i.validade >= hoje : i.vistoEm >= somarDias(hoje, -DIAS_SEM_VER))
 

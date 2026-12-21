@@ -45,6 +45,11 @@ test('oferta vence', () => {
   assert.equal(R.aindaVale(item({ vistoEm: '2026-12-18' }), H), true)
   assert.equal(R.aindaVale(item({ vistoEm: '2026-12-17' }), H), false)
 })
+test('mês errado na data impressa', () => {
+  const boas = Array.from({ length: 10 }, () => item({ validade: '2026-12-23' }))
+  const r = R.corrigirMesErrado([...boas, item({ validade: '2026-11-23' }), item({ validade: '2026-12-20' })], H)
+  assert.deepEqual(r.slice(10).map((i) => [i.validade, i.conferir]), [['2026-12-23', true], ['2026-12-20', false]])
+})
 test('repetido vira um só', () => {
   assert.equal(R.semRepetir([item(), item({ nome: 'Pilão café 500 g' })]).length, 1)
   assert.equal(R.semRepetir([item(), item({ preco: 22 })])[0].conferir, true)

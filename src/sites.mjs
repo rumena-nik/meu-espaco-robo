@@ -21,11 +21,15 @@ export async function abrirSites({ executablePath } = {}) {
         const resp = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 })
         if (resp && !resp.ok()) aviso = 'o site respondeu ' + resp.status() // há sites que respondem erro e mostram a página mesmo assim
         await page.waitForLoadState('networkidle', { timeout: 20000 }).catch(() => {})
+        // Há sites que demoram a montar os encartes: olha de novo até 5 vezes antes de desistir.
+        for (let vez = 0; vez < 5 && (vez === 0 || !achadas.size); vez++) {
+        if (vez) { await page.waitForTimeout(5000); await page.evaluate(() => scrollTo(0, 0)).catch(() => {}) }
         for (let y = 0; y < 12; y++) { await page.mouse.wheel(0, 900); await page.waitForTimeout(400) }
         await page.waitForLoadState('networkidle', { timeout: 10000 }).catch(() => {})
         for (const f of page.frames()) {
           const imgs = await f.evaluate(() => [...document.images].map((i) => ({ src: i.currentSrc || i.src, w: i.naturalWidth }))).catch(() => [])
           for (const i of imgs) if (i.src.startsWith('http') && i.w >= 300 && !/\.svg($|\?)/i.test(i.src) && incluir.test(i.src) && !excluir?.test(i.src)) achadas.add(i.src)
+        }
         }
       }
       if (!achadas.size && aviso) throw new Error(aviso)
