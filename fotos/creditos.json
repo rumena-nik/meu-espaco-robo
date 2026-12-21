@@ -1,17 +1,16 @@
 {
  "fundo-5a": {
-  "titulo": "File:Shoshone Falls Idaho Thomas Moran.jpeg",
-  "artista": "Thomas Moran",
-  "data": "circa 1875date QS:P571,+1875-00-00T00:00:00Z/9,P1480,Q5727902",
+  "titulo": "File:Joseph Mallord William Turner (1775-1851) (after) - Falls of the Rhine at Schaffhausen - 211.5 - Tabley House.jpg",
+  "artista": "J. M. W. Turner",
   "licenca": "Public domain",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Shoshone_Falls_Idaho_Thomas_Moran.jpeg"
+  "pagina": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_(1775-1851)_(after)_-_Falls_of_the_Rhine_at_Schaffhausen_-_211.5_-_Tabley_House.jpg"
  },
  "fundo-5b": {
-  "titulo": "File:Gilcrease - Shenandoah River.jpg",
-  "artista": "Thomas Moran",
-  "data": "1900date QS:P571,+1900-00-00T00:00:00Z/9",
+  "titulo": "File:1841, Turner, J.M.W., Rhine Falls of Schaffhausen.jpg",
+  "artista": "J. M. W. Turner",
+  "data": "circa 1841date QS:P571,+1841-00-00T00:00:00Z/9,P1480,Q5727902",
   "licenca": "Public domain",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Gilcrease_-_Shenandoah_River.jpg"
+  "pagina": "https://commons.wikimedia.org/wiki/File:1841,_Turner,_J.M.W.,_Rhine_Falls_of_Schaffhausen.jpg"
  },
  "capa-1a": {
   "titulo": "File:Vincent Willem van Gogh - Cafe Terrace at Night (Yorck).jpg",
@@ -67,5 +66,130 @@
  "brasileiras2": {
   "erro": "Unexpected token 'Y', \"You are ma\"... is not valid JSON",
   "termo": "Antonio Parreiras painting landscape"
+ },
+ "fundo-1a": {
+  "titulo": "File:Albert Bierstadt - Yosemite Falls (c 1863).jpg",
+  "artista": "Albert Bierstadt",
+  "data": "circa 1863date QS:P571,+1863-00-00T00:00:00Z/9,P1480,Q5727902",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_Yosemite_Falls_(c_1863).jpg"
+ },
+ "fundo-1b": {
+  "titulo": "File:Yosemite Falls, 1865-1870, by Albert Bierstadt (1830-1902) - Worcester Art Museum - IMG 7674.JPG",
+  "artista": "I took this photograph",
+  "data": "28 April 2010",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Yosemite_Falls,_1865-1870,_by_Albert_Bierstadt_(1830-1902)_-_Worcester_Art_Museum_-_IMG_7674.JPG"
+ },
+ "peixes-1a": {
+  "titulo": "File:Vincent van Gogh - Vissersboten op het strand van Les Saintes-Maries-de-la-Mer - Google Art Project.jpg",
+  "artista": "Vincent van Gogh",
+  "data": "June 1888 ",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Vissersboten_op_het_strand_van_Les_Saintes-Maries-de-la-Mer_-_Google_Art_Project.jpg"
+ },
+ "peixes-1b": {
+  "titulo": "File:WLANL - Minke Wagenaar - Vincent van Gogh 1888 Fishing boats on the beach at Les Saintes-Maries-de-la-Mer.jpg",
+  "artista": "Minke Wagenaar from Amsterdam, NL",
+  "data": "2009-06-23 08:40",
+  "licenca": "CC BY-SA 2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:WLANL_-_Minke_Wagenaar_-_Vincent_van_Gogh_1888_Fishing_boats_on_the_beach_at_Les_Saintes-Maries-de-la-Mer.jpg"
+ },
+ "carnes-1a": {
+  "titulo": "File:Rosa Bonheur - Ploughing in Nevers - Google Art Project.jpg",
+  "artista": "Rosa Bonheur",
+  "data": "1849date QS:P571,+1849-00-00T00:00:00Z/9",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Ploughing_in_Nevers_-_Google_Art_Project.jpg"
+ },
+ "carnes-1b": {
+  "titulo": "File:Musée d'Orsay - Rosa Bonheur - Labourage nivernais - 002.jpg",
+  "artista": "Rosa Bonheur",
+  "data": "1849date QS:P571,+1849-00-00T00:00:00Z/9",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%27Orsay_-_Rosa_Bonheur_-_Labourage_nivernais_-_002.jpg"
+ },
+ "carnes-2a": {
+  "titulo": "File:Aelbert Cuyp 004.jpg",
+  "artista": "Aelbert Cuyp",
+  "data": "circa 1660date QS:P571,+1660-00-00T00:00:00Z/9,P1480,Q5727902",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Aelbert_Cuyp_004.jpg"
+ },
+ "carnes-2b": {
+  "titulo": "File:Aelbert Cuyp - Cows in the Water - WGA5830.jpg",
+  "artista": "Aelbert Cuyp",
+  "data": "second half of 17th centurydate QS:P571,+1650-00-00T00:00:00Z/7",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Aelbert_Cuyp_-_Cows_in_the_Water_-_WGA5830.jpg"
+ },
+ "massas-1a": {
+  "titulo": "File:Vincent van Gogh - Wheat Field with Cypresses (National Gallery version).jpg",
+  "artista": "Vincent van Gogh",
+  "data": "September 1889 ",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Wheat_Field_with_Cypresses_(National_Gallery_version).jpg"
+ },
+ "massas-1b": {
+  "titulo": "File:Wheat-Field-with-Cypresses-(1889)-Vincent-van-Gogh-Met.jpg",
+  "artista": "Vincent van Gogh",
+  "data": "June 1889 ",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Wheat-Field-with-Cypresses-(1889)-Vincent-van-Gogh-Met.jpg"
+ },
+ "massas-2a": {
+  "titulo": "File:Vincent Van Gogh - Corn Harvest in Provence - Google Art Project.jpg",
+  "artista": "Vincent van Gogh",
+  "data": "1888date QS:P571,+1888-00-00T00:00:00Z/9",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_-_Corn_Harvest_in_Provence_-_Google_Art_Project.jpg"
+ },
+ "massas-2b": {
+  "titulo": "File:Vincent van Gogh - De oogst - Google Art Project.jpg",
+  "artista": "Vincent van Gogh",
+  "data": "1888date QS:P571,+1888-00-00T00:00:00Z/9",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_oogst_-_Google_Art_Project.jpg"
+ },
+ "mineiras-1a": {
+  "titulo": "File:Cozinha caipira.jpg",
+  "artista": "José Ferraz de Almeida Júnior",
+  "data": "1895date QS:P571,+1895-00-00T00:00:00Z/9",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cozinha_caipira.jpg"
+ },
+ "mineiras-1b": {
+  "titulo": "File:Almeida Júnior - Country Kitchen - Google Art Project.jpg",
+  "artista": "José Ferraz de Almeida Júnior",
+  "data": "1895date QS:P571,+1895-00-00T00:00:00Z/9",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_Country_Kitchen_-_Google_Art_Project.jpg"
+ },
+ "brasileiras-1a": {
+  "titulo": "File:Estêvão Silva, Natureza-Morta, Loures.jpg",
+  "artista": "Estêvão Silva",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Est%C3%AAv%C3%A3o_Silva,_Natureza-Morta,_Loures.jpg"
+ },
+ "brasileiras-1b": {
+  "titulo": "File:Estêvão Silva - Natureza-morta (MAB 07).jpg",
+  "artista": "Estêvão Silva",
+  "data": "1889date QS:P571,+1889-00-00T00:00:00Z/9",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Est%C3%AAv%C3%A3o_Silva_-_Natureza-morta_(MAB_07).jpg"
+ },
+ "brasileiras-3a": {
+  "titulo": "File:Parreiras, Antônio Diogo da Silva (Atribuído) - Paisagem.jpg",
+  "artista": "Antônio Parreiras",
+  "data": "20th centurydate QS:P571,+1950-00-00T00:00:00Z/7",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Parreiras,_Ant%C3%B4nio_Diogo_da_Silva_(Atribu%C3%ADdo)_-_Paisagem.jpg"
+ },
+ "brasileiras-3b": {
+  "titulo": "File:Antônio Diogo da Silva Parreiras - Paisagem, Acervo do Museu Paulista da USP (cropped).jpg",
+  "artista": "Antônio Parreiras",
+  "data": "16 October 1912 ",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ant%C3%B4nio_Diogo_da_Silva_Parreiras_-_Paisagem,_Acervo_do_Museu_Paulista_da_USP_(cropped).jpg"
  }
 }
