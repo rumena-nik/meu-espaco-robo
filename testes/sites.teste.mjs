@@ -11,7 +11,7 @@ test('acha os encartes, ignora logotipo e avisa quando a página cai', { timeout
   const srv = createServer((q, r) => {
     if (q.url === '/fora') return r.writeHead(503).end('fora')
     if (arquivos[q.url]) return r.writeHead(200, { 'content-type': 'image/jpeg' }).end(arquivos[q.url])
-    r.writeHead(200, { 'content-type': 'text/html' }).end('<img src="/logo.jpg"><img src="/encarte/1.jpg"><div style="height:4000px"></div><img loading="lazy" src="/encarte/2.jpg">')
+    r.writeHead(q.url === '/404-com-encarte' ? 404 : 200, { 'content-type': 'text/html' }).end('<img src="/logo.jpg"><img src="/encarte/1.jpg"><div style="height:4000px"></div><img loading="lazy" src="/encarte/2.jpg">')
   })
   await new Promise((ok) => srv.listen(0, '127.0.0.1', ok))
   const base = `http://127.0.0.1:${srv.address().port}`
@@ -21,6 +21,7 @@ test('acha os encartes, ignora logotipo e avisa quando a página cai', { timeout
     assert.deepEqual(r.imagens.map((i) => i.origem.slice(base.length)), ['/encarte/1.jpg', '/encarte/2.jpg'])
     assert.match(r.imagens[0].hash, /^[0-9a-f]{12}$/)
     assert.deepEqual(r.erros, [])
+    assert.equal((await sites.visitar({ id: 'x', urls: [base + '/404-com-encarte'], incluir: '/encarte/' })).imagens.length, 2)
     await assert.rejects(sites.visitar({ id: 'x', urls: [base + '/fora'], incluir: '/encarte/' }), /503/)
   } finally { await sites.fechar(); srv.close() }
 })

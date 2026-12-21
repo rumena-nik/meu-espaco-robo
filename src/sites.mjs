@@ -16,9 +16,10 @@ export async function abrirSites({ executablePath } = {}) {
     try {
       const incluir = new RegExp(m.incluir, 'i'), excluir = m.excluir && new RegExp(m.excluir, 'i')
       const achadas = new Set()
+      let aviso = ''
       for (const url of m.urls) {
         const resp = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 })
-        if (resp && !resp.ok()) throw new Error('o site respondeu ' + resp.status())
+        if (resp && !resp.ok()) aviso = 'o site respondeu ' + resp.status() // há sites que respondem erro e mostram a página mesmo assim
         await page.waitForLoadState('networkidle', { timeout: 20000 }).catch(() => {})
         for (let y = 0; y < 12; y++) { await page.mouse.wheel(0, 900); await page.waitForTimeout(400) }
         await page.waitForLoadState('networkidle', { timeout: 10000 }).catch(() => {})
@@ -27,6 +28,7 @@ export async function abrirSites({ executablePath } = {}) {
           for (const i of imgs) if (i.src.startsWith('http') && i.w >= 300 && !/\.svg($|\?)/i.test(i.src) && incluir.test(i.src) && !excluir?.test(i.src)) achadas.add(i.src)
         }
       }
+      if (!achadas.size && aviso) throw new Error(aviso)
       return [...achadas]
     } finally { await page.close() }
   }
