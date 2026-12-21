@@ -1,6 +1,6308 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-21T22:09:34.980Z",
- "inicio": {},
- "produtos": {}
+ "atualizadoEm": "2026-12-21T22:46:45.125Z",
+ "inicio": {
+  "big-oferta": "2026-12-21",
+  "rede-economia": "2026-12-21"
+ },
+ "produtos": {
+  "big-oferta|100 1l exceto nectar tial": {
+   "mercadoId": "big-oferta",
+   "nome": "Néctar Tial 1L (Exceto 100%)",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.99
+    }
+   ]
+  },
+  "big-oferta|100g 90g batata chips elma mesa na palha": {
+   "mercadoId": "big-oferta",
+   "nome": "Batata Palha Elma Chips Na Mesa 90g/100g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.99
+    }
+   ]
+  },
+  "big-oferta|100g bisc piraque presuntinho queijo salgadinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Piraquê 100g Salgadinho/Queijo/Presuntinho",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.29
+    }
+   ]
+  },
+  "big-oferta|100g coco flocos menina ralado": {
+   "mercadoId": "big-oferta",
+   "nome": "Coco Ralado Menina Flocos 100g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "big-oferta|100g coco menina ralado": {
+   "mercadoId": "big-oferta",
+   "nome": "Coco Ralado Menina 100g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.29
+    }
+   ]
+  },
+  "big-oferta|100g dr em fermento oetker po": {
+   "mercadoId": "big-oferta",
+   "nome": "Fermento em Pó Dr Oetker 100g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "big-oferta|100g perdigao steak": {
+   "mercadoId": "big-oferta",
+   "nome": "Steak Perdigão 100g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.29
+    }
+   ]
+  },
+  "big-oferta|115g brie queijo sao tipo vicente": {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo Tipo Brie São Vicente 115g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 15.99
+    }
+   ]
+  },
+  "big-oferta|12un 20m da hig neve papel seda toque": {
+   "mercadoId": "big-oferta",
+   "nome": "Papel Hig. Neve Toque da Seda 20m c/ 12un",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 14.99
+    }
+   ]
+  },
+  "big-oferta|140g ferrero nutella": {
+   "mercadoId": "big-oferta",
+   "nome": "Nutella Ferrero 140g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.99
+    }
+   ]
+  },
+  "big-oferta|150g acucar bauducco bisc champagne cristal": {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc. Champagne Bauducco c/ Açúcar Cristal 150g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 13.99
+    }
+   ]
+  },
+  "big-oferta|150g alegre biscoito champagne porto": {
+   "mercadoId": "big-oferta",
+   "nome": "Biscoito Champagne Porto Alegre 150g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.99,
+     "precoClube": 9.59
+    }
+   ]
+  },
+  "big-oferta|150ml de marata molho pimenta": {
+   "mercadoId": "big-oferta",
+   "nome": "Molho de Pimenta Marata 150ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.79
+    }
+   ]
+  },
+  "big-oferta|15kg essencial nutricao pedigree racao": {
+   "mercadoId": "big-oferta",
+   "nome": "Ração Pedigree Nutrição Essencial 15kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 109.99
+    }
+   ]
+  },
+  "big-oferta|15kg friend good racao": {
+   "mercadoId": "big-oferta",
+   "nome": "Ração Good Friend 15kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 79.99
+    }
+   ]
+  },
+  "big-oferta|160g bisc piraque recheado": {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Recheado Piraquê 160g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.29
+    }
+   ]
+  },
+  "big-oferta|170g fugini milho sch verde": {
+   "mercadoId": "big-oferta",
+   "nome": "Milho Verde Fugini Sch 170g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.15
+    }
+   ]
+  },
+  "big-oferta|175g bisc maizena piraque": {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Maizena Piraquê 175g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.89
+    }
+   ]
+  },
+  "big-oferta|1998 bife chorizo de kg peca valencio": {
+   "mercadoId": "big-oferta",
+   "nome": "Bife de Chorizo Valencio 1998 Peça Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 64.99
+    }
+   ]
+  },
+  "big-oferta|1kg acucar guarani refinado": {
+   "mercadoId": "big-oferta",
+   "nome": "Açúcar Refinado Guarani 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.69
+    }
+   ]
+  },
+  "big-oferta|1kg combrasil feijao preto": {
+   "mercadoId": "big-oferta",
+   "nome": "Feijão Preto Combrasil 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.99
+    }
+   ]
+  },
+  "big-oferta|1kg coracao de frango jagua pct": {
+   "mercadoId": "big-oferta",
+   "nome": "Coração de Frango Jaguá Pct 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 38.99
+    }
+   ]
+  },
+  "big-oferta|1kg de farinha ferm numero trigo um": {
+   "mercadoId": "big-oferta",
+   "nome": "Farinha de Trigo Número Um s/ Ferm. 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.89
+    }
+   ]
+  },
+  "big-oferta|1kg de farinha mandioca rosa torrada": {
+   "mercadoId": "big-oferta",
+   "nome": "Farinha de Mandioca Rosa Torrada 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.39
+    }
+   ]
+  },
+  "big-oferta|1kg espaguete galo massa semola": {
+   "mercadoId": "big-oferta",
+   "nome": "Massa Galo Espaguete 8 Sêmola 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.59
+    }
+   ]
+  },
+  "big-oferta|1kg galo massa parafuso semola": {
+   "mercadoId": "big-oferta",
+   "nome": "Massa Galo Parafuso Sêmola 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.29
+    }
+   ]
+  },
+  "big-oferta|1kg hellmann maionese sch": {
+   "mercadoId": "big-oferta",
+   "nome": "Maionese Hellmann's Sch 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 15.99
+    }
+   ]
+  },
+  "big-oferta|1l 20 brisa de desc frescor limpador perf uau": {
+   "mercadoId": "big-oferta",
+   "nome": "Limpador Perf UAU 1L Brisa e Frescor 20% de Desc.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.49
+    }
+   ]
+  },
+  "big-oferta|1l galiotto tinto vinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Tinto Galiotto 1L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 21.99
+    }
+   ]
+  },
+  "big-oferta|1l gin theros": {
+   "mercadoId": "big-oferta",
+   "nome": "Gin Theros 1L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 29.99
+    }
+   ]
+  },
+  "big-oferta|1l integral leite macuco": {
+   "mercadoId": "big-oferta",
+   "nome": "Leite Macuco Integral 1L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.59
+    }
+   ]
+  },
+  "big-oferta|1l pergola tinto vinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Pérgola Tinto 1L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 21.99
+    }
+   ]
+  },
+  "big-oferta|1p5kg ace det em po sch": {
+   "mercadoId": "big-oferta",
+   "nome": "Det. em Pó Ace 1,5kg Sch",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.59
+    }
+   ]
+  },
+  "big-oferta|1p5l cantina da serra vinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Cantina da Serra 1,5L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 11.49
+    }
+   ]
+  },
+  "big-oferta|1p5l coca cola original zero": {
+   "mercadoId": "big-oferta",
+   "nome": "Coca-Cola Original/Zero 1,5L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.69
+    }
+   ]
+  },
+  "big-oferta|200g amido de kimimo milho": {
+   "mercadoId": "big-oferta",
+   "nome": "Amido de Milho Kimimo 200g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "big-oferta|200g chocolate dr em oetker po trad": {
+   "mercadoId": "big-oferta",
+   "nome": "Chocolate em Pó Dr Oetker Trad. 200g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 15.59
+    }
+   ]
+  },
+  "big-oferta|200g creme de italac leite tp": {
+   "mercadoId": "big-oferta",
+   "nome": "Creme de Leite Italac 200g TP",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.79
+    }
+   ]
+  },
+  "big-oferta|200g creme de leite piracanjuba tp": {
+   "mercadoId": "big-oferta",
+   "nome": "Creme de Leite Piracanjuba 200g TP",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "big-oferta|200g guthi requeijao trad": {
+   "mercadoId": "big-oferta",
+   "nome": "Requeijão Guthi Trad. 200g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.99
+    }
+   ]
+  },
+  "big-oferta|200ml aero desod nivea": {
+   "mercadoId": "big-oferta",
+   "nome": "Desod. Aero Nivea 200ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.99
+    }
+   ]
+  },
+  "big-oferta|200ml chantilly dr oetker": {
+   "mercadoId": "big-oferta",
+   "nome": "Chantilly Dr Oetker 200ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.59
+    }
+   ]
+  },
+  "big-oferta|200ml coco de leite menina": {
+   "mercadoId": "big-oferta",
+   "nome": "Leite de Coco Menina 200ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.39
+    }
+   ]
+  },
+  "big-oferta|200ml dermafeme floral intimo liq sabonete": {
+   "mercadoId": "big-oferta",
+   "nome": "Sabonete Íntimo Líq Dermafeme Floral 200ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.99
+    }
+   ]
+  },
+  "big-oferta|20g dr gelatina oetker": {
+   "mercadoId": "big-oferta",
+   "nome": "Gelatina Dr Oetker 20g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.29
+    }
+   ]
+  },
+  "big-oferta|210ml cerveja gold imperio long neck": {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Império Gold Long Neck 210ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "big-oferta|210ml cerveja imperio long neck ultra": {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Império Ultra Long Neck 210ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "big-oferta|220gtp de geleia italianinho mocoto": {
+   "mercadoId": "big-oferta",
+   "nome": "Geleia de Mocotó Italianinho 220gTP",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.69
+    }
+   ]
+  },
+  "big-oferta|240g acucar cereal skarchitos superbom": {
+   "mercadoId": "big-oferta",
+   "nome": "Cereal Skarchitos Superbom Açúcar 240g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.99
+    }
+   ]
+  },
+  "big-oferta|24g dr gelatina oetker sabor sem": {
+   "mercadoId": "big-oferta",
+   "nome": "Gelatina Dr Oetker Sem Sabor 24g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.59
+    }
+   ]
+  },
+  "big-oferta|250g cafe golden pimpinela trad": {
+   "mercadoId": "big-oferta",
+   "nome": "Café Pimpinela Golden/Trad 250g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 10.99
+    }
+   ]
+  },
+  "big-oferta|275ml 51 good ice idea": {
+   "mercadoId": "big-oferta",
+   "nome": "Ice 51 Good Idea 275ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.49,
+     "precoClube": 5.39
+    }
+   ]
+  },
+  "big-oferta|275ml ice smirnoff": {
+   "mercadoId": "big-oferta",
+   "nome": "Ice Smirnoff 275ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.49
+    }
+   ]
+  },
+  "big-oferta|275ml moon pink": {
+   "mercadoId": "big-oferta",
+   "nome": "Pink Moon 275ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.79
+    }
+   ]
+  },
+  "big-oferta|2kg batata bem brasil": {
+   "mercadoId": "big-oferta",
+   "nome": "Batata Bem Brasil 2kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 24.99
+    }
+   ]
+  },
+  "big-oferta|2l amaciante suprema": {
+   "mercadoId": "big-oferta",
+   "nome": "Amaciante Suprema 2L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.79
+    }
+   ]
+  },
+  "big-oferta|2l desinfetante suprema": {
+   "mercadoId": "big-oferta",
+   "nome": "Desinfetante Suprema 2L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.69
+    }
+   ]
+  },
+  "big-oferta|2l energetico hot red": {
+   "mercadoId": "big-oferta",
+   "nome": "Energético Red Hot 2L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.99
+    }
+   ]
+  },
+  "big-oferta|2p5l coca cola original zero": {
+   "mercadoId": "big-oferta",
+   "nome": "Coca-Cola Original/Zero 2,5L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.99
+    }
+   ]
+  },
+  "big-oferta|300g alho de mencucini pao": {
+   "mercadoId": "big-oferta",
+   "nome": "Pão de Alho Mencucini 300g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.99
+    }
+   ]
+  },
+  "big-oferta|300g de molho sch tomate tradicional": {
+   "mercadoId": "big-oferta",
+   "nome": "Molho de Tomate Tradicional Sch 300g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 1.59
+    }
+   ]
+  },
+  "big-oferta|300g lactose rancheiro rosca zero": {
+   "mercadoId": "big-oferta",
+   "nome": "Rosca Zero Lactose Rancheiro 300g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.59
+    }
+   ]
+  },
+  "big-oferta|300g molho salsaretti sch tradicional": {
+   "mercadoId": "big-oferta",
+   "nome": "Molho Salsaretti Tradicional Sch 300g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 1.99
+    }
+   ]
+  },
+  "big-oferta|300g passata rustica salsaretti": {
+   "mercadoId": "big-oferta",
+   "nome": "Passata Rústica Salsaretti 300g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "big-oferta|300ml ice syn": {
+   "mercadoId": "big-oferta",
+   "nome": "Ice Syn 300ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.99
+    }
+   ]
+  },
+  "big-oferta|32p5g caldo sazon": {
+   "mercadoId": "big-oferta",
+   "nome": "Caldo Sazon 32,5g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.39
+    }
+   ]
+  },
+  "big-oferta|350g bisc cracker cream trad vitarella": {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Vitarella Trad Cream Cracker 350g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.49
+    }
+   ]
+  },
+  "big-oferta|350g bisc maizena trad vitarella": {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Vitarella Trad Maizena 350g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.89
+    }
+   ]
+  },
+  "big-oferta|350g em instantaneo integral leite ninho po sch": {
+   "mercadoId": "big-oferta",
+   "nome": "Leite em Pó Ninho Integral Instantâneo Sch 350g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 14.99
+    }
+   ]
+  },
+  "big-oferta|355ml coquetel gin qn tonica": {
+   "mercadoId": "big-oferta",
+   "nome": "Coquetel Gin Tonica QN 355ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.99
+    }
+   ]
+  },
+  "big-oferta|395g cond italac leite semidesnatado tp": {
+   "mercadoId": "big-oferta",
+   "nome": "Leite Cond. Semidesnatado Italac 395g TP",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.79
+    }
+   ]
+  },
+  "big-oferta|395g cond leite piracanjuba semidesnatado tp": {
+   "mercadoId": "big-oferta",
+   "nome": "Leite Cond. Piracanjuba Semidesnatado 395g TP",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.99
+    }
+   ]
+  },
+  "big-oferta|400g argentino de doce finissima leite": {
+   "mercadoId": "big-oferta",
+   "nome": "Doce de Leite Argentino Finissima 400g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.79
+    }
+   ]
+  },
+  "big-oferta|400g bauducco chocottone natural": {
+   "mercadoId": "big-oferta",
+   "nome": "Chocottone Bauducco 400g Natural",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.99
+    }
+   ]
+  },
+  "big-oferta|400g bauducco natural panettone": {
+   "mercadoId": "big-oferta",
+   "nome": "Panettone Bauducco 400g Natural",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.99
+    }
+   ]
+  },
+  "big-oferta|400g chocolate frutas panettone parati": {
+   "mercadoId": "big-oferta",
+   "nome": "Panettone Parati 400g Frutas/Chocolate",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 17.99
+    }
+   ]
+  },
+  "big-oferta|400g de pao queijo tino tradic": {
+   "mercadoId": "big-oferta",
+   "nome": "Pão de Queijo Tradic. Tino 400g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.99
+    }
+   ]
+  },
+  "big-oferta|400g em integral leite mimmo po sch": {
+   "mercadoId": "big-oferta",
+   "nome": "Leite em Pó Integral Mimmo 400g Sch",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.99
+    }
+   ]
+  },
+  "big-oferta|400g ketchup predilecta trad": {
+   "mercadoId": "big-oferta",
+   "nome": "Ketchup Predilecta 400g Trad.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.99
+    }
+   ]
+  },
+  "big-oferta|420ml inseticida raid": {
+   "mercadoId": "big-oferta",
+   "nome": "Inseticida Raid 420ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 14.99
+    }
+   ]
+  },
+  "big-oferta|450g calda em gb pessego": {
+   "mercadoId": "big-oferta",
+   "nome": "Pêssego em Calda GB 450g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.99,
+     "precoClube": 9.59
+    }
+   ]
+  },
+  "big-oferta|450g calda em pessego schramm": {
+   "mercadoId": "big-oferta",
+   "nome": "Pêssego em Calda Schramm 450g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 10.99
+    }
+   ]
+  },
+  "big-oferta|473ml amstel cerveja latao": {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Amstel Latão 473ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.39
+    }
+   ]
+  },
+  "big-oferta|473ml antarctica cerveja latao": {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Antarctica Latão 473ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.09
+    }
+   ]
+  },
+  "big-oferta|473ml brahma cerveja latao therezopolis": {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Brahma/Therezópolis Latão 473ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.19
+    }
+   ]
+  },
+  "big-oferta|473ml cerveja heineken latao": {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Heineken Latão 473ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.79,
+     "precoClube": 5.69
+    }
+   ]
+  },
+  "big-oferta|473ml cerveja imperio latao malte puro": {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Império Puro Malte Latão 473ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "big-oferta|473ml cerveja latao tijuca": {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Tijuca Latão 473ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.99
+    }
+   ]
+  },
+  "big-oferta|4l assadeira clean life multiuso oval": {
+   "mercadoId": "big-oferta",
+   "nome": "Assadeira Multiuso Oval Life Clean 4L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "big-oferta|500g alho cheese cr poro tender torta": {
+   "mercadoId": "big-oferta",
+   "nome": "Torta Tender c/ Cr. Cheese e Alho Poró 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 24.99
+    }
+   ]
+  },
+  "big-oferta|500g amendoim branco granfino": {
+   "mercadoId": "big-oferta",
+   "nome": "Amendoim Branco Granfino 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.99
+    }
+   ]
+  },
+  "big-oferta|500g azeitona caroco nucete sch verde": {
+   "mercadoId": "big-oferta",
+   "nome": "Azeitona Nucete Verde Caroço 500g Sch",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.99
+    }
+   ]
+  },
+  "big-oferta|500g bacalhau beirao bolinho da de serra": {
+   "mercadoId": "big-oferta",
+   "nome": "Bolinho de Bacalhau Beirão da Serra 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 34.99
+    }
+   ]
+  },
+  "big-oferta|500g bico de grao rosa": {
+   "mercadoId": "big-oferta",
+   "nome": "Grão de Bico Rosa 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.59
+    }
+   ]
+  },
+  "big-oferta|500g cenoura chester creme de leite milho torta": {
+   "mercadoId": "big-oferta",
+   "nome": "Torta Chester c/ Creme de Leite, Milho e Cenoura 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 24.99
+    }
+   ]
+  },
+  "big-oferta|500g cortadas massa ovos renata": {
+   "mercadoId": "big-oferta",
+   "nome": "Massa Cortadas Renata c/ Ovos 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.99
+    }
+   ]
+  },
+  "big-oferta|500g de farinha flocada milho rosa": {
+   "mercadoId": "big-oferta",
+   "nome": "Farinha de Milho Flocada Rosa 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.59
+    }
+   ]
+  },
+  "big-oferta|500g de milho pipoca rosa": {
+   "mercadoId": "big-oferta",
+   "nome": "Milho de Pipoca Rosa 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.49
+    }
+   ]
+  },
+  "big-oferta|500g feijao fradinho rosa": {
+   "mercadoId": "big-oferta",
+   "nome": "Feijão Fradinho Rosa 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.49,
+     "precoClube": 4.39
+    }
+   ]
+  },
+  "big-oferta|500g kibe rosa trigo": {
+   "mercadoId": "big-oferta",
+   "nome": "Trigo p/ Kibe Rosa 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.39
+    }
+   ]
+  },
+  "big-oferta|500g lentilha rosa": {
+   "mercadoId": "big-oferta",
+   "nome": "Lentilha Rosa 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.59
+    }
+   ]
+  },
+  "big-oferta|500g margarina qualy sal trad": {
+   "mercadoId": "big-oferta",
+   "nome": "Margarina Trad Qualy c/ Sal 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.99
+    }
+   ]
+  },
+  "big-oferta|500ml amaciante downy": {
+   "mercadoId": "big-oferta",
+   "nome": "Amaciante Downy 500ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.99
+    }
+   ]
+  },
+  "big-oferta|500ml azeite borges extra terrano virgem": {
+   "mercadoId": "big-oferta",
+   "nome": "Azeite Borges/Terrano Extra Virgem 500ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 26.99,
+     "precoClube": 25.99
+    }
+   ]
+  },
+  "big-oferta|500ml condicionador ox": {
+   "mercadoId": "big-oferta",
+   "nome": "Condicionador OX 500ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 24.99
+    }
+   ]
+  },
+  "big-oferta|500ml gold multiuso original veja": {
+   "mercadoId": "big-oferta",
+   "nome": "Veja Gold Multiuso Original 500ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.79
+    }
+   ]
+  },
+  "big-oferta|500ml ox shampoo": {
+   "mercadoId": "big-oferta",
+   "nome": "Shampoo OX 500ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 22.99
+    }
+   ]
+  },
+  "big-oferta|50g 550g achoc gratis nescau sch": {
+   "mercadoId": "big-oferta",
+   "nome": "Achoc Nescau 550g Sch Grátis 50g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 14.99
+    }
+   ]
+  },
+  "big-oferta|5kg arroz blue branco patna tipo": {
+   "mercadoId": "big-oferta",
+   "nome": "Arroz Blue Patna Branco Tipo 1 5kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 20.99
+    }
+   ]
+  },
+  "big-oferta|5kg arroz branco granjeiro tipo": {
+   "mercadoId": "big-oferta",
+   "nome": "Arroz Granjeiro Branco Tipo 1 5kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 24.99
+    }
+   ]
+  },
+  "big-oferta|600g ah bacalhau bolinho de pct sabore": {
+   "mercadoId": "big-oferta",
+   "nome": "Bolinho de Bacalhau Sabore Ah! Pct 600g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 24.99
+    }
+   ]
+  },
+  "big-oferta|600g bolonhesa lasanha perdigao": {
+   "mercadoId": "big-oferta",
+   "nome": "Lasanha Perdigão Bolonhesa 600g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.99
+    }
+   ]
+  },
+  "big-oferta|600ml choop moon pet pink vinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Choop Vinho Pink Moon 600ml Pet",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.69
+    }
+   ]
+  },
+  "big-oferta|60g batata chinezinho palha trad": {
+   "mercadoId": "big-oferta",
+   "nome": "Batata Palha Chinezinho 60g Trad",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.89
+    }
+   ]
+  },
+  "big-oferta|60g cookies lac pirakids zero": {
+   "mercadoId": "big-oferta",
+   "nome": "Cookies Zero Lac Pirakids 60g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.29
+    }
+   ]
+  },
+  "big-oferta|60g sazon tempero": {
+   "mercadoId": "big-oferta",
+   "nome": "Tempero Sazon 60g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.99
+    }
+   ]
+  },
+  "big-oferta|650g ferrero nutella": {
+   "mercadoId": "big-oferta",
+   "nome": "Nutella Ferrero 650g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 45.99
+    }
+   ]
+  },
+  "big-oferta|65g cup nissin noodles": {
+   "mercadoId": "big-oferta",
+   "nome": "Cup Noodles Nissin 65g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.99
+    }
+   ]
+  },
+  "big-oferta|660ml lider sidra": {
+   "mercadoId": "big-oferta",
+   "nome": "Sidra Líder 660ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.99,
+     "precoClube": 8.89
+    }
+   ]
+  },
+  "big-oferta|672g hamburguer perdigao trad": {
+   "mercadoId": "big-oferta",
+   "nome": "Hambúrguer Perdigão Trad 672g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 14.99
+    }
+   ]
+  },
+  "big-oferta|6kg bacalhau saith": {
+   "mercadoId": "big-oferta",
+   "nome": "Bacalhau Saith 4/6 Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 99.99
+    }
+   ]
+  },
+  "big-oferta|700 750ml gin tanqueray": {
+   "mercadoId": "big-oferta",
+   "nome": "Gin Tanqueray 700/750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 99.99
+    }
+   ]
+  },
+  "big-oferta|70g cr dental em oral": {
+   "mercadoId": "big-oferta",
+   "nome": "Cr Dental Oral B 4 em 1 70g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.69
+    }
+   ]
+  },
+  "big-oferta|750g hemmer ketchup tradicional": {
+   "mercadoId": "big-oferta",
+   "nome": "Ketchup Tradicional Hemmer 750g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 13.99
+    }
+   ]
+  },
+  "big-oferta|750ml africano nederburg rose vinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Africano Nederburg Rose 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 56.99
+    }
+   ]
+  },
+  "big-oferta|750ml amarula licor": {
+   "mercadoId": "big-oferta",
+   "nome": "Licor Amarula 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 99.99
+    }
+   ]
+  },
+  "big-oferta|750ml argentino con cordero de lobo piel vinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Argentino Cordero Con Piel de Lobo 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 54.99
+    }
+   ]
+  },
+  "big-oferta|750ml aurora espumante moscatel": {
+   "mercadoId": "big-oferta",
+   "nome": "Espumante Aurora Moscatel 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 36.89
+    }
+   ]
+  },
+  "big-oferta|750ml black johnnie label walker whisky": {
+   "mercadoId": "big-oferta",
+   "nome": "Whisky Johnnie Walker Black Label 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 149.99,
+     "precoClube": 148.99
+    }
+   ]
+  },
+  "big-oferta|750ml bosco dom vinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Dom Bosco 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.99
+    }
+   ]
+  },
+  "big-oferta|750ml cantina da sangria serra": {
+   "mercadoId": "big-oferta",
+   "nome": "Sangria Cantina da Serra 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.29,
+     "precoClube": 5.99
+    }
+   ]
+  },
+  "big-oferta|750ml carolina chileno santa vinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Chileno Santa Carolina 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 23.99
+    }
+   ]
+  },
+  "big-oferta|750ml casa espumante perini": {
+   "mercadoId": "big-oferta",
+   "nome": "Espumante Casa Perini 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 47.99,
+     "precoClube": 47.59
+    }
+   ]
+  },
+  "big-oferta|750ml chalise vinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Chalise 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 13.99
+    }
+   ]
+  },
+  "big-oferta|750ml chandon espumante": {
+   "mercadoId": "big-oferta",
+   "nome": "Espumante Chandon 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 99.99
+    }
+   ]
+  },
+  "big-oferta|750ml chilano chileno vinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Chileno Chilano 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 24.99
+    }
+   ]
+  },
+  "big-oferta|750ml chileno helena santa vinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Chileno Santa Helena 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 25.99
+    }
+   ]
+  },
+  "big-oferta|750ml concha toro vinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Concha Y Toro 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 23.99,
+     "precoClube": 23.59
+    }
+   ]
+  },
+  "big-oferta|750ml coquetel de frizante moon pink vinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Coquetel de Vinho Frizante Pink Moon 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 15.29
+    }
+   ]
+  },
+  "big-oferta|750ml cream de don dulce leche licor": {
+   "mercadoId": "big-oferta",
+   "nome": "Licor Don Cream Dulce de Leche 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 69.99
+    }
+   ]
+  },
+  "big-oferta|750ml espumante salton": {
+   "mercadoId": "big-oferta",
+   "nome": "Espumante Salton 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 36.89
+    }
+   ]
+  },
+  "big-oferta|750ml johnnie label red walker whisky": {
+   "mercadoId": "big-oferta",
+   "nome": "Whisky Johnnie Walker Red Label 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 69.99
+    }
+   ]
+  },
+  "big-oferta|750ml lunae vinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Lunae 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 25.99,
+     "precoClube": 25.79
+    }
+   ]
+  },
+  "big-oferta|750ml periquita portugues vinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Português Periquita 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 59.99
+    }
+   ]
+  },
+  "big-oferta|75un cottonbaby flexiveis hastes": {
+   "mercadoId": "big-oferta",
+   "nome": "Hastes Flexíveis Cottonbaby c/ 75un",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 1.99
+    }
+   ]
+  },
+  "big-oferta|78g bisc lactose rancheiro wafer zero": {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Wafer Zero Lactose Rancheiro 78g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 1.89
+    }
+   ]
+  },
+  "big-oferta|800g bacalhau cong de dessalg lombo morhua riberalves": {
+   "mercadoId": "big-oferta",
+   "nome": "Lombo de Bacalhau Dessalg. Cong. Morhua Riberalves 800g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 199.99
+    }
+   ]
+  },
+  "big-oferta|80g brasilidade francis sabonete": {
+   "mercadoId": "big-oferta",
+   "nome": "Sabonete Francis Brasilidade 80g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.49
+    }
+   ]
+  },
+  "big-oferta|900ml de liza oleo soja": {
+   "mercadoId": "big-oferta",
+   "nome": "Óleo de Soja Liza 900ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.99
+    }
+   ]
+  },
+  "big-oferta|900ml de oleo soja soya": {
+   "mercadoId": "big-oferta",
+   "nome": "Óleo de Soja Soya 900ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.79
+    }
+   ]
+  },
+  "big-oferta|900ml miskov vodka": {
+   "mercadoId": "big-oferta",
+   "nome": "Vodka Miskov 900ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.99,
+     "precoClube": 9.89
+    }
+   ]
+  },
+  "big-oferta|90g bisc lactose rancheiro rech zero": {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Rech Rancheiro Zero Lactose 90g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 1.89
+    }
+   ]
+  },
+  "big-oferta|980ml skyy vodka": {
+   "mercadoId": "big-oferta",
+   "nome": "Vodka Skyy 980ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 27.99
+    }
+   ]
+  },
+  "big-oferta|998ml campari": {
+   "mercadoId": "big-oferta",
+   "nome": "Campari 998ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 59.99,
+     "precoClube": 59.89
+    }
+   ]
+  },
+  "big-oferta|998ml smirnoff vodka": {
+   "mercadoId": "big-oferta",
+   "nome": "Vodka Smirnoff 998ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 29.99
+    }
+   ]
+  },
+  "big-oferta|acem bovino kg osso": {
+   "mercadoId": "big-oferta",
+   "nome": "Acém c/ Osso Bovino Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 37.99
+    }
+   ]
+  },
+  "big-oferta|alcatra arroba bovina kg peca pedaco": {
+   "mercadoId": "big-oferta",
+   "nome": "Alcatra Bovina Arroba Peça/ Pedaço Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 54.99
+    }
+   ]
+  },
+  "big-oferta|alegre kg lacto provolone queijo": {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo Provolone Lacto Alegre Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 59.99
+    }
+   ]
+  },
+  "big-oferta|ameixa caroco kg": {
+   "mercadoId": "big-oferta",
+   "nome": "Ameixa s/ Caroço Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 49.99
+    }
+   ]
+  },
+  "big-oferta|amendoa casca kg": {
+   "mercadoId": "big-oferta",
+   "nome": "Amêndoa s/ Casca Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 99.99
+    }
+   ]
+  },
+  "big-oferta|ancho bife bovino kg": {
+   "mercadoId": "big-oferta",
+   "nome": "Bife Ancho Bovino Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 64.99
+    }
+   ]
+  },
+  "big-oferta|asa de drumete frango kg pct": {
+   "mercadoId": "big-oferta",
+   "nome": "Asa de Frango/ Drumete Pct. Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 13.99
+    }
+   ]
+  },
+  "big-oferta|avela casca kg": {
+   "mercadoId": "big-oferta",
+   "nome": "Avelã c/ Casca Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 49.99
+    }
+   ]
+  },
+  "big-oferta|azapa azeitona kg preta": {
+   "mercadoId": "big-oferta",
+   "nome": "Azeitona Preta Azapa Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 69.99
+    }
+   ]
+  },
+  "big-oferta|azeitona caroco kg sem verde": {
+   "mercadoId": "big-oferta",
+   "nome": "Azeitona Verde sem Caroço Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 39.99
+    }
+   ]
+  },
+  "big-oferta|azeitona caroco kg verde": {
+   "mercadoId": "big-oferta",
+   "nome": "Azeitona Verde c/ Caroço Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 28.99
+    }
+   ]
+  },
+  "big-oferta|azeitona fatiada kg verde": {
+   "mercadoId": "big-oferta",
+   "nome": "Azeitona Verde Fatiada Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 39.99
+    }
+   ]
+  },
+  "big-oferta|azeitona kg portuguesa preta": {
+   "mercadoId": "big-oferta",
+   "nome": "Azeitona Preta Portuguesa Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 49.99
+    }
+   ]
+  },
+  "big-oferta|baby beef bovino kg": {
+   "mercadoId": "big-oferta",
+   "nome": "Baby Beef Bovino Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 62.99
+    }
+   ]
+  },
+  "big-oferta|bacalhau congelado de file kg saith": {
+   "mercadoId": "big-oferta",
+   "nome": "Filé de Bacalhau Saith Congelado Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 79.99
+    }
+   ]
+  },
+  "big-oferta|bacalhau desfiado kg": {
+   "mercadoId": "big-oferta",
+   "nome": "Bacalhau Desfiado Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 59.99
+    }
+   ]
+  },
+  "big-oferta|bacalhau do kg noruegues porto": {
+   "mercadoId": "big-oferta",
+   "nome": "Bacalhau do Porto Norueguês Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 149.99
+    }
+   ]
+  },
+  "big-oferta|bacon kg manta": {
+   "mercadoId": "big-oferta",
+   "nome": "Bacon Manta Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.99
+    }
+   ]
+  },
+  "big-oferta|bifao bovino grelha kg temp": {
+   "mercadoId": "big-oferta",
+   "nome": "Bifão Bovino Temp. p/ Grelha Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 49.99
+    }
+   ]
+  },
+  "big-oferta|big contra em file kg oferta premium tiras": {
+   "mercadoId": "big-oferta",
+   "nome": "Contra Filé Premium em Tiras Big Oferta Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 64.99
+    }
+   ]
+  },
+  "big-oferta|big contra file kg oferta premium": {
+   "mercadoId": "big-oferta",
+   "nome": "Contra Filé Premium Big Oferta Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 64.99
+    }
+   ]
+  },
+  "big-oferta|bolsa chester kg kit perdigao temp termica": {
+   "mercadoId": "big-oferta",
+   "nome": "Kit Chester Temp. Perdigão + Bolsa Térmica Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 34.99
+    }
+   ]
+  },
+  "big-oferta|bolsa kg kit peru sadia temp termica": {
+   "mercadoId": "big-oferta",
+   "nome": "Kit Peru Temp. Sadia + Bolsa Térmica Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 42.99
+    }
+   ]
+  },
+  "big-oferta|bovina chuleta kg": {
+   "mercadoId": "big-oferta",
+   "nome": "Chuleta Bovina Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 56.99
+    }
+   ]
+  },
+  "big-oferta|bovina costela em kg minga tiras": {
+   "mercadoId": "big-oferta",
+   "nome": "Costela em Tiras/ Minga Bovina Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 31.99
+    }
+   ]
+  },
+  "big-oferta|bovina costela kg": {
+   "mercadoId": "big-oferta",
+   "nome": "Costela Bovina Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 29.99
+    }
+   ]
+  },
+  "big-oferta|bovina fraldinha kg": {
+   "mercadoId": "big-oferta",
+   "nome": "Fraldinha Bovina Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 47.99
+    }
+   ]
+  },
+  "big-oferta|bovina fresca kg picanha": {
+   "mercadoId": "big-oferta",
+   "nome": "Picanha Bovina Fresca Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 79.99
+    }
+   ]
+  },
+  "big-oferta|bovino bucho kg": {
+   "mercadoId": "big-oferta",
+   "nome": "Bucho Bovino Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 16.99
+    }
+   ]
+  },
+  "big-oferta|bovino coracao kg": {
+   "mercadoId": "big-oferta",
+   "nome": "Coração Bovino Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.99
+    }
+   ]
+  },
+  "big-oferta|bovino cupim kg temp": {
+   "mercadoId": "big-oferta",
+   "nome": "Cupim Bovino Temp. Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 44.99
+    }
+   ]
+  },
+  "big-oferta|bovino file kg mignon": {
+   "mercadoId": "big-oferta",
+   "nome": "Filé Mignon Bovino Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 79.99
+    }
+   ]
+  },
+  "big-oferta|bovino kg rib short temp": {
+   "mercadoId": "big-oferta",
+   "nome": "Short Rib Temp. Bovino Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 44.99
+    }
+   ]
+  },
+  "big-oferta|caju castanha de kg": {
+   "mercadoId": "big-oferta",
+   "nome": "Castanha de Caju Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 99.99
+    }
+   ]
+  },
+  "big-oferta|calabresa kg linguica perdigao tp": {
+   "mercadoId": "big-oferta",
+   "nome": "Linguiça Tp Calabresa Perdigão Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.99
+    }
+   ]
+  },
+  "big-oferta|carne kg pa seca": {
+   "mercadoId": "big-oferta",
+   "nome": "Carne Seca PA Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 39.99
+    }
+   ]
+  },
+  "big-oferta|caroco kg passa preta uva": {
+   "mercadoId": "big-oferta",
+   "nome": "Uva Passa Preta s/ Caroço Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 29.99
+    }
+   ]
+  },
+  "big-oferta|carre kg suino": {
+   "mercadoId": "big-oferta",
+   "nome": "Carré Suíno Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.99
+    }
+   ]
+  },
+  "big-oferta|casa chocottone da": {
+   "mercadoId": "big-oferta",
+   "nome": "Chocottone da Casa",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.99
+    }
+   ]
+  },
+  "big-oferta|casa da de pao rabanada": {
+   "mercadoId": "big-oferta",
+   "nome": "Pão de Rabanada da Casa",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.99
+    }
+   ]
+  },
+  "big-oferta|casa da panettone": {
+   "mercadoId": "big-oferta",
+   "nome": "Panettone da Casa",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.99
+    }
+   ]
+  },
+  "big-oferta|casca kg mariposa nozes": {
+   "mercadoId": "big-oferta",
+   "nome": "Nozes s/ Casca Mariposa Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 89.99
+    }
+   ]
+  },
+  "big-oferta|casca kg nozes": {
+   "mercadoId": "big-oferta",
+   "nome": "Nozes c/ Casca Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 49.99
+    }
+   ]
+  },
+  "big-oferta|castanha kg portuguesa": {
+   "mercadoId": "big-oferta",
+   "nome": "Castanha Portuguesa Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 69.99
+    }
+   ]
+  },
+  "big-oferta|chester desossado kg perdigao temperado": {
+   "mercadoId": "big-oferta",
+   "nome": "Chester Desossado Temperado Perdigão Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 49.99
+    }
+   ]
+  },
+  "big-oferta|chuleta kg suina temperada": {
+   "mercadoId": "big-oferta",
+   "nome": "Chuleta Suína Temperada Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 14.99
+    }
+   ]
+  },
+  "big-oferta|churrasco de kg peito ponta temp": {
+   "mercadoId": "big-oferta",
+   "nome": "Ponta de Peito Temp. p/ Churrasco Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 44.99
+    }
+   ]
+  },
+  "big-oferta|condor esponja lv4 multiuso pg3": {
+   "mercadoId": "big-oferta",
+   "nome": "Esponja Condor Multiuso Lv4 Pg3",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.29
+    }
+   ]
+  },
+  "big-oferta|congelado kg lombo suino": {
+   "mercadoId": "big-oferta",
+   "nome": "Lombo Suíno Congelado Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.99
+    }
+   ]
+  },
+  "big-oferta|congelado kg pernil suino": {
+   "mercadoId": "big-oferta",
+   "nome": "Pernil Suíno Congelado Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 10.99
+    }
+   ]
+  },
+  "big-oferta|contra file kg peca pedaco trad valencio": {
+   "mercadoId": "big-oferta",
+   "nome": "Contra Filé Trad Valencio Peça/Pedaço Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 56.99
+    }
+   ]
+  },
+  "big-oferta|coxa dorso kg pct sobrecoxa": {
+   "mercadoId": "big-oferta",
+   "nome": "Coxa e Sobrecoxa c/ Dorso Pct Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.79
+    }
+   ]
+  },
+  "big-oferta|de file frango kg pct peito": {
+   "mercadoId": "big-oferta",
+   "nome": "Filé de Peito de Frango Pct Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 16.99
+    }
+   ]
+  },
+  "big-oferta|de file kg panga premium super": {
+   "mercadoId": "big-oferta",
+   "nome": "Filé de Panga Super Premium Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 37.99
+    }
+   ]
+  },
+  "big-oferta|def fatiada kg mortadela sadia": {
+   "mercadoId": "big-oferta",
+   "nome": "Mortadela Def. Sadia Fatiada Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.99
+    }
+   ]
+  },
+  "big-oferta|esferico kg lejane prato queijo": {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo Prato Esférico Lejane Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 59.99
+    }
+   ]
+  },
+  "big-oferta|fatiada kg mortadela perdigao trad": {
+   "mercadoId": "big-oferta",
+   "nome": "Mortadela Perdigão Trad Fatiada Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 14.99
+    }
+   ]
+  },
+  "big-oferta|fatiado kg perdigao presunto": {
+   "mercadoId": "big-oferta",
+   "nome": "Presunto Perdigão Fatiado Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 27.99
+    }
+   ]
+  },
+  "big-oferta|fracao gorgonzola kg queijo sao tipo vicente": {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo tipo Gorgonzola São Vicente Fração Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 89.99
+    }
+   ]
+  },
+  "big-oferta|frango jagua kg temperado": {
+   "mercadoId": "big-oferta",
+   "nome": "Frango Temperado Jaguá Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.99
+    }
+   ]
+  },
+  "big-oferta|frescal guthi kg minas queijo": {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo Minas Frescal Guthi Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 29.99
+    }
+   ]
+  },
+  "big-oferta|guthi kg kit provolone queijo": {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo Kit Provolone Guthi Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 59.99
+    }
+   ]
+  },
+  "big-oferta|guthi kg quatro queijo queijos": {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo Quatro Queijos Guthi Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 59.99
+    }
+   ]
+  },
+  "big-oferta|kg lac mussarela peca pedaco": {
+   "mercadoId": "big-oferta",
+   "nome": "Mussarela Lac Peça/Pedaço Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 29.99
+    }
+   ]
+  },
+  "big-oferta|kg linguica saudali suina": {
+   "mercadoId": "big-oferta",
+   "nome": "Linguica Suína Saudali Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 13.99
+    }
+   ]
+  },
+  "big-oferta|kg lombo perdigao temperado": {
+   "mercadoId": "big-oferta",
+   "nome": "Lombo Temperado Perdigão Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 39.99
+    }
+   ]
+  },
+  "big-oferta|kg perdigao salsicha": {
+   "mercadoId": "big-oferta",
+   "nome": "Salsicha Perdigão Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.99
+    }
+   ]
+  },
+  "big-oferta|kg saudali tender": {
+   "mercadoId": "big-oferta",
+   "nome": "Tender Saudali Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 39.99
+    }
+   ]
+  },
+  "big-oferta|kg tremocos": {
+   "mercadoId": "big-oferta",
+   "nome": "Tremoços Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 39.99
+    }
+   ]
+  },
+  "rede-economia|10 13 cafe capsula extremo pilao unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Café Cápsula PILÃO c/10 Unid. Extremo 13",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 22.98
+    }
+   ]
+  },
+  "rede-economia|10 50l de forte lixo mais preto saco unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Saco de Lixo MAIS FORTE Preto 50L 10 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.98
+    }
+   ]
+  },
+  "rede-economia|10 cafe capsulas coracoes cx unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Café Cápsulas 3 CORAÇÕES Cx c/10 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.98
+    }
+   ]
+  },
+  "rede-economia|100 bom de folhas papel pety rolos toalha": {
+   "mercadoId": "rede-economia",
+   "nome": "Toalha de Papel BOM PETY 100 Folhas c/2 Rolos",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.98
+    }
+   ]
+  },
+  "rede-economia|100g adocado chinezinho coco flocos ralado umido": {
+   "mercadoId": "rede-economia",
+   "nome": "Coco Ralado Flocos Úmido e Adoçado CHINEZINHO 100g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.99
+    }
+   ]
+  },
+  "rede-economia|100g adocado coco italianinho ralado umido": {
+   "mercadoId": "rede-economia",
+   "nome": "Coco Ralado ITALIANINHO Úmido e Adoçado 100g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.99
+    }
+   ]
+  },
+  "rede-economia|100g azeitona caroco italianinho sch verde": {
+   "mercadoId": "rede-economia",
+   "nome": "Azeitona Verde ITALIANINHO s/Caroço Sch 100g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.49
+    }
+   ]
+  },
+  "rede-economia|100g biscoito newafer piraque": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Newafer PIRAQUÊ 100g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.59
+    }
+   ]
+  },
+  "rede-economia|100g biscoito piraque sabores salgadinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito PIRAQUÊ Salgadinho 100g Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.89
+    }
+   ]
+  },
+  "rede-economia|100g biscoito piraque sabores wafer": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Wafer PIRAQUÊ 100g Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.39
+    }
+   ]
+  },
+  "rede-economia|100g champignon fatiado italianinho sch": {
+   "mercadoId": "rede-economia",
+   "nome": "Champignon ITALIANINHO Fatiado Sch 100g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.99
+    }
+   ]
+  },
+  "rede-economia|100g chinezinho microondas pipoca sabores": {
+   "mercadoId": "rede-economia",
+   "nome": "Pipoca Microondas CHINEZINHO 100g Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.49
+    }
+   ]
+  },
+  "rede-economia|100g perdigao steak": {
+   "mercadoId": "rede-economia",
+   "nome": "Steak PERDIGÃO 100g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.49
+    }
+   ]
+  },
+  "rede-economia|100g seara steak": {
+   "mercadoId": "rede-economia",
+   "nome": "Steak SEARA 100g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.29
+    }
+   ]
+  },
+  "rede-economia|100l 15 30 50l citronela de forte lixo mais ou saco unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Saco de Lixo MAIS FORTE Citronela 50L c/30 Unid ou 100L c/15 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.99
+    }
+   ]
+  },
+  "rede-economia|100l de forte lixo mais preto saco unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Saco de Lixo MAIS FORTE Preto 100L 5 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.98
+    }
+   ]
+  },
+  "rede-economia|100ml concentrado limpador perfumado veja": {
+   "mercadoId": "rede-economia",
+   "nome": "Limpador VEJA Perfumado Concentrado 100ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.99
+    }
+   ]
+  },
+  "rede-economia|102 de filtro melitta papel": {
+   "mercadoId": "rede-economia",
+   "nome": "Filtro de Papel MELITTA 102",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.79
+    }
+   ]
+  },
+  "rede-economia|103 de filtro melitta papel": {
+   "mercadoId": "rede-economia",
+   "nome": "Filtro de Papel MELITTA 103",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.98
+    }
+   ]
+  },
+  "rede-economia|10g cha chinezinho sabores": {
+   "mercadoId": "rede-economia",
+   "nome": "Chá CHINEZINHO 10g Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.29
+    }
+   ]
+  },
+  "rede-economia|11 12 20m carinho dupla higienico leve pague papel rolos": {
+   "mercadoId": "rede-economia",
+   "nome": "Papel Higiênico CARINHO 20m F. Dupla Leve 12 Pague 11 Rolos",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.98
+    }
+   ]
+  },
+  "rede-economia|11 12 20m dupla higienico leve neve pague papel rolos": {
+   "mercadoId": "rede-economia",
+   "nome": "Papel Higiênico NEVE F. Dupla 20m Leve 12 Pague 11 Rolos",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 16.98
+    }
+   ]
+  },
+  "rede-economia|110g empanado recheado seara": {
+   "mercadoId": "rede-economia",
+   "nome": "Empanado Recheado SEARA 110g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.79
+    }
+   ]
+  },
+  "rede-economia|110g lev magic marilan sabores toast torrada": {
+   "mercadoId": "rede-economia",
+   "nome": "Torrada LEV Magic Toast MARILAN 110g Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.99
+    }
+   ]
+  },
+  "rede-economia|1125ml argentino de orfila vinas vinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Argentino VIÑAS DE ORFILA 1125ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 29.9
+    }
+   ]
+  },
+  "rede-economia|12 20m dupla higienico ole papel rolos": {
+   "mercadoId": "rede-economia",
+   "nome": "Papel Higiênico OLÉ 20m F. Dupla c/12 Rolos",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 10.98
+    }
+   ]
+  },
+  "rede-economia|12 350ml antarctica guarana lata original pack refrigerante unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante Guaraná ANTARCTICA Original Pack c/12 Unid. 350ml Lata",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 35.88
+    }
+   ]
+  },
+  "rede-economia|12 350ml antarctica guarana lata pack refrigerante unid zero": {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante Guaraná ANTARCTICA Zero Pack c/12 Unid. 350ml Lata",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 35.88
+    }
+   ]
+  },
+  "rede-economia|12 473ml brahma cerveja chopp latao pack unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja BRAHMA Chopp Pack c/12 Unid. 473ml Latão",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 52.68
+    }
+   ]
+  },
+  "rede-economia|120g anticarie colgate creme dental maxima protecao": {
+   "mercadoId": "rede-economia",
+   "nome": "Creme Dental COLGATE Máxima Proteção Anticarie 120g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.98,
+     "precoClube": 5.98
+    }
+   ]
+  },
+  "rede-economia|120ml nutri nutritivo oleo ox": {
+   "mercadoId": "rede-economia",
+   "nome": "Óleo Nutritivo Nutri OX 120ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 28.99
+    }
+   ]
+  },
+  "rede-economia|125g coqueiro sardinha": {
+   "mercadoId": "rede-economia",
+   "nome": "Sardinha COQUEIRO 125g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.49
+    }
+   ]
+  },
+  "rede-economia|125g pescador sardinha": {
+   "mercadoId": "rede-economia",
+   "nome": "Sardinha PESCADOR 125g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.39
+    }
+   ]
+  },
+  "rede-economia|130g adria biscoito mousse sabores": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Mousse ADRIA 130g Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.39
+    }
+   ]
+  },
+  "rede-economia|132g biscoito black leite maltado piraque": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Leite Maltado Black PIRAQUÊ 132g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "rede-economia|132g biscoito leite maltado piraque": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Leite Maltado PIRAQUÊ 132g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.29
+    }
+   ]
+  },
+  "rede-economia|137g biscoito marilan pit sabores salgado stop": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Salgado Pit Stop MARILAN 137g Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "rede-economia|14 400ml banheiro limpador sache veja": {
+   "mercadoId": "rede-economia",
+   "nome": "Limpador VEJA Banheiro X-14 Sachê 400ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 11.99
+    }
+   ]
+  },
+  "rede-economia|140g confetes iogurte mix morango vigor": {
+   "mercadoId": "rede-economia",
+   "nome": "Iogurte Mix VIGOR Morango e Confetes 140g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.99
+    }
+   ]
+  },
+  "rede-economia|150ml aerossol axe desodorante masculino": {
+   "mercadoId": "rede-economia",
+   "nome": "Desodorante Aerossol Masculino AXE 150ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 10.98
+    }
+   ]
+  },
+  "rede-economia|150ml aerossol baby blue classic desodorante giovanna": {
+   "mercadoId": "rede-economia",
+   "nome": "Desodorante Aerossol GIOVANNA BABY Blue/Classic 150ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.98
+    }
+   ]
+  },
+  "rede-economia|150ml aerossol desodorante dove": {
+   "mercadoId": "rede-economia",
+   "nome": "Desodorante Aerossol DOVE 150ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 17.98
+    }
+   ]
+  },
+  "rede-economia|150ml aerossol desodorante rexona": {
+   "mercadoId": "rede-economia",
+   "nome": "Desodorante Aerossol REXONA 150ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 15.9
+    }
+   ]
+  },
+  "rede-economia|150ml italianinho molho sabores": {
+   "mercadoId": "rede-economia",
+   "nome": "Molho ITALIANINHO 150ml Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "rede-economia|16 absorvente always basico unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Absorvente ALWAYS Básico 16 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.99
+    }
+   ]
+  },
+  "rede-economia|160g biscoito piraque recheado sabores": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Recheado PIRAQUÊ 160g Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "rede-economia|170g atum coqueiro de pate": {
+   "mercadoId": "rede-economia",
+   "nome": "Patê de Atum COQUEIRO 170g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 10.98
+    }
+   ]
+  },
+  "rede-economia|170g atum coqueiro pedaco": {
+   "mercadoId": "rede-economia",
+   "nome": "Atum Pedaço COQUEIRO 170g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 10.98
+    }
+   ]
+  },
+  "rede-economia|170g atum coqueiro ralado": {
+   "mercadoId": "rede-economia",
+   "nome": "Atum Ralado COQUEIRO 170g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.98
+    }
+   ]
+  },
+  "rede-economia|170g aveia farinha italianinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Aveia Farinha ITALIANINHO 170g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "rede-economia|170g cilindro parmesao queijo vigor": {
+   "mercadoId": "rede-economia",
+   "nome": "Queijo Parmesão Cilindro VIGOR 170g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 27.98
+    }
+   ]
+  },
+  "rede-economia|175ml 200ml pantene shampoo": {
+   "mercadoId": "rede-economia",
+   "nome": "Shampoo PANTENE 175ml/200ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 15.98
+    }
+   ]
+  },
+  "rede-economia|184g biscoito cracker cream piraque": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Cream Cracker PIRAQUÊ 184g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.59
+    }
+   ]
+  },
+  "rede-economia|18g em frisco po refresco": {
+   "mercadoId": "rede-economia",
+   "nome": "Refresco em Pó FRISCO 18g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 0.89
+    }
+   ]
+  },
+  "rede-economia|1kg acucar demerara uniao": {
+   "mercadoId": "rede-economia",
+   "nome": "Açúcar Demerara UNIÃO 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.99
+    }
+   ]
+  },
+  "rede-economia|1kg aldente espaguete massa semola": {
+   "mercadoId": "rede-economia",
+   "nome": "Massa Sêmola Espaguete ALDENTE 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.49
+    }
+   ]
+  },
+  "rede-economia|1kg amalia espaguete massa parafuso santa semola": {
+   "mercadoId": "rede-economia",
+   "nome": "Massa Sêmola Espaguete/Parafuso SANTA AMÁLIA 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.49
+    }
+   ]
+  },
+  "rede-economia|1kg chicken de frango mini pct perdigao": {
+   "mercadoId": "rede-economia",
+   "nome": "Mini Chicken de Frango PERDIGÃO PCT 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 21.99
+    }
+   ]
+  },
+  "rede-economia|1kg creme de skala tratamento": {
+   "mercadoId": "rede-economia",
+   "nome": "Creme de Tratamento SKALA 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 11.99,
+     "precoClube": 10.99
+    }
+   ]
+  },
+  "rede-economia|1kg de farinha granfino trigo": {
+   "mercadoId": "rede-economia",
+   "nome": "Farinha de Trigo GRANFINO 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.99
+    }
+   ]
+  },
+  "rede-economia|1kg espaguete galo massa semola": {
+   "mercadoId": "rede-economia",
+   "nome": "Massa Sêmola GALO Espaguete 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.99
+    }
+   ]
+  },
+  "rede-economia|1kg fuba granfino": {
+   "mercadoId": "rede-economia",
+   "nome": "Fubá GRANFINO 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.29
+    }
+   ]
+  },
+  "rede-economia|1l acai sabores sloop sorvete": {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete SLOOP Açaí Sabores 1L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 25.99
+    }
+   ]
+  },
+  "rede-economia|1l ades bebida original soja tp zero": {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Soja ADES Original/Zero TP 1L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.99
+    }
+   ]
+  },
+  "rede-economia|1l casa nacional rodrigues tinto vinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Nacional Tinto CASA RODRIGUES 1L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.99
+    }
+   ]
+  },
+  "rede-economia|1l de galiotto mesa nacional niagara vinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Nacional de Mesa Niágara GALIOTTO 1L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 26.9
+    }
+   ]
+  },
+  "rede-economia|1l de garibaldi integral suco tinto uva": {
+   "mercadoId": "rede-economia",
+   "nome": "Suco Integral GARIBALDI Tinto de Uva 1L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 14.99
+    }
+   ]
+  },
+  "rede-economia|1l limpador perfumado sens veja": {
+   "mercadoId": "rede-economia",
+   "nome": "Limpador VEJA Perfumado Sens 1L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.98
+    }
+   ]
+  },
+  "rede-economia|1p02kg captain congelado foods morango": {
+   "mercadoId": "rede-economia",
+   "nome": "Morango Congelado CAPTAIN FOODS 1,02kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 16.99
+    }
+   ]
+  },
+  "rede-economia|1p35l de galiotto integral selecao suco tinto uva": {
+   "mercadoId": "rede-economia",
+   "nome": "Suco Integral Tinto de Uva Seleção GALIOTTO 1,35L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 15.99
+    }
+   ]
+  },
+  "rede-economia|1p5l caldas moca nestle sorvete": {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete Moça Caldas NESTLÉ 1,5L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 36.9
+    }
+   ]
+  },
+  "rede-economia|1p5l cantina da sangria serra suave tinto": {
+   "mercadoId": "rede-economia",
+   "nome": "Sangria Tinto Suave CANTINA DA SERRA 1,5L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 11.99
+    }
+   ]
+  },
+  "rede-economia|1p5l cha ice lipton sabores tea": {
+   "mercadoId": "rede-economia",
+   "nome": "Chá Ice Tea LIPTON 1,5L Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.99
+    }
+   ]
+  },
+  "rede-economia|1p5l cha leao matte sabores": {
+   "mercadoId": "rede-economia",
+   "nome": "Chá MATTE LEÃO 1,5L Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.19
+    }
+   ]
+  },
+  "rede-economia|1p5l del sabores suco valle": {
+   "mercadoId": "rede-economia",
+   "nome": "Suco DEL VALLE 1,5l Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.29
+    }
+   ]
+  },
+  "rede-economia|1p5l fresh lemon refrigerante sprite": {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante SPRITE Lemon Fresh 1,5L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.69
+    }
+   ]
+  },
+  "rede-economia|1p5l fuze ice leao tea zero": {
+   "mercadoId": "rede-economia",
+   "nome": "Ice Tea Zero LEÃO Fuze 1,5L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.49
+    }
+   ]
+  },
+  "rede-economia|1p5l h2oh refrigerante sabores": {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante H2OH 1,5L Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.09
+    }
+   ]
+  },
+  "rede-economia|1p5l light sabores sloop sorvete": {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete SLOOP Light 1,5L Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 31.9
+    }
+   ]
+  },
+  "rede-economia|1p5l nestle sabores sorvete tradicional": {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete NESTLÉ Tradicional 1,5L Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 21.9
+    }
+   ]
+  },
+  "rede-economia|1p5l sabores sorvete tabem": {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete TÁBEM Sabores 1,5L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 17.99
+    }
+   ]
+  },
+  "rede-economia|1p6kg ace cartucho detergente po": {
+   "mercadoId": "rede-economia",
+   "nome": "Detergente Pó ACE 1,6kg Cartucho",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 13.8
+    }
+   ]
+  },
+  "rede-economia|1p7l amaciante bijou de mon roupas": {
+   "mercadoId": "rede-economia",
+   "nome": "Amaciante de Roupas MON BIJOU 1,7L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.87
+    }
+   ]
+  },
+  "rede-economia|1p8l sabores sloop sorvete specialite": {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete SLOOP SPÉCIALITÉ Sabores 1,8L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 25.99
+    }
+   ]
+  },
+  "rede-economia|200g ami sabor tempero": {
+   "mercadoId": "rede-economia",
+   "nome": "Tempero SABOR AMI 200g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.49
+    }
+   ]
+  },
+  "rede-economia|200g cafe cappuccino coracoes soluvel": {
+   "mercadoId": "rede-economia",
+   "nome": "Café Solúvel Cappuccino 3 CORAÇÕES 200g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.98
+    }
+   ]
+  },
+  "rede-economia|200g cafe cappuccino melitta pt": {
+   "mercadoId": "rede-economia",
+   "nome": "Café Cappuccino MELITTA PT 200g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.98
+    }
+   ]
+  },
+  "rede-economia|200g de pct peito peru sadia soltissimo": {
+   "mercadoId": "rede-economia",
+   "nome": "Peito de Peru Soltissimo SADIA PCT 200g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.99
+    }
+   ]
+  },
+  "rede-economia|200g hemmer mostarda": {
+   "mercadoId": "rede-economia",
+   "nome": "Mostarda HEMMER 200g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.98
+    }
+   ]
+  },
+  "rede-economia|200ml 325ml condicionador kit shampoo skala": {
+   "mercadoId": "rede-economia",
+   "nome": "Kit SKALA Shampoo 325ml + Condicionador 200ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 14.99,
+     "precoClube": 13.99
+    }
+   ]
+  },
+  "rede-economia|200ml anticaspa head shampoo shouders": {
+   "mercadoId": "rede-economia",
+   "nome": "Shampoo Anticaspa HEAD & SHOUDERS 200ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 18.98
+    }
+   ]
+  },
+  "rede-economia|200ml baby fragrancias giovanna hidratante": {
+   "mercadoId": "rede-economia",
+   "nome": "Hidratante GIOVANNA BABY Fragrâncias 200ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 16.98
+    }
+   ]
+  },
+  "rede-economia|200ml chinezinho coco de leite": {
+   "mercadoId": "rede-economia",
+   "nome": "Leite de Coco CHINEZINHO 200ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.59
+    }
+   ]
+  },
+  "rede-economia|200ml coco de italianinho leite": {
+   "mercadoId": "rede-economia",
+   "nome": "Leite de Coco ITALIANINHO 200ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "rede-economia|200ml liquido palmolive sabonete": {
+   "mercadoId": "rede-economia",
+   "nome": "Sabonete Líquido PALMOLIVE 200ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.99
+    }
+   ]
+  },
+  "rede-economia|210g de forno minas waaw waffle": {
+   "mercadoId": "rede-economia",
+   "nome": "Waffle Waaw FORNO DE MINAS 210g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 13.99
+    }
+   ]
+  },
+  "rede-economia|215g agua biscoito gergelim piraque": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Água Gergelim PIRAQUÊ 215g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.79
+    }
+   ]
+  },
+  "rede-economia|215g alho ervas heinz maionese": {
+   "mercadoId": "rede-economia",
+   "nome": "Maionese HEINZ Alho e Ervas 215g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 10.98
+    }
+   ]
+  },
+  "rede-economia|220g air fryer pizza seara": {
+   "mercadoId": "rede-economia",
+   "nome": "Pizza Air Fryer SEARA 220g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 13.99
+    }
+   ]
+  },
+  "rede-economia|220g de geleia italianinho mocoto tp": {
+   "mercadoId": "rede-economia",
+   "nome": "Geleia de Mocotó ITALIANINHO TP 220g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "rede-economia|240g cereal kellogg matinal sucrilhos": {
+   "mercadoId": "rede-economia",
+   "nome": "Cereal Matinal Sucrilhos KELLOGG'S 240g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.99,
+     "precoClube": 7.99
+    }
+   ]
+  },
+  "rede-economia|240g cereal matinal skarchitos sucrilhos": {
+   "mercadoId": "rede-economia",
+   "nome": "Cereal Matinal Sucrilhos SKARCHITOS 240g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.49,
+     "precoClube": 6.99
+    }
+   ]
+  },
+  "rede-economia|240g creme de pantene pentear": {
+   "mercadoId": "rede-economia",
+   "nome": "Creme de Pentear PANTENE 240g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 18.98
+    }
+   ]
+  },
+  "rede-economia|240g de extrato heinz tomate": {
+   "mercadoId": "rede-economia",
+   "nome": "Extrato de Tomate HEINZ 240g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.99
+    }
+   ]
+  },
+  "rede-economia|240g de heinz molho tomate tradicional": {
+   "mercadoId": "rede-economia",
+   "nome": "Molho de Tomate HEINZ Tradicional 240g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.99
+    }
+   ]
+  },
+  "rede-economia|240g de molho quero tomate tradicional": {
+   "mercadoId": "rede-economia",
+   "nome": "Molho de Tomate QUERO Tradicional 240g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 1.99
+    }
+   ]
+  },
+  "rede-economia|240ml condicionador fragrancias ox": {
+   "mercadoId": "rede-economia",
+   "nome": "Condicionador OX Fragrâncias 240ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 13.99,
+     "precoClube": 11.99
+    }
+   ]
+  },
+  "rede-economia|240ml fragrancias ox shampoo": {
+   "mercadoId": "rede-economia",
+   "nome": "Shampoo OX Fragrâncias 240ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 13.99,
+     "precoClube": 11.99
+    }
+   ]
+  },
+  "rede-economia|244g chocolate kitkat multipacks sorvete stick unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete KITKAT Stick 244g Chocolate (Multipacks 4 Unid.)",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 32.99
+    }
+   ]
+  },
+  "rede-economia|250g caseira farofa granfino receita": {
+   "mercadoId": "rede-economia",
+   "nome": "Farofa Receita Caseira GRANFINO 250g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.99
+    }
+   ]
+  },
+  "rede-economia|250g italianinho mel": {
+   "mercadoId": "rede-economia",
+   "nome": "Mel ITALIANINHO 250g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 16.98
+    }
+   ]
+  },
+  "rede-economia|250ml aero desodorante dryon fragrancias": {
+   "mercadoId": "rede-economia",
+   "nome": "Desodorante Aero DRYON 250ml Fragrâncias",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 15.98
+    }
+   ]
+  },
+  "rede-economia|250ml bebida coracoes lactea sabores tp whey": {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Láctea 3 CORAÇÕES Whey Sabores TP 250ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.99
+    }
+   ]
+  },
+  "rede-economia|252 500g cafe graus pilao": {
+   "mercadoId": "rede-economia",
+   "nome": "Café PILÃO 252 Graus 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 32.8
+    }
+   ]
+  },
+  "rede-economia|255g heinz mostarda": {
+   "mercadoId": "rede-economia",
+   "nome": "Mostarda HEINZ 255g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 15.98
+    }
+   ]
+  },
+  "rede-economia|260ml bebida cappuccino classic coracoes gf lactea": {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Láctea 3 CORAÇÕES Classic Cappuccino GF 260ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.99
+    }
+   ]
+  },
+  "rede-economia|269ml absolut bebida frutas gaseificada lata mista sprite vermelhas vodka": {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Mista Gaseificada VODKA ABSOLUT + SPRITE Frutas Vermelhas Lata 269ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.49
+    }
+   ]
+  },
+  "rede-economia|269ml absolut bebida gaseificada lata mista sprite vodka": {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Mista Gaseificada VODKA ABSOLUT + SPRITE Lata 269ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.49
+    }
+   ]
+  },
+  "rede-economia|269ml beats bebida lata mista": {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Mista BEATS Lata 269ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.66
+    }
+   ]
+  },
+  "rede-economia|269ml beats bebida long mista neck": {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Mista BEATS Long Neck 269ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.22
+    }
+   ]
+  },
+  "rede-economia|269ml bebida lata mista sabores schweppes": {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Mista SCHWEPPES Sabores Lata 269ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.99
+    }
+   ]
+  },
+  "rede-economia|269ml coca cola daniels drink jack lata": {
+   "mercadoId": "rede-economia",
+   "nome": "Drink COCA-COLA c/Jack Daniels Lata 269ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.99
+    }
+   ]
+  },
+  "rede-economia|270g completo italianinho tempero": {
+   "mercadoId": "rede-economia",
+   "nome": "Tempero Completo ITALIANINHO 270g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.49
+    }
+   ]
+  },
+  "rede-economia|270g fatiado italianinho palmito pupunha": {
+   "mercadoId": "rede-economia",
+   "nome": "Palmito Pupunha ITALIANINHO Fatiado 270g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 15.98
+    }
+   ]
+  },
+  "rede-economia|270g inteiro palmito palms royal": {
+   "mercadoId": "rede-economia",
+   "nome": "Palmito ROYAL PALMS Inteiro 270g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 25.99
+    }
+   ]
+  },
+  "rede-economia|270g palmito palms picado royal": {
+   "mercadoId": "rede-economia",
+   "nome": "Palmito ROYAL PALMS Picado 270g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 16.99
+    }
+   ]
+  },
+  "rede-economia|270ml creme de pantene tratamento": {
+   "mercadoId": "rede-economia",
+   "nome": "Creme de Tratamento PANTENE 270ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 29.98
+    }
+   ]
+  },
+  "rede-economia|272g de lacta multipacks sonho sorvete stick unid valsa": {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete LACTA Stick 272g Sonho de Valsa (Multipacks 4 Unid.)",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 32.99
+    }
+   ]
+  },
+  "rede-economia|275g chicken de frango mini pct perdigao queijo tradicional": {
+   "mercadoId": "rede-economia",
+   "nome": "Mini Chicken de Frango PERDIGÃO PCT 275g Tradicional/Queijo",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.99
+    }
+   ]
+  },
+  "rede-economia|280g amanteigado biscoito marilan": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Amanteigado MARILAN 280g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.99
+    }
+   ]
+  },
+  "rede-economia|280g de forno minas sabores waffle": {
+   "mercadoId": "rede-economia",
+   "nome": "Waffle FORNO DE MINAS Sabores 280g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 16.99
+    }
+   ]
+  },
+  "rede-economia|28cm 30m de filme pra pvc viagem": {
+   "mercadoId": "rede-economia",
+   "nome": "Filme de PVC PRA VIAGEM 28cm x 30m",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.59
+    }
+   ]
+  },
+  "rede-economia|2l agua sanitaria ype": {
+   "mercadoId": "rede-economia",
+   "nome": "Água Sanitária YPÊ 2L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.98
+    }
+   ]
+  },
+  "rede-economia|2l amaciante ype": {
+   "mercadoId": "rede-economia",
+   "nome": "Amaciante YPÊ 2L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.98
+    }
+   ]
+  },
+  "rede-economia|2l antarctica comum guarana refrigerante zero": {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante Guaraná ANTARCTICA Comum/Zero 2L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.29
+    }
+   ]
+  },
+  "rede-economia|2l bodegao chopp de vinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Chopp de Vinho BODEGÃO 2L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 21.9,
+     "precoClube": 19.9
+    }
+   ]
+  },
+  "rede-economia|2l bodegao nacional suave tinto vinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Tinto Nacional Suave BODEGÃO 2L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 23.9,
+     "precoClube": 21.9
+    }
+   ]
+  },
+  "rede-economia|2l chopp de moon pink vinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Chopp de Vinho PINK MOON 2L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 26.9
+    }
+   ]
+  },
+  "rede-economia|2l cola comum pepsi refrigerante zero": {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante PEPSI Cola Comum/Zero 2L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.79
+    }
+   ]
+  },
+  "rede-economia|2l fanta ou refrigerante sprite": {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante SPRITE ou FANTA 2L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.19
+    }
+   ]
+  },
+  "rede-economia|2l sabores sloop sorvete": {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete SLOOP 2L Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 25.99
+    }
+   ]
+  },
+  "rede-economia|2p2kg ace detergente po sache": {
+   "mercadoId": "rede-economia",
+   "nome": "Detergente Pó ACE 2,2kg Sachê",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 17.8
+    }
+   ]
+  },
+  "rede-economia|2p5l coca cola refrigerante zero": {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante COCA-COLA Zero 2,5L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 10.49
+    }
+   ]
+  },
+  "rede-economia|30 500g de forma integral panco pao": {
+   "mercadoId": "rede-economia",
+   "nome": "Pão de Forma Integral 30% PANCO 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 10.99
+    }
+   ]
+  },
+  "rede-economia|300g air fryer lasanha seara": {
+   "mercadoId": "rede-economia",
+   "nome": "Lasanha Air Fryer SEARA 300g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.99
+    }
+   ]
+  },
+  "rede-economia|300g bacon calabresa cheddar cheese mac sadia": {
+   "mercadoId": "rede-economia",
+   "nome": "Mac 'n Cheese SADIA 300g Cheddar/Calabresa/Bacon",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 11.99
+    }
+   ]
+  },
+  "rede-economia|300g biscoito cracker cream marilan tradicional": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Cream Cracker MARILAN 300g Tradicional",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.99
+    }
+   ]
+  },
+  "rede-economia|300g bisnaguinha originais panco": {
+   "mercadoId": "rede-economia",
+   "nome": "Bisnaguinha Originais PANCO 300g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.99
+    }
+   ]
+  },
+  "rede-economia|300g bolo panco pct sabores": {
+   "mercadoId": "rede-economia",
+   "nome": "Bolo PANCO Pct 300g Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 11.99
+    }
+   ]
+  },
+  "rede-economia|300g capilar mascara ox": {
+   "mercadoId": "rede-economia",
+   "nome": "Máscara Capilar OX 300g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.98,
+     "precoClube": 17.98
+    }
+   ]
+  },
+  "rede-economia|300g chicken crispy seara": {
+   "mercadoId": "rede-economia",
+   "nome": "Chicken Crispy SEARA 300g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 10.98
+    }
+   ]
+  },
+  "rede-economia|300g crocante de frango nuggets original queijo sadia": {
+   "mercadoId": "rede-economia",
+   "nome": "Nuggets de Frango SADIA 300g Original/Queijo/Crocante",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 11.99
+    }
+   ]
+  },
+  "rede-economia|300g ketchup pramesa": {
+   "mercadoId": "rede-economia",
+   "nome": "Ketchup PRAMESA 300g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.59
+    }
+   ]
+  },
+  "rede-economia|300g mabel rosquinhas sabores": {
+   "mercadoId": "rede-economia",
+   "nome": "Rosquinhas MABEL 300g Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.49
+    }
+   ]
+  },
+  "rede-economia|300g menu meu perdigao": {
+   "mercadoId": "rede-economia",
+   "nome": "Meu Menu PERDIGÃO 300g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 10.99
+    }
+   ]
+  },
+  "rede-economia|300g molho pramesa refogado sabores": {
+   "mercadoId": "rede-economia",
+   "nome": "Molho Refogado PRAMESA Sabores 300g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.29
+    }
+   ]
+  },
+  "rede-economia|300ml bebida ice mista syn": {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Mista SYN Ice 300ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.99
+    }
+   ]
+  },
+  "rede-economia|30cm 4m aluminio papel pra viagem": {
+   "mercadoId": "rede-economia",
+   "nome": "Papel Alumínio PRA VIAGEM 30cm x 4m",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.49
+    }
+   ]
+  },
+  "rede-economia|315g condicionador kit palmolive shampoo": {
+   "mercadoId": "rede-economia",
+   "nome": "Kit Shampoo + Condicionador PALMOLIVE 315g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.99
+    }
+   ]
+  },
+  "rede-economia|32 absorvente always leve menos noturno pague": {
+   "mercadoId": "rede-economia",
+   "nome": "Absorvente ALWAYS Noturno Leve 32 Pague Menos",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 27.98
+    }
+   ]
+  },
+  "rede-economia|320g de heinz molho rustico tomate": {
+   "mercadoId": "rede-economia",
+   "nome": "Molho de Tomate HEINZ Rústico 320g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 13.98
+    }
+   ]
+  },
+  "rede-economia|320g hemmer ketchup tradicional": {
+   "mercadoId": "rede-economia",
+   "nome": "Ketchup HEMMER 320g Tradicional",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.99
+    }
+   ]
+  },
+  "rede-economia|32p5g caldo sazon": {
+   "mercadoId": "rede-economia",
+   "nome": "Caldo SAZÔN 32,5g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.99
+    }
+   ]
+  },
+  "rede-economia|330ml alcool cero cerveja corona long neck sunbrew zero": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja CORONA Cero Sunbrew Zero Álcool Long Neck 330ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.99
+    }
+   ]
+  },
+  "rede-economia|330ml artois cerveja gold long neck pure stella": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja Pure Gold STELLA ARTOIS 330ml Long Neck",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.29
+    }
+   ]
+  },
+  "rede-economia|330ml cerveja corona extra long neck": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja CORONA Extra 330ml Long Neck",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.99
+    }
+   ]
+  },
+  "rede-economia|330ml cerveja gluten lager long neck praya sem": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja PRAYA Lager Sem Glúten 330ml Long Neck",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.29
+    }
+   ]
+  },
+  "rede-economia|330ml cerveja heineken long neck ultimate": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja HEINEKEN Ultimate 330ml Long Neck",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.99
+    }
+   ]
+  },
+  "rede-economia|330ml cerveja long malte neck puro spaten": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja SPATEN Puro Malte 330ml Long Neck",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.99
+    }
+   ]
+  },
+  "rede-economia|330ml cerveja long michelob neck ultra": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja MICHELOB Ultra 330ml Long Neck",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.99
+    }
+   ]
+  },
+  "rede-economia|350g artesanale de forma panco pao": {
+   "mercadoId": "rede-economia",
+   "nome": "Pão de Forma PANCO Artesanale 350g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.99
+    }
+   ]
+  },
+  "rede-economia|350ml acucar coca cola lata original pack refrigerante sem unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante COCA-COLA Pack c/6 Unid. 350ml Lata Original/ Sem Açúcar",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 24.96
+    }
+   ]
+  },
+  "rede-economia|350ml alcool cerveja itaipava lata zero": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja ITAIPAVA Zero Álcool 350ml Lata",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.99
+    }
+   ]
+  },
+  "rede-economia|350ml cerveja heineken lata ultimate": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja HEINEKEN Ultimate 350ml Lata",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.29
+    }
+   ]
+  },
+  "rede-economia|350ml fanta laranja pack refrigerante unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante FANTA Laranja Pack c/6 Unid. 350ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 18.96
+    }
+   ]
+  },
+  "rede-economia|350ml lata refrigerante schweppes": {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante SCHWEPPES 350ml Lata",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.29
+    }
+   ]
+  },
+  "rede-economia|355ml cerveja gluten gold long neck sem therezopolis": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja THEREZÓPOLIS Gold Sem Glúten Long Neck 355ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.33
+    }
+   ]
+  },
+  "rede-economia|35g azul cebola chips faixa lactose parmesao salsa zero": {
+   "mercadoId": "rede-economia",
+   "nome": "Chips Parmesão FAIXA AZUL Zero Lactose Cebola e Salsa 35g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 13.49
+    }
+   ]
+  },
+  "rede-economia|360g biscoito cracker cream renata": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Cream Cracker RENATA 360g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.99
+    }
+   ]
+  },
+  "rede-economia|397g heinz ketchup": {
+   "mercadoId": "rede-economia",
+   "nome": "Ketchup HEINZ 397g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 13.98
+    }
+   ]
+  },
+  "rede-economia|3d 70g creme dental oral white": {
+   "mercadoId": "rede-economia",
+   "nome": "Creme Dental ORAL B 3D White 70g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.49
+    }
+   ]
+  },
+  "rede-economia|3l coca cola refrigerante": {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante COCA-COLA 3L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 11.79
+    }
+   ]
+  },
+  "rede-economia|3l lava roupas saponi": {
+   "mercadoId": "rede-economia",
+   "nome": "Lava Roupas SAPONI 3L",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 15.9
+    }
+   ]
+  },
+  "rede-economia|400g batata bem brasil congelada mais": {
+   "mercadoId": "rede-economia",
+   "nome": "Batata Congelada BEM BRASIL Mais Batata 400g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.99
+    }
+   ]
+  },
+  "rede-economia|400g branca canjica chinezinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Canjica Branca CHINEZINHO 400g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "rede-economia|400g chinezinho de milho nacional pipoca": {
+   "mercadoId": "rede-economia",
+   "nome": "Milho de Pipoca Nacional CHINEZINHO 400g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.59
+    }
+   ]
+  },
+  "rede-economia|400g chinezinho ervilha partida": {
+   "mercadoId": "rede-economia",
+   "nome": "Ervilha Partida CHINEZINHO 400g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.89
+    }
+   ]
+  },
+  "rede-economia|400g de forma integral pao visconti": {
+   "mercadoId": "rede-economia",
+   "nome": "Pão de Forma VISCONTI 400g Integral",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.99
+    }
+   ]
+  },
+  "rede-economia|400g de forma pao tradicional visconti": {
+   "mercadoId": "rede-economia",
+   "nome": "Pão de Forma VISCONTI 400g Tradicional",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.99
+    }
+   ]
+  },
+  "rede-economia|400g heinz maionese tradicional": {
+   "mercadoId": "rede-economia",
+   "nome": "Maionese HEINZ Tradicional 400g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.9
+    }
+   ]
+  },
+  "rede-economia|400g ketchup picante pramesa": {
+   "mercadoId": "rede-economia",
+   "nome": "Ketchup PRAMESA Picante 400g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.59
+    }
+   ]
+  },
+  "rede-economia|400g ketchup quero tradicional": {
+   "mercadoId": "rede-economia",
+   "nome": "Ketchup QUERO 400g Tradicional",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.49
+    }
+   ]
+  },
+  "rede-economia|400ml cozinha desengordurante limpador sache veja": {
+   "mercadoId": "rede-economia",
+   "nome": "Limpador Desengordurante VEJA Cozinha Sachê 400ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 11.99
+    }
+   ]
+  },
+  "rede-economia|40g cafe ch coracoes soluvel tradicional": {
+   "mercadoId": "rede-economia",
+   "nome": "Café Solúvel 3 CORAÇÕES Tradicional ch 40g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.99
+    }
+   ]
+  },
+  "rede-economia|40g cafe ch pimpinela soluvel tradicional": {
+   "mercadoId": "rede-economia",
+   "nome": "Café Solúvel PIMPINELA Tradicional ch 40g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.99
+    }
+   ]
+  },
+  "rede-economia|40g cafe melitta soluvel": {
+   "mercadoId": "rede-economia",
+   "nome": "Café Solúvel MELITTA 40g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.49
+    }
+   ]
+  },
+  "rede-economia|40g cafe pilao soluvel tradicional": {
+   "mercadoId": "rede-economia",
+   "nome": "Café Solúvel PILÃO Tradicional 40g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.98
+    }
+   ]
+  },
+  "rede-economia|40m dupla higienico mimmo papel rolos": {
+   "mercadoId": "rede-economia",
+   "nome": "Papel Higiênico MIMMO 40m F. Dupla c/6 Rolos",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 11.99
+    }
+   ]
+  },
+  "rede-economia|414g biscoito cristal delicita vitarella": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito VITARELLA Cristal Delicitá 414g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.99
+    }
+   ]
+  },
+  "rede-economia|44 multiuso pano reutilizavel rolo toalex unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Pano Multiuso Reutilizável TOALEX Rolo c/ 44 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.98
+    }
+   ]
+  },
+  "rede-economia|440g 460g pizza sabores sadia": {
+   "mercadoId": "rede-economia",
+   "nome": "Pizza SADIA 440g/460g Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 21.99
+    }
+   ]
+  },
+  "rede-economia|450g fermentado leite unid vigor": {
+   "mercadoId": "rede-economia",
+   "nome": "Leite Fermentado VIGOR 450g c/6 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.99
+    }
+   ]
+  },
+  "rede-economia|450ml 500ml bril desinfetante leve pague pinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Desinfetante PINHO BRIL Leve 500ml Pague 450ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.98
+    }
+   ]
+  },
+  "rede-economia|450ml cremoso multiuso sapolio": {
+   "mercadoId": "rede-economia",
+   "nome": "SAPÓLIO Cremoso Multiuso 450ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 11.98
+    }
+   ]
+  },
+  "rede-economia|45cm 4m aluminio papel pra viagem": {
+   "mercadoId": "rede-economia",
+   "nome": "Papel Alumínio PRA VIAGEM 45cm x 4m",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.49
+    }
+   ]
+  },
+  "rede-economia|45g aco bombril de esponja": {
+   "mercadoId": "rede-economia",
+   "nome": "Esponja de Aço BOMBRIL 45g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.29
+    }
+   ]
+  },
+  "rede-economia|45g azedinho fini morango multipacks sorvete stick tubes unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete FINI Tubes Stick 45g Morango Azedinho (Multipacks 8 Unid.)",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 32.99
+    }
+   ]
+  },
+  "rede-economia|45g baton chocolate multipacks sorvete stick unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete BATON Stick 45g Chocolate (Multipacks 8 Unid.)",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 32.99
+    }
+   ]
+  },
+  "rede-economia|460g brasileira calabresa cx moida napolitana perdigao pizza": {
+   "mercadoId": "rede-economia",
+   "nome": "Pizza PERDIGÃO CX 460g Brasileira/Calabresa Moída/Napolitana",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.99
+    }
+   ]
+  },
+  "rede-economia|460g pizza sadia": {
+   "mercadoId": "rede-economia",
+   "nome": "Pizza SADIA 460g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 21.99,
+     "precoClube": 19.99
+    }
+   ]
+  },
+  "rede-economia|460g pizza seara": {
+   "mercadoId": "rede-economia",
+   "nome": "Pizza SEARA 460g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 18.99
+    }
+   ]
+  },
+  "rede-economia|473ml alcool brahma cerveja latao zero": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja BRAHMA Zero Álcool 473ml Latão",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "rede-economia|473ml amstel cerveja lata malte puro": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja AMSTEL Puro Malte 473ml Lata",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.99
+    }
+   ]
+  },
+  "rede-economia|473ml amstel cerveja lata ultra": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja AMSTEL Ultra 473ml Lata",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.79
+    }
+   ]
+  },
+  "rede-economia|473ml antarctica cerveja latao original": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja ANTARCTICA Original 473ml Latão",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.79
+    }
+   ]
+  },
+  "rede-economia|473ml artois cerveja gold latao pure stella": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja Pure Gold STELLA ARTOIS 473ml Latão",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.99
+    }
+   ]
+  },
+  "rede-economia|473ml bohemia cerveja latao": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja BOHEMIA Latão 473ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.32
+    }
+   ]
+  },
+  "rede-economia|473ml brahma cerveja duplo latao malte": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja BRAHMA Duplo Malte 473ml Latão",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.29
+    }
+   ]
+  },
+  "rede-economia|473ml cerveja gluten gold latao sem therezopolis": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja THEREZÓPOLIS Gold Sem Glúten Latão 473ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.83
+    }
+   ]
+  },
+  "rede-economia|473ml cerveja itaipava latao pilsen": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja ITAIPAVA Pilsen 473ml Latão",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.59
+    }
+   ]
+  },
+  "rede-economia|473ml cerveja latao lokal pilsen": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja LOKAL Pilsen 473ml Latão",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.39
+    }
+   ]
+  },
+  "rede-economia|473ml cerveja latao malte origem petra puro": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja PETRA Origem Puro Malte 473ml Latão",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "rede-economia|473ml cerveja latao malte puro spaten": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja SPATEN Puro Malte 473ml Latão",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.49
+    }
+   ]
+  },
+  "rede-economia|473ml cerveja latao spaten": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja SPATEN Latão 473ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.99
+    }
+   ]
+  },
+  "rede-economia|500g adria de italianissima lasanha massa": {
+   "mercadoId": "rede-economia",
+   "nome": "Massa de Lasanha Italianíssima ADRIA 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 10.98
+    }
+   ]
+  },
+  "rede-economia|500g amalia espaguete massa santa semola": {
+   "mercadoId": "rede-economia",
+   "nome": "Massa Sêmola Espaguete SANTA AMÁLIA 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.29
+    }
+   ]
+  },
+  "rede-economia|500g amalia massa ovos pct santa": {
+   "mercadoId": "rede-economia",
+   "nome": "Massa c/Ovos SANTA AMÁLIA Pct 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.49
+    }
+   ]
+  },
+  "rede-economia|500g bacon frango linguica pernil seara": {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Pernil Frango e Bacon SEARA 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.98
+    }
+   ]
+  },
+  "rede-economia|500g becel margarina": {
+   "mercadoId": "rede-economia",
+   "nome": "Margarina BECEL 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 13.99
+    }
+   ]
+  },
+  "rede-economia|500g biquinho linguica pernil pimenta seara": {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Pernil Pimenta Biquinho SEARA 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.98
+    }
+   ]
+  },
+  "rede-economia|500g clara de dona flocao milho": {
+   "mercadoId": "rede-economia",
+   "nome": "Flocão de Milho DONA CLARA 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.99
+    }
+   ]
+  },
+  "rede-economia|500g claybom manteiga margarina ou sabor sal": {
+   "mercadoId": "rede-economia",
+   "nome": "Margarina CLAYBOM c/Sal ou Sabor Manteiga 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.99
+    }
+   ]
+  },
+  "rede-economia|500g cremosa margarina qualy": {
+   "mercadoId": "rede-economia",
+   "nome": "Margarina Cremosa QUALY 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 10.99
+    }
+   ]
+  },
+  "rede-economia|500g cremosy margarina": {
+   "mercadoId": "rede-economia",
+   "nome": "Margarina CREMOSY 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.98
+    }
+   ]
+  },
+  "rede-economia|500g de flocao granfino milho": {
+   "mercadoId": "rede-economia",
+   "nome": "Flocão de Milho GRANFINO 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.99
+    }
+   ]
+  },
+  "rede-economia|500g de forma panco pao premium": {
+   "mercadoId": "rede-economia",
+   "nome": "Pão de Forma Premium PANCO 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.99
+    }
+   ]
+  },
+  "rede-economia|500g de granfino milho pipoca": {
+   "mercadoId": "rede-economia",
+   "nome": "Milho de Pipoca GRANFINO 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.49
+    }
+   ]
+  },
+  "rede-economia|500g ervilha granfino partida": {
+   "mercadoId": "rede-economia",
+   "nome": "Ervilha Partida GRANFINO 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.79
+    }
+   ]
+  },
+  "rede-economia|500g espaguete fidelinho massa nosso ovos padre parafuso pena piraque": {
+   "mercadoId": "rede-economia",
+   "nome": "Massa c/Ovos PIRAQUÊ 500g Parafuso/Pena Fidelinho/ Espaguete/ Padre Nosso",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.89
+    }
+   ]
+  },
+  "rede-economia|500g feijao granfino vermelho": {
+   "mercadoId": "rede-economia",
+   "nome": "Feijão Vermelho GRANFINO 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.49
+    }
+   ]
+  },
+  "rede-economia|500g forma milho panco pao": {
+   "mercadoId": "rede-economia",
+   "nome": "Pão Forma Milho PANCO 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.99
+    }
+   ]
+  },
+  "rede-economia|500g hemmer maionese": {
+   "mercadoId": "rede-economia",
+   "nome": "Maionese HEMMER 500g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.99
+    }
+   ]
+  },
+  "rede-economia|500ml 750ml antisseptico bucal colgate fresh leve mint pague plax": {
+   "mercadoId": "rede-economia",
+   "nome": "Antisséptico Bucal COLGATE Plax Fresh Mint Leve 750ml Pague 500ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 21.9
+    }
+   ]
+  },
+  "rede-economia|500ml agua crystal gas mineral": {
+   "mercadoId": "rede-economia",
+   "nome": "Água Mineral CRYSTAL S/Gás 500ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 1.59
+    }
+   ]
+  },
+  "rede-economia|500ml ativo cloro kit leve pague saponi": {
+   "mercadoId": "rede-economia",
+   "nome": "Kit SAPONI Cloro Ativo 500ml Leve 3 Pague 2",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 10.9
+    }
+   ]
+  },
+  "rede-economia|500ml azeite cocinero extra virgem": {
+   "mercadoId": "rede-economia",
+   "nome": "Azeite Extra Virgem COCINERO 500ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 23.98
+    }
+   ]
+  },
+  "rede-economia|500ml classic facil kit limpeza multiuso unid ype": {
+   "mercadoId": "rede-economia",
+   "nome": "Kit Limpeza Fácil Multiuso Classic YPÊ c/ 4 Unid. 500ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 15.96
+    }
+   ]
+  },
+  "rede-economia|500ml gatorade isotonico sabores unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Isotônico GATORADE 500ml 6 Unid. Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 32.94
+    }
+   ]
+  },
+  "rede-economia|500ml limpador multiuso ype": {
+   "mercadoId": "rede-economia",
+   "nome": "Limpador Multiuso YPÊ 500ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.49
+    }
+   ]
+  },
+  "rede-economia|50g parmesao queijo ralado vigor": {
+   "mercadoId": "rede-economia",
+   "nome": "Queijo Ralado Parmesão VIGOR 50g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.99
+    }
+   ]
+  },
+  "rede-economia|50ml baby blue classic desodorante giovanna on roll": {
+   "mercadoId": "rede-economia",
+   "nome": "Desodorante Roll-On GIOVANNA BABY Blue/Classic 50ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.59
+    }
+   ]
+  },
+  "rede-economia|510ml acucar agua crystal saborizada": {
+   "mercadoId": "rede-economia",
+   "nome": "Água Saborizada CRYSTAL s/Açúcar 510ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.19
+    }
+   ]
+  },
+  "rede-economia|52g cafe capsulas uniao": {
+   "mercadoId": "rede-economia",
+   "nome": "Cápsulas Café UNIÃO 52g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 15.98
+    }
+   ]
+  },
+  "rede-economia|550ml antarctica cerveja latao": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja ANTARCTICA Latão 550ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.59
+    }
+   ]
+  },
+  "rede-economia|600g airfryer batata congelada mccain": {
+   "mercadoId": "rede-economia",
+   "nome": "Batata Congelada MCCAIN AirFryer 600g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 17.99
+    }
+   ]
+  },
+  "rede-economia|600g apimentada linguica pernil seara": {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Pernil Apimentada SEARA 600g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 14.98
+    }
+   ]
+  },
+  "rede-economia|600g bolonhesa calabresa frango lasanha perdigao": {
+   "mercadoId": "rede-economia",
+   "nome": "Lasanha PERDIGÃO 600g Bolonhesa/Calabresa/Frango",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 15.98
+    }
+   ]
+  },
+  "rede-economia|600g frango linguica seara": {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Frango SEARA 600g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 14.98
+    }
+   ]
+  },
+  "rede-economia|600g lasanha sabores sadia": {
+   "mercadoId": "rede-economia",
+   "nome": "Lasanha SADIA 600g Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 18.98
+    }
+   ]
+  },
+  "rede-economia|600g lasanha sabores seara": {
+   "mercadoId": "rede-economia",
+   "nome": "Lasanha SEARA 600g Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 16.99
+    }
+   ]
+  },
+  "rede-economia|600g linguica pernil seara": {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Pernil SEARA 600g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 14.98
+    }
+   ]
+  },
+  "rede-economia|600g linguica seara suina": {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Suina SEARA 600g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 14.98
+    }
+   ]
+  },
+  "rede-economia|600g linguica seara toscana": {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Toscana SEARA 600g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 14.98
+    }
+   ]
+  },
+  "rede-economia|600ml chopp de moon pink vinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Chopp de Vinho PINK MOON 600ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.99
+    }
+   ]
+  },
+  "rede-economia|60g sazon tempero": {
+   "mercadoId": "rede-economia",
+   "nome": "Tempero SAZÔN 60g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.49
+    }
+   ]
+  },
+  "rede-economia|65g baunilha cx nestle oreo picole unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Picolé Baunilha Oreo NESTLÉ 4 Unid. Cx 65g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 31.99
+    }
+   ]
+  },
+  "rede-economia|65ml adocante liquido sucralose uniao": {
+   "mercadoId": "rede-economia",
+   "nome": "Adoçante Líquido UNIÃO Sucralose 65ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.98
+    }
+   ]
+  },
+  "rede-economia|660ml alcool bebida cereser gaseificada maca sem verde": {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Gaseificada Maçã Verde CERESER Sem Álcool 660ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 27.9
+    }
+   ]
+  },
+  "rede-economia|660ml branco chuva de espumante maca nacional prata uva": {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Nacional Branco Macã e Uva CHUVA DE PRATA 660ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 24.9
+    }
+   ]
+  },
+  "rede-economia|660ml celebrate sidra": {
+   "mercadoId": "rede-economia",
+   "nome": "Sidra CELEBRATE 660ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 13.99
+    }
+   ]
+  },
+  "rede-economia|660ml cereser maca sidra": {
+   "mercadoId": "rede-economia",
+   "nome": "Sidra CERESER Maçã 660ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 22.9
+    }
+   ]
+  },
+  "rede-economia|660ml espumante nacional primicias": {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Nacional PRIMÍCIAS 660ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 24.99
+    }
+   ]
+  },
+  "rede-economia|672g defumado frango hamburguer perdigao tradicional": {
+   "mercadoId": "rede-economia",
+   "nome": "Hambúrguer PERDIGÃO 672g Tradicional/Defumado/Frango",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 18.99
+    }
+   ]
+  },
+  "rede-economia|68g cebola chinezinho creme de": {
+   "mercadoId": "rede-economia",
+   "nome": "Creme de Cebola CHINEZINHO 68g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.99
+    }
+   ]
+  },
+  "rede-economia|700g air batata bem brasil congelada fryer": {
+   "mercadoId": "rede-economia",
+   "nome": "Batata Congelada BEM BRASIL Air Fryer 700g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 16.99
+    }
+   ]
+  },
+  "rede-economia|700g brasa de linguica na perdigao pernil": {
+   "mercadoId": "rede-economia",
+   "nome": "Linguiça de Pernil NA BRASA PERDIGÃO 700g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 24.99
+    }
+   ]
+  },
+  "rede-economia|700g brasa linguica na perdigao suina": {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Suína NA BRASA PERDIGÃO 700g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.99
+    }
+   ]
+  },
+  "rede-economia|700g congelada linguica sadia suina": {
+   "mercadoId": "rede-economia",
+   "nome": "Linguiça Suína Congelada SADIA 700g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 18.99
+    }
+   ]
+  },
+  "rede-economia|700g frango linguica sadia": {
+   "mercadoId": "rede-economia",
+   "nome": "Linguiça Frango SADIA 700g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 17.99
+    }
+   ]
+  },
+  "rede-economia|700g linguica sadia toscana": {
+   "mercadoId": "rede-economia",
+   "nome": "Linguiça Toscana SADIA 700g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 22.99
+    }
+   ]
+  },
+  "rede-economia|70g cup instantanea massa noodles": {
+   "mercadoId": "rede-economia",
+   "nome": "Massa Instantânea CUP NOODLES 70g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.99
+    }
+   ]
+  },
+  "rede-economia|72g bites cx mini nestle oreo sorvete": {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete Oreo Mini Bites NESTLÉ Cx 72g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 21.99
+    }
+   ]
+  },
+  "rede-economia|743g heinz ketchup": {
+   "mercadoId": "rede-economia",
+   "nome": "Ketchup HEINZ 743g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 17.99
+    }
+   ]
+  },
+  "rede-economia|750g hemmer ketchup tradicional": {
+   "mercadoId": "rede-economia",
+   "nome": "Ketchup HEMMER 750g Tradicional",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 16.99
+    }
+   ]
+  },
+  "rede-economia|750ml alcool casillero chileno del diablo espumante zero": {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Chileno CASILLERO DEL DIABLO Zero Álcool 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 69.9
+    }
+   ]
+  },
+  "rede-economia|750ml alcool espumante garibaldi ice prosecco zero": {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Prosecco GARIBALDI Ice Zero Álcool 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 29.9
+    }
+   ]
+  },
+  "rede-economia|750ml alcool espumante garibaldi prosecco rose zero": {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Prosecco GARIBALDI Rosé Zero Álcool 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 44.9
+    }
+   ]
+  },
+  "rede-economia|750ml andes chileno de hacienda los special vinho wine": {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Chileno HACIENDA DE LOS ANDES Special Wine 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 23.9
+    }
+   ]
+  },
+  "rede-economia|750ml argentino blend torreo vinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Argentino BLEND TORREO 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 22.9
+    }
+   ]
+  },
+  "rede-economia|750ml argentino de jardin malbec pecados vinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Argentino JARDÍN DE PECADOS Malbec 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 33.9
+    }
+   ]
+  },
+  "rede-economia|750ml argentino de jardin pecados vinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Argentino JARDÍN DE PECADOS 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 29.9
+    }
+   ]
+  },
+  "rede-economia|750ml argentino demencia finjamos vinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Argentino FINJAMOS DEMENCIA 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 43.9
+    }
+   ]
+  },
+  "rede-economia|750ml argentino trivento vinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Argentino TRIVENTO 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 49.9
+    }
+   ]
+  },
+  "rede-economia|750ml branco espumante garibaldi moscatel nacional": {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Nacional GARIBALDI Moscatel Branco 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 43.99
+    }
+   ]
+  },
+  "rede-economia|750ml casa espumante nacional perini": {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Nacional CASA PERINI 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 49.9
+    }
+   ]
+  },
+  "rede-economia|750ml casillero chileno del diablo vinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Chileno CASILLERO DEL DIABLO 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 44.9
+    }
+   ]
+  },
+  "rede-economia|750ml desinfetante harpic plus power": {
+   "mercadoId": "rede-economia",
+   "nome": "Desinfetante HARPIC Power Plus 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 15.99
+    }
+   ]
+  },
+  "rede-economia|750ml espumante floratta garibaldi nacional rose": {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Nacional Rosé GARIBALDI Floratta 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 40.99
+    }
+   ]
+  },
+  "rede-economia|750ml espumante garibaldi prosecco": {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Prosecco GARIBALDI 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 39.9
+    }
+   ]
+  },
+  "rede-economia|750ml frisante moon pink": {
+   "mercadoId": "rede-economia",
+   "nome": "Frisante PINK MOON 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 16.99
+    }
+   ]
+  },
+  "rede-economia|750ml limpador multiuso tradicional veja": {
+   "mercadoId": "rede-economia",
+   "nome": "Limpador VEJA Multiuso Tradicional 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.98
+    }
+   ]
+  },
+  "rede-economia|75g adria instantaneo massa pct": {
+   "mercadoId": "rede-economia",
+   "nome": "Massa Instantâneo ADRIA Pct 75g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.49
+    }
+   ]
+  },
+  "rede-economia|75g biscoito de goiaba piraque roladinho": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Roladinho de Goiaba PIRAQUÊ 75g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.79
+    }
+   ]
+  },
+  "rede-economia|78g chokito cx nestle sorvete": {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete Chokito NESTLÉ Cx 78g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 15.99
+    }
+   ]
+  },
+  "rede-economia|80g albany gelato sabonete": {
+   "mercadoId": "rede-economia",
+   "nome": "Sabonete Gelato ALBANY 80g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.19
+    }
+   ]
+  },
+  "rede-economia|80g biscoito chocolate cobertura de leite maltado piraque": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Leite Maltado c/ Cobertura de Chocolate PIRAQUÊ 80g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.99
+    }
+   ]
+  },
+  "rede-economia|80g biscoito cookie piraque sabores": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Cookie PIRAQUÊ 80g Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.99
+    }
+   ]
+  },
+  "rede-economia|80g biscoito marilan recheado sabores teens": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Recheado Teens MARILAN 80g Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 5.29
+    }
+   ]
+  },
+  "rede-economia|81g biscoito minueto wafer": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Wafer MINUETO 81g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.59
+    }
+   ]
+  },
+  "rede-economia|820g de forno minas pao queijo": {
+   "mercadoId": "rede-economia",
+   "nome": "Pão de Queijo FORNO DE MINAS 820g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 29.99
+    }
+   ]
+  },
+  "rede-economia|82g bombomzin caixinha garoto sorvete": {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete Bombomzin GAROTO 82g Caixinha",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 13.99
+    }
+   ]
+  },
+  "rede-economia|85g biscoito cartoon recheado": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Recheado CARTOON 85g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 1.99
+    }
+   ]
+  },
+  "rede-economia|85g biscoito maltado piraque recheado sabores": {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Recheado Maltado PIRAQUÊ 85g Sabores",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.59
+    }
+   ]
+  },
+  "rede-economia|85g francis intenso sabonete": {
+   "mercadoId": "rede-economia",
+   "nome": "Sabonete Intenso FRANCIS 85g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 1.99
+    }
+   ]
+  },
+  "rede-economia|85g livy sabonete": {
+   "mercadoId": "rede-economia",
+   "nome": "Sabonete LIVY 85g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 1.39
+    }
+   ]
+  },
+  "rede-economia|900ml gin krone": {
+   "mercadoId": "rede-economia",
+   "nome": "Gin KRONE 900ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 20.9,
+     "precoClube": 19.9
+    }
+   ]
+  },
+  "rede-economia|900ml lactose nestle pt sorvete zero": {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete Zero Lactose NESTLÉ Pt 900ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 26.99
+    }
+   ]
+  },
+  "rede-economia|90g baby giovanna moments retangular sabonete vegetal": {
+   "mercadoId": "rede-economia",
+   "nome": "Sabonete GIOVANNA BABY Moments/ Retangular/ Vegetal 90g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.59
+    }
+   ]
+  },
+  "rede-economia|960ml bananinha be coquetel long": {
+   "mercadoId": "rede-economia",
+   "nome": "Coquetel Bananinha BE LONG 960ml",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.9,
+     "precoClube": 18.9
+    }
+   ]
+  },
+  "rede-economia|98g nissin ufo yakisoba": {
+   "mercadoId": "rede-economia",
+   "nome": "Yakisoba NISSIN UFO 98g",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 8.29
+    }
+   ]
+  },
+  "rede-economia|abrasiva esponja limppano nao ou risca unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Esponja LÍMPPANO Abrasiva c/4 Unid. ou Não Risca c/3 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.98
+    }
+   ]
+  },
+  "rede-economia|adesiva odd pastilha unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Pastilha Adesiva ODD c/3 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.98
+    }
+   ]
+  },
+  "rede-economia|aparelho barbear bic extra flex suave unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Aparelho Barbear BIC Flex 3 Extra Suave 2 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.98
+    }
+   ]
+  },
+  "rede-economia|aparelho barbear bic leve pague sensitive shaver": {
+   "mercadoId": "rede-economia",
+   "nome": "Aparelho Barbear Sensitive BIC Shaver Leve 7 Pague 5",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 7.99
+    }
+   ]
+  },
+  "rede-economia|aparelho bic depilatorio laminas soleil unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Aparelho Depilatório BIC Soleil 3 Lâminas 2 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 12.98
+    }
+   ]
+  },
+  "rede-economia|aparelho depilatorio gillette simply unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Aparelho Depilatório GILLETTE Simply 3 c/2 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 18.99
+    }
+   ]
+  },
+  "rede-economia|aparelho gillette prestobarba unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Aparelho GILLETTE Prestobarba 3 c/2 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 22.99
+    }
+   ]
+  },
+  "rede-economia|ave familio kg natalina": {
+   "mercadoId": "rede-economia",
+   "nome": "Ave Natalina FAMILIO kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 14.98
+    }
+   ]
+  },
+  "rede-economia|black colgate dental escova slim soft unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Escova Dental COLGATE Slim Soft Black 2 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 19.98,
+     "precoClube": 17.98
+    }
+   ]
+  },
+  "rede-economia|brilhante dental escova leve limpeza oral pague": {
+   "mercadoId": "rede-economia",
+   "nome": "Escova Dental ORAL B Limpeza Brilhante Leve 3 Pague 2",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 11.99
+    }
+   ]
+  },
+  "rede-economia|capa cozido de gordura kg presunto sadia": {
+   "mercadoId": "rede-economia",
+   "nome": "Presunto Cozido s/Capa de Gordura SADIA Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 38.99
+    }
+   ]
+  },
+  "rede-economia|carga gillette mach unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Carga Gillette Mach 3 c/2 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 25.99
+    }
+   ]
+  },
+  "rede-economia|clean colgate dental escova premier unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Escova Dental COLGATE Premier Clean 1 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 2.39
+    }
+   ]
+  },
+  "rede-economia|congelada dog hot kg salsicha seara": {
+   "mercadoId": "rede-economia",
+   "nome": "Salsicha Congelada Hot Dog SEARA Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 9.99
+    }
+   ]
+  },
+  "rede-economia|congelado kg pernil suino": {
+   "mercadoId": "rede-economia",
+   "nome": "Pernil Suíno Congelado kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 11.98
+    }
+   ]
+  },
+  "rede-economia|de defumado kg peito peru sadia": {
+   "mercadoId": "rede-economia",
+   "nome": "Peito de Peru Defumado SADIA Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 73.99
+    }
+   ]
+  },
+  "rede-economia|defumada gourmet kg mortadela seara": {
+   "mercadoId": "rede-economia",
+   "nome": "Mortadela Defumada SEARA Gourmet Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 21.98
+    }
+   ]
+  },
+  "rede-economia|defumada granel kg mortadela sadia": {
+   "mercadoId": "rede-economia",
+   "nome": "Mortadela Defumada SADIA a Granel Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 18.99
+    }
+   ]
+  },
+  "rede-economia|descartavel franda hiper pampers supersequinha": {
+   "mercadoId": "rede-economia",
+   "nome": "Franda Descartável PAMPERS Supersequinha Hiper",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 69.99
+    }
+   ]
+  },
+  "rede-economia|esponja multiuso super unid wish": {
+   "mercadoId": "rede-economia",
+   "nome": "Esponja Multiuso SUPER WISH c/ 4 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 4.98
+    }
+   ]
+  },
+  "rede-economia|furatto leve multiuso pague pano unid": {
+   "mercadoId": "rede-economia",
+   "nome": "Pano Multiuso FURATTO Leve 5 Pague 4 Unid.",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 6.98
+    }
+   ]
+  },
+  "rede-economia|granel kg mortadela ouro perdigao": {
+   "mercadoId": "rede-economia",
+   "nome": "Mortadela Ouro PERDIGÃO a Granel Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 24.99
+    }
+   ]
+  },
+  "rede-economia|imperio kg tender": {
+   "mercadoId": "rede-economia",
+   "nome": "Tender IMPÉRIO kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 32.98
+    }
+   ]
+  },
+  "rede-economia|inspira odd pedra rede sanitaria": {
+   "mercadoId": "rede-economia",
+   "nome": "Pedra Sanitária Inspira ODD c/Rede",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 3.39
+    }
+   ]
+  },
+  "rede-economia|kg linguica seara suina": {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Suina SEARA Kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 16.98
+    }
+   ]
+  },
+  "rede-economia|kg peixe saith salgado tipo": {
+   "mercadoId": "rede-economia",
+   "nome": "Peixe Salgado Tipo SAITH kg",
+   "pontos": [
+    {
+     "de": "2026-12-21",
+     "ate": "2026-12-21",
+     "preco": 79.9
+    }
+   ]
+  }
+ }
 }

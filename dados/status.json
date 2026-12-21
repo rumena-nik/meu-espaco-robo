@@ -1,47 +1,43 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-21T22:09:34.980Z",
+ "atualizadoEm": "2026-12-21T22:46:45.125Z",
  "dia": "2026-12-21",
  "fontes": {
   "big-oferta": {
-   "ok": false,
+   "ok": true,
    "imagens": 4,
-   "lidasHoje": 0,
+   "lidasHoje": 4,
    "reaproveitadas": 0,
-   "pendentes": 4,
-   "itens": 0,
-   "ultimaColeta": "2026-12-21T22:09:34.980Z",
-   "erros": [
-    "sem a chave da IA"
-   ]
+   "pendentes": 0,
+   "itens": 230,
+   "ultimaColeta": "2026-12-21T22:46:45.125Z",
+   "erros": []
   },
   "rede-economia": {
-   "ok": false,
+   "ok": true,
    "imagens": 18,
-   "lidasHoje": 0,
+   "lidasHoje": 18,
    "reaproveitadas": 0,
-   "pendentes": 18,
-   "itens": 0,
-   "ultimaColeta": "2026-12-21T22:09:34.980Z",
-   "erros": [
-    "sem a chave da IA"
-   ]
+   "pendentes": 0,
+   "itens": 354,
+   "ultimaColeta": "2026-12-21T22:46:45.125Z",
+   "erros": []
   },
   "atacadao": {
    "ok": false,
-   "imagens": 3,
+   "imagens": 0,
    "lidasHoje": 0,
    "reaproveitadas": 0,
-   "pendentes": 3,
+   "pendentes": 0,
    "itens": 0,
    "ultimaColeta": "2026-12-21T22:09:34.980Z",
    "erros": [
-    "sem a chave da IA"
+    "o site respondeu 404"
    ]
   },
   "tempo": {
    "ok": true,
-   "ultimaColeta": "2026-12-21T22:09:34.980Z",
+   "ultimaColeta": "2026-12-21T22:46:45.125Z",
    "erros": []
   }
  }

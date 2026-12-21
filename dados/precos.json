@@ -1,10 +1,10 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-21T22:09:34.980Z",
+ "atualizadoEm": "2026-12-21T22:46:45.125Z",
  "encartes": {
   "big-oferta": {
    "fonte": "https://www.supermercadobigoferta.com/encarte.php",
-   "atualizadoEm": "2026-12-21T22:09:34.980Z",
+   "atualizadoEm": "2026-12-21T22:46:45.125Z",
    "imagens": [
     {
      "origem": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
@@ -26,7 +26,7 @@
   },
   "rede-economia": {
    "fonte": "https://www.redeconomia.com.br/encartes/",
-   "atualizadoEm": "2026-12-21T22:09:34.980Z",
+   "atualizadoEm": "2026-12-21T22:46:45.125Z",
    "imagens": [
     {
      "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
@@ -121,5 +121,5906 @@
    ]
   }
  },
- "itens": []
+ "itens": [
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Lombo de Bacalhau Dessalg. Cong. Morhua Riberalves 800g",
+   "preco": 199.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bacalhau do Porto Norueguês Kg",
+   "preco": 149.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bacalhau Saith 4/6 Kg",
+   "preco": 99.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Filé de Bacalhau Saith Congelado Kg",
+   "preco": 79.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bacalhau Desfiado Kg",
+   "preco": 59.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bolinho de Bacalhau Sabore Ah! Pct 600g",
+   "preco": 24.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bolinho de Bacalhau Beirão da Serra 500g",
+   "preco": 34.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Filé de Panga Super Premium Kg",
+   "preco": 37.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Tender Saudali Kg",
+   "preco": 39.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Pernil Suíno Congelado Kg",
+   "preco": 10.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Lombo Suíno Congelado Kg",
+   "preco": 19.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Frango Temperado Jaguá Kg",
+   "preco": 9.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Torta Chester c/ Creme de Leite, Milho e Cenoura 500g",
+   "preco": 24.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Torta Tender c/ Cr. Cheese e Alho Poró 500g",
+   "preco": 24.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Lombo Temperado Perdigão Kg",
+   "preco": 39.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Chester Desossado Temperado Perdigão Kg",
+   "preco": 49.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Kit Chester Temp. Perdigão + Bolsa Térmica Kg",
+   "preco": 34.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Kit Peru Temp. Sadia + Bolsa Térmica Kg",
+   "preco": 42.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo Prato Esférico Lejane Kg",
+   "preco": 59.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo Quatro Queijos Guthi Kg",
+   "preco": 59.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo Kit Provolone Guthi Kg",
+   "preco": 59.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo Provolone Lacto Alegre Kg",
+   "preco": 59.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo tipo Gorgonzola São Vicente Fração Kg",
+   "preco": 89.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo Tipo Brie São Vicente 115g",
+   "preco": 15.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Amêndoa s/ Casca Kg",
+   "preco": 99.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Avelã c/ Casca Kg",
+   "preco": 49.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Castanha de Caju Kg",
+   "preco": 99.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Castanha Portuguesa Kg",
+   "preco": 69.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Azeitona Preta Azapa Kg",
+   "preco": 69.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Azeitona Preta Portuguesa Kg",
+   "preco": 49.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Azeitona Verde c/ Caroço Kg",
+   "preco": 28.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Azeitona Verde Fatiada Kg",
+   "preco": 39.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Azeitona Verde sem Caroço Kg",
+   "preco": 39.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Ameixa s/ Caroço Kg",
+   "preco": 49.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Uva Passa Preta s/ Caroço Kg",
+   "preco": 29.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Nozes c/ Casca Kg",
+   "preco": 49.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Nozes s/ Casca Mariposa Kg",
+   "preco": 89.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Tremoços Kg",
+   "preco": 39.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Azeite Borges/Terrano Extra Virgem 500ml",
+   "preco": 26.99,
+   "precoClube": 25.99,
+   "clube": "Clube de Descontos",
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Lentilha Rosa 500g",
+   "preco": 6.59,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Grão de Bico Rosa 500g",
+   "preco": 5.59,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Feijão Fradinho Rosa 500g",
+   "preco": 4.49,
+   "precoClube": 4.39,
+   "clube": "Clube de Descontos",
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Trigo p/ Kibe Rosa 500g",
+   "preco": 4.39,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Pêssego em Calda Schramm 450g",
+   "preco": 10.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Pêssego em Calda GB 450g",
+   "preco": 9.99,
+   "precoClube": 9.59,
+   "clube": "Clube de Descontos",
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc. Champagne Bauducco c/ Açúcar Cristal 150g",
+   "preco": 13.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Biscoito Champagne Porto Alegre 150g",
+   "preco": 9.99,
+   "precoClube": 9.59,
+   "clube": "Clube de Descontos",
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Panettone Bauducco 400g Natural",
+   "preco": 19.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Chocottone Bauducco 400g Natural",
+   "preco": 19.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Panettone Parati 400g Frutas/Chocolate",
+   "preco": 17.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Panettone da Casa",
+   "preco": 9.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Chocottone da Casa",
+   "preco": 12.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Pão de Rabanada da Casa",
+   "preco": 5.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Espumante Chandon 750ml",
+   "preco": 99.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Espumante Aurora Moscatel 750ml",
+   "preco": 36.89,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Espumante Salton 750ml",
+   "preco": 36.89,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Espumante Casa Perini 750ml",
+   "preco": 47.99,
+   "precoClube": 47.59,
+   "clube": "Clube de Descontos",
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Sidra Líder 660ml",
+   "preco": 8.99,
+   "precoClube": 8.89,
+   "clube": "Clube de Descontos",
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Coquetel de Vinho Frizante Pink Moon 750ml",
+   "preco": 15.29,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Gin Tanqueray 700/750ml",
+   "preco": 99.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Gin Theros 1L",
+   "preco": 29.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Whisky Johnnie Walker Black Label 750ml",
+   "preco": 149.99,
+   "precoClube": 148.99,
+   "clube": "Clube de Descontos",
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Whisky Johnnie Walker Red Label 750ml",
+   "preco": 69.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Campari 998ml",
+   "preco": 59.99,
+   "precoClube": 59.89,
+   "clube": "Clube de Descontos",
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Licor Amarula 750ml",
+   "preco": 99.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Licor Don Cream Dulce de Leche 750ml",
+   "preco": 69.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vodka Smirnoff 998ml",
+   "preco": 29.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vodka Skyy 980ml",
+   "preco": 27.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vodka Miskov 900ml",
+   "preco": 9.99,
+   "precoClube": 9.89,
+   "clube": "Clube de Descontos",
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Português Periquita 750ml",
+   "preco": 59.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Africano Nederburg Rose 750ml",
+   "preco": 56.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Argentino Cordero Con Piel de Lobo 750ml",
+   "preco": 54.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Concha Y Toro 750ml",
+   "preco": 23.99,
+   "precoClube": 23.59,
+   "clube": "Clube de Descontos",
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Chileno Santa Carolina 750ml",
+   "preco": 23.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Chileno Chilano 750ml",
+   "preco": 24.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Chileno Santa Helena 750ml",
+   "preco": 25.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Lunae 750ml",
+   "preco": 25.99,
+   "precoClube": 25.79,
+   "clube": "Clube de Descontos",
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Pérgola Tinto 1L",
+   "preco": 21.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Tinto Galiotto 1L",
+   "preco": 21.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Dom Bosco 750ml",
+   "preco": 12.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Chalise 750ml",
+   "preco": 13.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Sangria Cantina da Serra 750ml",
+   "preco": 6.29,
+   "precoClube": 5.99,
+   "clube": "Clube de Descontos",
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Cantina da Serra 1,5L",
+   "preco": 11.49,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Coquetel Gin Tonica QN 355ml",
+   "preco": 6.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Pink Moon 275ml",
+   "preco": 4.79,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Ice Smirnoff 275ml",
+   "preco": 6.49,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Ice 51 Good Idea 275ml",
+   "preco": 5.49,
+   "precoClube": 5.39,
+   "clube": "Clube de Descontos",
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Ice Syn 300ml",
+   "preco": 2.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Coca-Cola Original/Zero 1,5L",
+   "preco": 6.69,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Coca-Cola Original/Zero 2,5L",
+   "preco": 8.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Energético Red Hot 2L",
+   "preco": 7.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Choop Vinho Pink Moon 600ml Pet",
+   "preco": 7.69,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Império Ultra Long Neck 210ml",
+   "preco": 3.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Império Gold Long Neck 210ml",
+   "preco": 3.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Heineken Latão 473ml",
+   "preco": 5.79,
+   "precoClube": 5.69,
+   "clube": "Clube de Descontos",
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Amstel Latão 473ml",
+   "preco": 4.39,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Brahma/Therezópolis Latão 473ml",
+   "preco": 4.19,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Antarctica Latão 473ml",
+   "preco": 4.09,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Império Puro Malte Latão 473ml",
+   "preco": 3.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Tijuca Latão 473ml",
+   "preco": 2.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Arroz Granjeiro Branco Tipo 1 5kg",
+   "preco": 24.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Arroz Blue Patna Branco Tipo 1 5kg",
+   "preco": 20.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Feijão Preto Combrasil 1kg",
+   "preco": 8.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Açúcar Refinado Guarani 1kg",
+   "preco": 3.69,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Farinha de Mandioca Rosa Torrada 1kg",
+   "preco": 4.39,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Farinha de Trigo Número Um s/ Ferm. 1kg",
+   "preco": 3.89,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Amendoim Branco Granfino 500g",
+   "preco": 6.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Farinha de Milho Flocada Rosa 500g",
+   "preco": 2.59,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Milho de Pipoca Rosa 500g",
+   "preco": 3.49,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Massa Cortadas Renata c/ Ovos 500g",
+   "preco": 4.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Massa Galo Espaguete 8 Sêmola 1kg",
+   "preco": 5.59,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Massa Galo Parafuso Sêmola 1kg",
+   "preco": 6.29,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cup Noodles Nissin 65g",
+   "preco": 4.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Café Pimpinela Golden/Trad 250g",
+   "preco": 10.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Leite em Pó Ninho Integral Instantâneo Sch 350g",
+   "preco": 14.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Leite em Pó Integral Mimmo 400g Sch",
+   "preco": 12.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Achoc Nescau 550g Sch Grátis 50g",
+   "preco": 14.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Leite Cond. Semidesnatado Italac 395g TP",
+   "preco": 5.79,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Leite Cond. Piracanjuba Semidesnatado 395g TP",
+   "preco": 5.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Creme de Leite Italac 200g TP",
+   "preco": 3.79,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Creme de Leite Piracanjuba 200g TP",
+   "preco": 3.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Chantilly Dr Oetker 200ml",
+   "preco": 8.59,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Leite de Coco Menina 200ml",
+   "preco": 3.39,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Coco Ralado Menina 100g",
+   "preco": 3.29,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Coco Ralado Menina Flocos 100g",
+   "preco": 3.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Chocolate em Pó Dr Oetker Trad. 200g",
+   "preco": 15.59,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Gelatina Dr Oetker Sem Sabor 24g",
+   "preco": 8.59,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Gelatina Dr Oetker 20g",
+   "preco": 2.29,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Geleia de Mocotó Italianinho 220gTP",
+   "preco": 2.69,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Amido de Milho Kimimo 200g",
+   "preco": 3.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Fermento em Pó Dr Oetker 100g",
+   "preco": 3.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cereal Skarchitos Superbom Açúcar 240g",
+   "preco": 6.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Doce de Leite Argentino Finissima 400g",
+   "preco": 12.79,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Nutella Ferrero 140g",
+   "preco": 12.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Nutella Ferrero 650g",
+   "preco": 45.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Batata Palha Elma Chips Na Mesa 90g/100g",
+   "preco": 8.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Batata Palha Chinezinho 60g Trad",
+   "preco": 3.89,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Vitarella Trad Cream Cracker 350g",
+   "preco": 4.49,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Vitarella Trad Maizena 350g",
+   "preco": 4.89,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Maizena Piraquê 175g",
+   "preco": 2.89,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Recheado Piraquê 160g",
+   "preco": 3.29,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Piraquê 100g Salgadinho/Queijo/Presuntinho",
+   "preco": 3.29,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Rosca Zero Lactose Rancheiro 300g",
+   "preco": 3.59,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Wafer Zero Lactose Rancheiro 78g",
+   "preco": 1.89,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Rech Rancheiro Zero Lactose 90g",
+   "preco": 1.89,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cookies Zero Lac Pirakids 60g",
+   "preco": 2.29,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Óleo de Soja Liza 900ml",
+   "preco": 7.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Óleo de Soja Soya 900ml",
+   "preco": 7.79,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Molho de Tomate Tradicional Sch 300g",
+   "preco": 1.59,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Molho Salsaretti Tradicional Sch 300g",
+   "preco": 1.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Passata Rústica Salsaretti 300g",
+   "preco": 3.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Azeitona Nucete Verde Caroço 500g Sch",
+   "preco": 12.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Maionese Hellmann's Sch 1kg",
+   "preco": 15.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Atum Ralado Gomes da Costa 170g",
+   "preco": 6.99,
+   "validade": "2026-12-24",
+   "conferir": true,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Milho Verde Fugini Sch 170g",
+   "preco": 3.15,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Ketchup Predilecta 400g Trad.",
+   "preco": 4.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Ketchup Tradicional Hemmer 750g",
+   "preco": 13.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Molho de Pimenta Marata 150ml",
+   "preco": 3.79,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Tempero Sazon 60g",
+   "preco": 5.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Caldo Sazon 32,5g",
+   "preco": 2.39,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Det. em Pó Ace 1,5kg Sch",
+   "preco": 9.59,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Amaciante Downy 500ml",
+   "preco": 9.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Amaciante Suprema 2L",
+   "preco": 6.79,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Desinfetante Suprema 2L",
+   "preco": 5.69,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Inseticida Raid 420ml",
+   "preco": 14.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Veja Gold Multiuso Original 500ml",
+   "preco": 3.79,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Esponja Condor Multiuso Lv4 Pg3",
+   "preco": 4.29,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Assadeira Multiuso Oval Life Clean 4L",
+   "preco": 3.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Limpador Perf UAU 1L Brisa e Frescor 20% de Desc.",
+   "preco": 3.49,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg05.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Papel Hig. Neve Toque da Seda 20m c/ 12un",
+   "preco": 14.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Shampoo OX 500ml",
+   "preco": 22.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Condicionador OX 500ml",
+   "preco": 24.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cr Dental Oral B 4 em 1 70g",
+   "preco": 2.69,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Desod. Aero Nivea 200ml",
+   "preco": 12.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Hastes Flexíveis Cottonbaby c/ 75un",
+   "preco": 1.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Sabonete Íntimo Líq Dermafeme Floral 200ml",
+   "preco": 7.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Sabonete Francis Brasilidade 80g",
+   "preco": 2.49,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Néctar Tial 1L (Exceto 100%)",
+   "preco": 5.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Leite Macuco Integral 1L",
+   "preco": 4.59,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Ração Good Friend 15kg",
+   "preco": 79.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Ração Pedigree Nutrição Essencial 15kg",
+   "preco": 109.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Margarina Trad Qualy c/ Sal 500g",
+   "preco": 7.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Requeijão Guthi Trad. 200g",
+   "preco": 5.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo Minas Frescal Guthi Kg",
+   "preco": 29.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Mussarela Lac Peça/Pedaço Kg",
+   "preco": 29.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Presunto Perdigão Fatiado Kg",
+   "preco": 27.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Mortadela Perdigão Trad Fatiada Kg",
+   "preco": 14.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Mortadela Def. Sadia Fatiada Kg",
+   "preco": 19.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Pão de Queijo Tradic. Tino 400g",
+   "preco": 5.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Pão de Alho Mencucini 300g",
+   "preco": 8.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Batata Bem Brasil 2kg",
+   "preco": 24.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Steak Perdigão 100g",
+   "preco": 2.29,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Hambúrguer Perdigão Trad 672g",
+   "preco": 14.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Salsicha Perdigão Kg",
+   "preco": 9.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Lasanha Perdigão Bolonhesa 600g",
+   "preco": 12.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Coxa e Sobrecoxa c/ Dorso Pct Kg",
+   "preco": 7.79,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Filé de Peito de Frango Pct Kg",
+   "preco": 16.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Asa de Frango/ Drumete Pct. Kg",
+   "preco": 13.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Coração de Frango Jaguá Pct 1kg",
+   "preco": 38.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bacon Manta Kg",
+   "preco": 19.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Carne Seca PA Kg",
+   "preco": 39.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Linguica Suína Saudali Kg",
+   "preco": 13.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Linguiça Tp Calabresa Perdigão Kg",
+   "preco": 19.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Carré Suíno Kg",
+   "preco": 12.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Chuleta Suína Temperada Kg",
+   "preco": 14.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Figado Bovino Kg",
+   "preco": 15.99,
+   "validade": "2026-12-24",
+   "conferir": true,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bucho Bovino Kg",
+   "preco": 16.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Coração Bovino Kg",
+   "preco": 9.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Pá Bovina Kg",
+   "preco": 29.99,
+   "validade": "2026-12-24",
+   "conferir": true,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Peito Bovino Kg",
+   "preco": 29.99,
+   "validade": "2026-12-24",
+   "conferir": true,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Lombinho/ Capa de Filé Bovino Kg",
+   "preco": 29.99,
+   "validade": "2026-12-24",
+   "conferir": true,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Acém/ Músculo 2ª Bovino Kg",
+   "preco": 29.99,
+   "validade": "2026-12-24",
+   "conferir": true,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Acém c/ Osso Bovino Kg",
+   "preco": 37.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Costela Bovina Kg",
+   "preco": 29.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Costela em Tiras/ Minga Bovina Kg",
+   "preco": 31.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bifão Bovino Temp. p/ Grelha Kg",
+   "preco": 49.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cupim Bovino Temp. Kg",
+   "preco": 44.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Fraldinha Bovina Kg",
+   "preco": 47.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Ponta de Peito Temp. p/ Churrasco Kg",
+   "preco": 44.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Short Rib Temp. Bovino Kg",
+   "preco": 44.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Chuleta Bovina Kg",
+   "preco": 56.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Baby Beef Bovino Kg",
+   "preco": 62.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bife Ancho Bovino Kg",
+   "preco": 64.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Contra Filé Premium em Tiras Big Oferta Kg",
+   "preco": 64.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Contra Filé Premium Big Oferta Kg",
+   "preco": 64.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Filé Mignon Bovino Kg",
+   "preco": 79.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Picanha Bovina Fresca Kg",
+   "preco": 79.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Alcatra Bovina Arroba Peça/ Pedaço Kg",
+   "preco": 54.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Contra Filé Trad Valencio Peça/Pedaço Kg",
+   "preco": 56.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bife de Chorizo Valencio 1998 Peça Kg",
+   "preco": 64.99,
+   "validade": "2026-12-24",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg06.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Papel Higiênico OLÉ 20m F. Dupla c/12 Rolos",
+   "preco": 10.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Papel Higiênico CARINHO 20m F. Dupla Leve 12 Pague 11 Rolos",
+   "preco": 12.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Toalha de Papel BOM PETY 100 Folhas c/2 Rolos",
+   "preco": 3.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Papel Higiênico MIMMO 40m F. Dupla c/6 Rolos",
+   "preco": 11.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Papel Higiênico NEVE F. Dupla 20m Leve 12 Pague 11 Rolos",
+   "preco": 16.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Esponja LÍMPPANO Abrasiva c/4 Unid. ou Não Risca c/3 Unid.",
+   "preco": 7.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Esponja Multiuso SUPER WISH c/ 4 Unid.",
+   "preco": 4.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pano Multiuso FURATTO Leve 5 Pague 4 Unid.",
+   "preco": 6.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pano Multiuso Reutilizável TOALEX Rolo c/ 44 Unid.",
+   "preco": 12.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pedra Sanitária Inspira ODD c/Rede",
+   "preco": 3.39,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pastilha Adesiva ODD c/3 Unid.",
+   "preco": 6.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Esponja de Aço BOMBRIL 45g",
+   "preco": 2.29,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Desinfetante PINHO BRIL Leve 500ml Pague 450ml",
+   "preco": 6.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "SAPÓLIO Cremoso Multiuso 450ml",
+   "preco": 11.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Amaciante de Roupas MON BIJOU 1,7L",
+   "preco": 9.87,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Lava Roupas Líquido MON BIJOU 3L",
+   "preco": 29.8,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Detergente Pó ACE 1,6kg Cartucho",
+   "preco": 13.8,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Detergente Pó ACE 2,2kg Sachê",
+   "preco": 17.8,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Kit SAPONI Cloro Ativo 500ml Leve 3 Pague 2",
+   "preco": 10.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Lava Roupas SAPONI 3L",
+   "preco": 15.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Limpador VEJA Multiuso Tradicional 750ml",
+   "preco": 5.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Limpador VEJA Perfumado Sens 1L",
+   "preco": 6.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Limpador Desengordurante VEJA Cozinha Sachê 400ml",
+   "preco": 11.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Limpador VEJA Banheiro X-14 Sachê 400ml",
+   "preco": 11.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Limpador VEJA Perfumado Concentrado 100ml",
+   "preco": 12.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Desinfetante HARPIC Power Plus 750ml",
+   "preco": 15.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-17-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Água Sanitária YPÊ 2L",
+   "preco": 9.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-18-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Amaciante YPÊ 2L",
+   "preco": 9.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-18-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Kit Limpeza Fácil Multiuso Classic YPÊ c/ 4 Unid. 500ml",
+   "preco": 15.96,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-18-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Limpador Multiuso YPÊ 500ml",
+   "preco": 4.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-18-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pilha PANASONIC Alcalina Pequena AA c/4 Unid.",
+   "preco": 19.9,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-18-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pilha PANASONIC Alcalina Palito AAA c/4 Unid.",
+   "preco": 23.9,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-18-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Papel Alumínio PRA VIAGEM 30cm x 4m",
+   "preco": 3.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-18-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Filme de PVC PRA VIAGEM 28cm x 30m",
+   "preco": 7.59,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-18-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Papel Alumínio PRA VIAGEM 45cm x 4m",
+   "preco": 5.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-18-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Saco de Lixo MAIS FORTE Preto 50L 10 Unid.",
+   "preco": 7.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-18-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Saco de Lixo MAIS FORTE Preto 100L 5 Unid.",
+   "preco": 8.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-18-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Saco de Lixo MAIS FORTE Citronela 50L c/30 Unid ou 100L c/15 Unid.",
+   "preco": 19.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-18-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pernil Suíno Congelado kg",
+   "preco": 11.98,
+   "validade": "2026-12-22",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/968d6c4a-e6a2-49cf-a9bc-d9f7a4a5e331.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Ave Natalina FAMILIO kg",
+   "preco": 14.98,
+   "validade": "2026-12-22",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/968d6c4a-e6a2-49cf-a9bc-d9f7a4a5e331.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Tender IMPÉRIO kg",
+   "preco": 32.98,
+   "validade": "2026-12-22",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/968d6c4a-e6a2-49cf-a9bc-d9f7a4a5e331.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Peixe Salgado Tipo SAITH kg",
+   "preco": 79.9,
+   "validade": "2026-12-22",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/968d6c4a-e6a2-49cf-a9bc-d9f7a4a5e331.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Azeite Extra Virgem COCINERO 500ml",
+   "preco": 23.98,
+   "validade": "2026-12-22",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/968d6c4a-e6a2-49cf-a9bc-d9f7a4a5e331.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Chileno CONCHA Y TORO Reservado 750ml",
+   "preco": 29.9,
+   "precoClube": 25.9,
+   "clube": "Clube Rede Economia",
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Argentino JARDÍN DE PECADOS 750ml",
+   "preco": 29.9,
+   "validade": "2026-12-22",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/968d6c4a-e6a2-49cf-a9bc-d9f7a4a5e331.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Nacional GARIBALDI Vero 750ml",
+   "preco": 33.99,
+   "precoClube": 29.9,
+   "clube": "Clube Redeconomia",
+   "validade": "2026-12-22",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/968d6c4a-e6a2-49cf-a9bc-d9f7a4a5e331.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja SPATEN Latão 473ml",
+   "preco": 4.99,
+   "validade": "2026-12-22",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/968d6c4a-e6a2-49cf-a9bc-d9f7a4a5e331.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja ANTARCTICA Latão 550ml",
+   "preco": 4.59,
+   "validade": "2026-12-22",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/968d6c4a-e6a2-49cf-a9bc-d9f7a4a5e331.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja BOHEMIA Latão 473ml",
+   "preco": 5.32,
+   "validade": "2026-12-22",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/968d6c4a-e6a2-49cf-a9bc-d9f7a4a5e331.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pizza SADIA 460g",
+   "preco": 21.99,
+   "precoClube": 19.99,
+   "clube": "Clube Redeconomia",
+   "validade": "2026-12-22",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/968d6c4a-e6a2-49cf-a9bc-d9f7a4a5e331.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Hambúrguer PERDIGÃO 672g Tradicional/Defumado/Frango",
+   "preco": 18.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Lasanha PERDIGÃO 600g Bolonhesa/Calabresa/Frango",
+   "preco": 15.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pizza PERDIGÃO CX 460g Brasileira/Calabresa Moída/Napolitana",
+   "preco": 19.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Meu Menu PERDIGÃO 300g",
+   "preco": 10.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Mini Chicken de Frango PERDIGÃO PCT 1kg",
+   "preco": 21.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Mini Chicken de Frango PERDIGÃO PCT 275g Tradicional/Queijo",
+   "preco": 8.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Steak PERDIGÃO 100g",
+   "preco": 2.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Mortadela Ouro PERDIGÃO a Granel Kg",
+   "preco": 24.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Suína NA BRASA PERDIGÃO 700g",
+   "preco": 19.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Linguiça de Pernil NA BRASA PERDIGÃO 700g",
+   "preco": 24.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Margarina CLAYBOM c/Sal ou Sabor Manteiga 500g",
+   "preco": 6.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Margarina BECEL 500g",
+   "preco": 13.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Lasanha SADIA 600g Sabores",
+   "preco": 18.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pizza SADIA 440g/460g Sabores",
+   "preco": 21.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Mac 'n Cheese SADIA 300g Cheddar/Calabresa/Bacon",
+   "preco": 11.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Nuggets de Frango SADIA 300g Original/Queijo/Crocante",
+   "preco": 11.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Linguiça Frango SADIA 700g",
+   "preco": 17.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Linguiça Suína Congelada SADIA 700g",
+   "preco": 18.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Linguiça Toscana SADIA 700g",
+   "preco": 22.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Peito de Peru Soltissimo SADIA PCT 200g",
+   "preco": 19.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Mortadela Defumada SADIA a Granel Kg",
+   "preco": 18.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Presunto Cozido s/Capa de Gordura SADIA Kg",
+   "preco": 38.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Peito de Peru Defumado SADIA Kg",
+   "preco": 73.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Margarina Cremosa QUALY 500g",
+   "preco": 10.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-03-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pizza SEARA 460g",
+   "preco": 18.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Steak SEARA 100g",
+   "preco": 2.29,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Empanado Recheado SEARA 110g",
+   "preco": 4.79,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Chicken Crispy SEARA 300g",
+   "preco": 10.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Salsicha Congelada Hot Dog SEARA Kg",
+   "preco": 9.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Toscana SEARA 600g",
+   "preco": 14.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Suina SEARA 600g",
+   "preco": 14.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Frango SEARA 600g",
+   "preco": 14.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Pernil Apimentada SEARA 600g",
+   "preco": 14.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Pernil SEARA 600g",
+   "preco": 14.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Lasanha Air Fryer SEARA 300g",
+   "preco": 12.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Lasanha SEARA 600g Sabores",
+   "preco": 16.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pizza Air Fryer SEARA 220g",
+   "preco": 13.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Suina SEARA Kg",
+   "preco": 16.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Pernil Pimenta Biquinho SEARA 500g",
+   "preco": 19.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Linguica Pernil Frango e Bacon SEARA 500g",
+   "preco": 19.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Mortadela Defumada SEARA Gourmet Kg",
+   "preco": 21.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Margarina CREMOSY 500g",
+   "preco": 5.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-04-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Batata Congelada BEM BRASIL Mais Batata 400g",
+   "preco": 8.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Batata Congelada BEM BRASIL Air Fryer 700g",
+   "preco": 16.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Waffle Waaw FORNO DE MINAS 210g",
+   "preco": 13.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Waffle FORNO DE MINAS Sabores 280g",
+   "preco": 16.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pão de Queijo FORNO DE MINAS 820g",
+   "preco": 29.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Batata Congelada MCCAIN AirFryer 600g",
+   "preco": 17.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Morango Congelado CAPTAIN FOODS 1,02kg",
+   "preco": 16.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete SLOOP 2L Sabores",
+   "preco": 25.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete SLOOP Açaí Sabores 1L",
+   "preco": 25.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete SLOOP SPÉCIALITÉ Sabores 1,8L",
+   "preco": 25.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete SLOOP Light 1,5L Sabores",
+   "preco": 31.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete TÁBEM Sabores 1,5L",
+   "preco": 17.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete Chokito NESTLÉ Cx 78g",
+   "preco": 15.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete Bombomzin GAROTO 82g Caixinha",
+   "preco": 13.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete Oreo Mini Bites NESTLÉ Cx 72g",
+   "preco": 21.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Picolé Baunilha Oreo NESTLÉ 4 Unid. Cx 65g",
+   "preco": 31.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete KITKAT Stick 244g Chocolate (Multipacks 4 Unid.)",
+   "preco": 32.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete BATON Stick 45g Chocolate (Multipacks 8 Unid.)",
+   "preco": 32.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete LACTA Stick 272g Sonho de Valsa (Multipacks 4 Unid.)",
+   "preco": 32.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete FINI Tubes Stick 45g Morango Azedinho (Multipacks 8 Unid.)",
+   "preco": 32.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete NESTLÉ Tradicional 1,5L Sabores",
+   "preco": 21.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete Zero Lactose NESTLÉ Pt 900ml",
+   "preco": 26.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete Moça Caldas NESTLÉ 1,5L",
+   "preco": 36.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Leite Fermentado VIGOR 450g c/6 Unid.",
+   "preco": 8.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Iogurte Mix VIGOR Morango e Confetes 140g",
+   "preco": 4.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Chips Parmesão FAIXA AZUL Zero Lactose Cebola e Salsa 35g",
+   "preco": 13.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Queijo Parmesão Cilindro VIGOR 170g",
+   "preco": 27.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Queijo Ralado Parmesão VIGOR 50g",
+   "preco": 7.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-05-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Wafer PIRAQUÊ 100g Sabores",
+   "preco": 3.39,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Leite Maltado Black PIRAQUÊ 132g",
+   "preco": 3.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Roladinho de Goiaba PIRAQUÊ 75g",
+   "preco": 3.79,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Recheado PIRAQUÊ 160g Sabores",
+   "preco": 3.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Leite Maltado PIRAQUÊ 132g",
+   "preco": 4.29,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Cookie PIRAQUÊ 80g Sabores",
+   "preco": 4.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Leite Maltado c/ Cobertura de Chocolate PIRAQUÊ 80g",
+   "preco": 4.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Newafer PIRAQUÊ 100g",
+   "preco": 4.59,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Recheado Maltado PIRAQUÊ 85g Sabores",
+   "preco": 2.59,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Mousse ADRIA 130g Sabores",
+   "preco": 4.39,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito PIRAQUÊ Salgadinho 100g Sabores",
+   "preco": 3.89,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Cream Cracker PIRAQUÊ 184g",
+   "preco": 4.59,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Água Gergelim PIRAQUÊ 215g",
+   "preco": 5.79,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito VITARELLA Cristal Delicitá 414g",
+   "preco": 7.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Massa Sêmola Espaguete ALDENTE 1kg",
+   "preco": 6.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Massa c/Ovos PIRAQUÊ 500g Parafuso/Pena Fidelinho/ Espaguete/ Padre Nosso",
+   "preco": 5.89,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Massa Instantâneo ADRIA Pct 75g",
+   "preco": 2.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Massa de Lasanha Italianíssima ADRIA 500g",
+   "preco": 10.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-07-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Café Cápsulas 3 CORAÇÕES Cx c/10 Unid.",
+   "preco": 19.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Café Solúvel Cappuccino 3 CORAÇÕES 200g",
+   "preco": 19.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Café Solúvel 3 CORAÇÕES Tradicional ch 40g",
+   "preco": 7.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Café Solúvel PIMPINELA Tradicional ch 40g",
+   "preco": 7.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Láctea 3 CORAÇÕES Whey Sabores TP 250ml",
+   "preco": 7.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Láctea 3 CORAÇÕES Classic Cappuccino GF 260ml",
+   "preco": 7.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Flocão de Milho DONA CLARA 500g",
+   "preco": 2.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Refresco em Pó FRISCO 18g",
+   "preco": 0.89,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Café Cappuccino MELITTA PT 200g",
+   "preco": 19.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Café Solúvel MELITTA 40g",
+   "preco": 9.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Filtro de Papel MELITTA 102",
+   "preco": 4.79,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Filtro de Papel MELITTA 103",
+   "preco": 4.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pão de Forma VISCONTI 400g Tradicional",
+   "preco": 6.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Café PILÃO 252 Graus 500g",
+   "preco": 32.8,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Café Cápsula PILÃO c/10 Unid. Extremo 13",
+   "preco": 22.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Café Solúvel PILÃO Tradicional 40g",
+   "preco": 7.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pão de Forma VISCONTI 400g Integral",
+   "preco": 7.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Bisnaguinha Originais PANCO 300g",
+   "preco": 9.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pão de Forma Premium PANCO 500g",
+   "preco": 9.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pão de Forma Integral 30% PANCO 500g",
+   "preco": 10.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pão de Forma PANCO Artesanale 350g",
+   "preco": 9.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pão Forma Milho PANCO 500g",
+   "preco": 12.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Bolo PANCO Pct 300g Sabores",
+   "preco": 11.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-08-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Massa c/Ovos SANTA AMÁLIA Pct 500g",
+   "preco": 4.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Massa Sêmola Espaguete SANTA AMÁLIA 500g",
+   "preco": 4.29,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Massa Sêmola Espaguete/Parafuso SANTA AMÁLIA 1kg",
+   "preco": 6.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Rosquinhas MABEL 300g Sabores",
+   "preco": 5.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cápsulas Café UNIÃO 52g",
+   "preco": 15.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Açúcar Demerara UNIÃO 1kg",
+   "preco": 6.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Adoçante Líquido UNIÃO Sucralose 65ml",
+   "preco": 9.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Atum Ralado COQUEIRO 170g",
+   "preco": 9.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Atum Pedaço COQUEIRO 170g",
+   "preco": 10.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sardinha PESCADOR 125g",
+   "preco": 7.39,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sardinha COQUEIRO 125g",
+   "preco": 8.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Patê de Atum COQUEIRO 170g",
+   "preco": 10.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Ervilha Partida GRANFINO 500g",
+   "preco": 5.79,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Farinha de Trigo GRANFINO 1kg",
+   "preco": 4.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Farofa Receita Caseira GRANFINO 250g",
+   "preco": 6.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Feijão Vermelho GRANFINO 500g",
+   "preco": 7.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Flocão de Milho GRANFINO 500g",
+   "preco": 3.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Fubá GRANFINO 1kg",
+   "preco": 4.29,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Milho de Pipoca GRANFINO 500g",
+   "preco": 4.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Massa Instantânea CUP NOODLES 70g",
+   "preco": 5.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Yakisoba NISSIN UFO 98g",
+   "preco": 8.29,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Caldo SAZÔN 32,5g",
+   "preco": 2.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Tempero SAZÔN 60g",
+   "preco": 6.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Tempero SABOR AMI 200g",
+   "preco": 6.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-09-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Aveia Farinha ITALIANINHO 170g",
+   "preco": 3.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Leite de Coco ITALIANINHO 200ml",
+   "preco": 3.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Coco Ralado ITALIANINHO Úmido e Adoçado 100g",
+   "preco": 4.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Mel ITALIANINHO 250g",
+   "preco": 16.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Palmito ROYAL PALMS Picado 270g",
+   "preco": 16.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Azeitona Verde ITALIANINHO s/Caroço Sch 100g",
+   "preco": 7.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Champignon ITALIANINHO Fatiado Sch 100g",
+   "preco": 7.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Tempero Completo ITALIANINHO 270g",
+   "preco": 4.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Molho ITALIANINHO 150ml Sabores",
+   "preco": 3.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Geleia de Mocotó ITALIANINHO TP 220g",
+   "preco": 3.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Palmito Pupunha ITALIANINHO Fatiado 270g",
+   "preco": 15.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Palmito ROYAL PALMS Inteiro 270g",
+   "preco": 25.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Extrato de Tomate HEINZ 240g",
+   "preco": 4.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Molho de Tomate HEINZ Tradicional 240g",
+   "preco": 2.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Molho de Tomate QUERO Tradicional 240g",
+   "preco": 1.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Ketchup HEINZ 397g",
+   "preco": 13.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Ketchup HEINZ 743g",
+   "preco": 17.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Ketchup HEMMER 320g Tradicional",
+   "preco": 9.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Ketchup HEMMER 750g Tradicional",
+   "preco": 16.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Ketchup QUERO 400g Tradicional",
+   "preco": 7.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Maionese HEINZ Alho e Ervas 215g",
+   "preco": 10.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Maionese HEINZ Tradicional 400g",
+   "preco": 9.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Maionese HEMMER 500g",
+   "preco": 8.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Molho de Tomate HEINZ Rústico 320g",
+   "preco": 13.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Mostarda HEMMER 200g",
+   "preco": 12.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Mostarda HEINZ 255g",
+   "preco": 15.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-10-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Ervilha Partida CHINEZINHO 400g",
+   "preco": 5.89,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Creme de Cebola CHINEZINHO 68g",
+   "preco": 4.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Milho de Pipoca Nacional CHINEZINHO 400g",
+   "preco": 3.59,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pipoca Microondas CHINEZINHO 100g Sabores",
+   "preco": 3.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Chá CHINEZINHO 10g Sabores",
+   "preco": 4.29,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Canjica Branca CHINEZINHO 400g",
+   "preco": 3.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Coco Ralado Flocos Úmido e Adoçado CHINEZINHO 100g",
+   "preco": 5.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Leite de Coco CHINEZINHO 200ml",
+   "preco": 4.59,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Molho Refogado PRAMESA Sabores 300g",
+   "preco": 2.29,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Ketchup PRAMESA 300g",
+   "preco": 4.59,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Ketchup PRAMESA Picante 400g",
+   "preco": 4.59,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Massa Sêmola GALO Espaguete 1kg",
+   "preco": 6.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Cream Cracker RENATA 360g",
+   "preco": 4.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Amanteigado MARILAN 280g",
+   "preco": 7.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Cream Cracker MARILAN 300g Tradicional",
+   "preco": 5.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Recheado Teens MARILAN 80g Sabores",
+   "preco": 5.29,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Salgado Pit Stop MARILAN 137g Sabores",
+   "preco": 3.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Torrada LEV Magic Toast MARILAN 110g Sabores",
+   "preco": 7.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Recheado CARTOON 85g",
+   "preco": 1.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Biscoito Wafer MINUETO 81g",
+   "preco": 2.59,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cereal Matinal Sucrilhos SKARCHITOS 240g",
+   "preco": 7.49,
+   "precoClube": 6.99,
+   "clube": "Clube",
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cereal Matinal Sucrilhos KELLOGG'S 240g",
+   "preco": 8.99,
+   "precoClube": 7.99,
+   "clube": "Clube",
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-11-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja BRAHMA Chopp Pack c/12 Unid. 473ml Latão",
+   "preco": 52.68,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja BRAHMA Duplo Malte 473ml Latão",
+   "preco": 5.29,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja BRAHMA Zero Álcool 473ml Latão",
+   "preco": 3.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja ANTARCTICA Original 473ml Latão",
+   "preco": 5.79,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja SPATEN Puro Malte 473ml Latão",
+   "preco": 5.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja Pure Gold STELLA ARTOIS 473ml Latão",
+   "preco": 6.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja Pure Gold STELLA ARTOIS 330ml Long Neck",
+   "preco": 7.29,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja SPATEN Puro Malte 330ml Long Neck",
+   "preco": 5.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja CORONA Extra 330ml Long Neck",
+   "preco": 6.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja CORONA Cero Sunbrew Zero Álcool Long Neck 330ml",
+   "preco": 6.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja MICHELOB Ultra 330ml Long Neck",
+   "preco": 5.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Mista BEATS Long Neck 269ml",
+   "preco": 6.22,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Mista BEATS Lata 269ml",
+   "preco": 4.66,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Chá Ice Tea LIPTON 1,5L Sabores",
+   "preco": 6.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Isotônico GATORADE 500ml 6 Unid. Sabores",
+   "preco": 32.94,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante H2OH 1,5L Sabores",
+   "preco": 8.09,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante Guaraná ANTARCTICA Original Pack c/12 Unid. 350ml Lata",
+   "preco": 35.88,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante Guaraná ANTARCTICA Zero Pack c/12 Unid. 350ml Lata",
+   "preco": 35.88,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante PEPSI Cola Comum/Zero 2L",
+   "preco": 8.79,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante Guaraná ANTARCTICA Comum/Zero 2L",
+   "preco": 8.29,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-12-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja PRAYA Lager Sem Glúten 330ml Long Neck",
+   "preco": 7.29,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja HEINEKEN Ultimate 350ml Lata",
+   "preco": 6.29,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja HEINEKEN Ultimate 330ml Long Neck",
+   "preco": 6.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja AMSTEL Ultra 473ml Lata",
+   "preco": 5.79,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja AMSTEL Puro Malte 473ml Lata",
+   "preco": 4.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja PETRA Origem Puro Malte 473ml Latão",
+   "preco": 3.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja ITAIPAVA Pilsen 473ml Latão",
+   "preco": 3.59,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja LOKAL Pilsen 473ml Latão",
+   "preco": 3.39,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja ITAIPAVA Zero Álcool 350ml Lata",
+   "preco": 2.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Argentino FINJAMOS DEMENCIA 750ml",
+   "preco": 43.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Chileno CASILLERO DEL DIABLO 750ml",
+   "preco": 44.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Argentino TRIVENTO 750ml",
+   "preco": 49.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Chileno CASILLERO DEL DIABLO Zero Álcool 750ml",
+   "preco": 69.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Argentino BLEND TORREO 750ml",
+   "preco": 22.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Chileno HACIENDA DE LOS ANDES Special Wine 750ml",
+   "preco": 23.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Argentino VIÑAS DE ORFILA 1125ml",
+   "preco": 29.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Argentino JARDÍN DE PECADOS Malbec 750ml",
+   "preco": 33.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Mista SYN Ice 300ml",
+   "preco": 2.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Frisante PINK MOON 750ml",
+   "preco": 16.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sangria Tinto Suave CANTINA DA SERRA 1,5L",
+   "preco": 11.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Nacional Tinto CASA RODRIGUES 1L",
+   "preco": 19.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Chopp de Vinho PINK MOON 2L",
+   "preco": 26.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Chopp de Vinho PINK MOON 600ml",
+   "preco": 7.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-13-4.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Nacional GARIBALDI Moscatel Branco 750ml",
+   "preco": 43.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Prosecco GARIBALDI Ice Zero Álcool 750ml",
+   "preco": 29.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Prosecco GARIBALDI Rosé Zero Álcool 750ml",
+   "preco": 44.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Nacional PRIMÍCIAS 660ml",
+   "preco": 24.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Nacional Rosé GARIBALDI Floratta 750ml",
+   "preco": 40.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Prosecco GARIBALDI 750ml",
+   "preco": 39.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Suco Integral GARIBALDI Tinto de Uva 1L",
+   "preco": 14.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Tinto Nacional Suave BODEGÃO 2L",
+   "preco": 23.9,
+   "precoClube": 21.9,
+   "clube": "Clube",
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Chopp de Vinho BODEGÃO 2L",
+   "preco": 21.9,
+   "precoClube": 19.9,
+   "clube": "Clube",
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Coquetel Bananinha BE LONG 960ml",
+   "preco": 19.9,
+   "precoClube": 18.9,
+   "clube": "Clube",
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Gin KRONE 900ml",
+   "preco": 20.9,
+   "precoClube": 19.9,
+   "clube": "Clube",
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sidra CERESER Maçã 660ml",
+   "preco": 22.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Gaseificada Maçã Verde CERESER Sem Álcool 660ml",
+   "preco": 27.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sidra CELEBRATE 660ml",
+   "preco": 13.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Nacional Branco Macã e Uva CHUVA DE PRATA 660ml",
+   "preco": 24.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Suco Integral Tinto de Uva Seleção GALIOTTO 1,35L",
+   "preco": 15.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Nacional de Mesa Niágara GALIOTTO 1L",
+   "preco": 26.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Nacional CASA PERINI 750ml",
+   "preco": 49.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-14-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante COCA-COLA Pack c/6 Unid. 350ml Lata Original/ Sem Açúcar",
+   "preco": 24.96,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante FANTA Laranja Pack c/6 Unid. 350ml",
+   "preco": 18.96,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante COCA-COLA 3L",
+   "preco": 11.79,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante COCA-COLA Zero 2,5L",
+   "preco": 10.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante SPRITE ou FANTA 2L",
+   "preco": 7.19,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Água Mineral CRYSTAL S/Gás 500ml",
+   "preco": 1.59,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Água Saborizada CRYSTAL s/Açúcar 510ml",
+   "preco": 4.19,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante SPRITE Lemon Fresh 1,5L",
+   "preco": 6.69,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante SCHWEPPES 350ml Lata",
+   "preco": 3.29,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Néctar DEL VALLE LEÃO 300ml Sabores",
+   "preco": 3.79,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Suco DEL VALLE 1,5l Sabores",
+   "preco": 6.29,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Ice Tea Zero LEÃO Fuze 1,5L",
+   "preco": 7.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Chá MATTE LEÃO 1,5L Sabores",
+   "preco": 8.19,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Ice Tea LEÃO Fuze 300ml Sabores",
+   "preco": 3.29,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Chá MATTE LEÃO 300ml Sabores",
+   "preco": 3.69,
+   "validade": "2026-12-21",
+   "conferir": true,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Soja ADES Original/Zero TP 1L",
+   "preco": 8.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Drink COCA-COLA c/Jack Daniels Lata 269ml",
+   "preco": 9.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Mista SCHWEPPES Sabores Lata 269ml",
+   "preco": 5.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Mista Gaseificada VODKA ABSOLUT + SPRITE Lata 269ml",
+   "preco": 8.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Bebida Mista Gaseificada VODKA ABSOLUT + SPRITE Frutas Vermelhas Lata 269ml",
+   "preco": 8.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja THEREZÓPOLIS Gold Sem Glúten Latão 473ml",
+   "preco": 5.83,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja THEREZÓPOLIS Gold Sem Glúten Long Neck 355ml",
+   "preco": 5.33,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-15-2.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sabonete Líquido PALMOLIVE 200ml",
+   "preco": 5.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Kit Shampoo + Condicionador PALMOLIVE 315g",
+   "preco": 19.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Antisséptico Bucal COLGATE Plax Fresh Mint Leve 750ml Pague 500ml",
+   "preco": 21.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Creme Dental COLGATE Máxima Proteção Anticarie 120g",
+   "preco": 6.98,
+   "precoClube": 5.98,
+   "clube": "Clube",
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Escova Dental COLGATE Premier Clean 1 Unid.",
+   "preco": 2.39,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Escova Dental COLGATE Slim Soft Black 2 Unid.",
+   "preco": 19.98,
+   "precoClube": 17.98,
+   "clube": "Clube",
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Shampoo OX Fragrâncias 240ml",
+   "preco": 13.99,
+   "precoClube": 11.99,
+   "clube": "Clube",
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Máscara Capilar OX 300g",
+   "preco": 19.98,
+   "precoClube": 17.98,
+   "clube": "Clube",
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Condicionador OX Fragrâncias 240ml",
+   "preco": 13.99,
+   "precoClube": 11.99,
+   "clube": "Clube",
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Óleo Nutritivo Nutri OX 120ml",
+   "preco": 28.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Desodorante Aerossol DOVE 150ml",
+   "preco": 17.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Desodorante Aerossol Masculino AXE 150ml",
+   "preco": 10.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sabonete GIOVANNA BABY Moments/ Retangular/ Vegetal 90g",
+   "preco": 3.59,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Desodorante Aerossol GIOVANNA BABY Blue/Classic 150ml",
+   "preco": 9.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Desodorante Roll-On GIOVANNA BABY Blue/Classic 50ml",
+   "preco": 5.59,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Hidratante GIOVANNA BABY Fragrâncias 200ml",
+   "preco": 16.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sabonete Gelato ALBANY 80g",
+   "preco": 2.19,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sabonete Intenso FRANCIS 85g",
+   "preco": 1.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Desodorante Aerossol REXONA 150ml",
+   "preco": 15.9,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Shampoo Anticaspa HEAD & SHOUDERS 200ml",
+   "preco": 18.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Shampoo PANTENE 175ml/200ml",
+   "preco": 15.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Creme de Pentear PANTENE 240g",
+   "preco": 18.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Creme de Tratamento PANTENE 270ml",
+   "preco": 29.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Creme Dental ORAL B 3D White 70g",
+   "preco": 6.49,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Escova Dental ORAL B Limpeza Brilhante Leve 3 Pague 2",
+   "preco": 11.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Carga Gillette Mach 3 c/2 Unid.",
+   "preco": 25.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Aparelho GILLETTE Prestobarba 3 c/2 Unid.",
+   "preco": 22.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Aparelho Depilatório GILLETTE Simply 3 c/2 Unid.",
+   "preco": 18.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Absorvente ALWAYS Básico 16 Unid.",
+   "preco": 8.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Absorvente ALWAYS Noturno Leve 32 Pague Menos",
+   "preco": 27.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Franda Descartável PAMPERS Supersequinha Hiper",
+   "preco": 69.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Desodorante Aero DRYON 250ml Fragrâncias",
+   "preco": 15.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sabonete LIVY 85g",
+   "preco": 1.39,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Creme de Tratamento SKALA 1kg",
+   "preco": 11.99,
+   "precoClube": 10.99,
+   "clube": "Clube",
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Kit SKALA Shampoo 325ml + Condicionador 200ml",
+   "preco": 14.99,
+   "precoClube": 13.99,
+   "clube": "Clube",
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Aparelho Barbear BIC Flex 3 Extra Suave 2 Unid.",
+   "preco": 12.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Aparelho Barbear Sensitive BIC Shaver Leve 7 Pague 5",
+   "preco": 7.99,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Aparelho Depilatório BIC Soleil 3 Lâminas 2 Unid.",
+   "preco": 12.98,
+   "validade": "2026-12-21",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Pag-16-3.jpg",
+   "vistoEm": "2026-12-21",
+   "desde": "2026-12-21"
+  }
+ ]
 }
