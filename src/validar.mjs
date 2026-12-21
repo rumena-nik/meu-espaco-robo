@@ -21,7 +21,7 @@ export async function validar(pasta, mercados) {
   for (const p of promocoes.itens) if (!preco(p.preco) || !['entrou', 'baixou'].includes(p.tipo)) erros.push('promoção errada: ' + p.nome)
   for (const [k, h] of Object.entries(historico.produtos)) if (!h.pontos.length || h.pontos.some((p) => !preco(p.preco) || p.de > p.ate)) erros.push('histórico errado: ' + k)
   // Nenhuma chave pode aparecer nos dados.
-  if (/AIza[\w-]{30}|x-goog-api-key/.test(JSON.stringify([precos, promocoes, historico, status, leituras]))) erros.push('parece haver uma chave nos dados')
+  if (/AIza[\w-]{30}|AQ\.[\w-]{30}|x-goog-api-key/.test(JSON.stringify([precos, promocoes, historico, status, leituras]))) erros.push('parece haver uma chave nos dados')
   return erros
 }
 
