@@ -1,6 +1,8 @@
-# Lux · o robô de dados públicos do Meu Espaço
+# Lux · robô de dados públicos
 
-**Criado por Nikolaya Macedo**
+**Criado por Nikolaya Macedo** · versão 1.0.0 · no ar desde 21/12/2026
+
+O Lux é um projeto **independente**: funciona sozinho, com código, testes, dados e registro próprios. Qualquer aplicativo autorizado pode ler os dados dele; o primeiro é o Meu Espaço.
 
 Todo dia às 8h (horário de Brasília), o robô **Lux** junta informações públicas da Região dos Lagos (RJ):
 
@@ -27,6 +29,10 @@ Funciona sem custo de servidor e **não guarda nenhum dado pessoal**. As imagens
 | `leituras.json` | leituras guardadas, para não repetir trabalho |
 
 Os preços são informativos e podem ter erros: vale sempre o preço do mercado.
+
+## Registro do projeto
+- [GUIA.md](GUIA.md): como o Lux funciona, como cuidar dele e como adaptar para outra cidade.
+- [HISTORICO.md](HISTORICO.md): versões e o que mudou em cada uma.
 
 ## Créditos
 Previsão do tempo: [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Encartes, marcas e preços: respectivos mercados.
