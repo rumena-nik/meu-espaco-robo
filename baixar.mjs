@@ -1,11 +1,8 @@
 import sharp from 'sharp'
 import { mkdir, writeFile } from 'node:fs/promises'
 const busca = {
- pfundo: ['Frederic Edwin Church Twilight in the Wilderness', 'Church Aurora Borealis 1865'],
- pcapa: ['Melozzo da Forli angel musician lute', 'Van Gogh Starry Night Over the Rhone'],
- pnova: ['Renoir Girls at the Piano 1892', 'Rosso Fiorentino Musical Angel'],
- pchurrasco: ['Renoir Luncheon of the Boating Party', 'Renoir Bal du moulin de la Galette'],
- padoracao: ['Jean-Francois Millet The Angelus', 'Fra Angelico angels musicians'],
+ qnova: ['Renoir Girls at the Piano', 'Renoir Jeunes filles au piano'],
+ qentrada: ['Van Gogh Starry Night Over the Rhone', 'Starry Night Over the Rhone'],
 }
 const UA = { 'User-Agent': 'art-downloader/1.0 (public domain paintings; GitHub Actions)' }
 const { readFile } = await import('node:fs/promises')
