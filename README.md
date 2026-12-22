@@ -31,6 +31,7 @@ Funciona sem custo de servidor e **não guarda nenhum dado pessoal**. As imagens
 Os preços são informativos e podem ter erros: vale sempre o preço do mercado.
 
 ## Registro do projeto
+- [RETOMAR-AQUI.md](RETOMAR-AQUI.md): situação atual e como continuar o trabalho.
 - [GUIA.md](GUIA.md): como o Lux funciona, como cuidar dele e como adaptar para outra cidade.
 - [HISTORICO.md](HISTORICO.md): versões e o que mudou em cada uma.
 
