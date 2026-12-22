@@ -261,5 +261,61 @@
   "data": "from 1857 until 1859date QS:P571,+1857-00-00T00:00:00Z/8,P580,+1857-00-00T00:00:00Z/9,P582,+1859-00-00T00:00:00Z/9",
   "licenca": "Public domain",
   "pagina": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_Angelus.jpg"
+ },
+ "qnova-1a": {
+  "titulo": "File:Auguste Renoir - Young Girls at the Piano - Google Art Project.jpg",
+  "artista": "Pierre-Auguste Renoir",
+  "data": "1892date QS:P571,+1892-00-00T00:00:00Z/9",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Auguste_Renoir_-_Young_Girls_at_the_Piano_-_Google_Art_Project.jpg"
+ },
+ "qnova-1b": {
+  "titulo": "File:'Young Girls at the Piano' by Pierre-Auguste Renoir, c. 1892, Hermitage.JPG",
+  "artista": "Pierre-Auguste Renoir",
+  "data": "circa 1892date QS:P571,+1892-00-00T00:00:00Z/9,P1480,Q5727902",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:%27Young_Girls_at_the_Piano%27_by_Pierre-Auguste_Renoir,_c._1892,_Hermitage.JPG"
+ },
+ "qnova-2a": {
+  "titulo": "File:Auguste Renoir - Young Girls at the Piano - Google Art Project.jpg",
+  "artista": "Pierre-Auguste Renoir",
+  "data": "1892date QS:P571,+1892-00-00T00:00:00Z/9",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Auguste_Renoir_-_Young_Girls_at_the_Piano_-_Google_Art_Project.jpg"
+ },
+ "qnova-2b": {
+  "titulo": "File:Renoir Jeunes filles au piano ( 1892 ) . Musée d'Orsay . Paris.jpg",
+  "artista": "WikiFred 74",
+  "data": "2021-07-09",
+  "licenca": "CC BY-SA 4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Renoir_Jeunes_filles_au_piano_(_1892_)_._Mus%C3%A9e_d%27Orsay_._Paris.jpg"
+ },
+ "qentrada-1a": {
+  "titulo": "File:Vincent van Gogh - Starry Night - Google Art Project.jpg",
+  "artista": "Vincent van Gogh",
+  "data": "1888date QS:P571,+1888-00-00T00:00:00Z/9",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+ },
+ "qentrada-1b": {
+  "titulo": "File:Starry Night Over the Rhone by Vincent van Gogh, 'lightballs'.jpg",
+  "artista": "Vincent van Gogh",
+  "data": "1888",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Starry_Night_Over_the_Rhone_by_Vincent_van_Gogh,_%27lightballs%27.jpg"
+ },
+ "qentrada-2a": {
+  "titulo": "File:Vincent van Gogh - Starry Night - Google Art Project.jpg",
+  "artista": "Vincent van Gogh",
+  "data": "1888date QS:P571,+1888-00-00T00:00:00Z/9",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+ },
+ "qentrada-2b": {
+  "titulo": "File:Starry Night Over the Rhone.jpg",
+  "artista": "Vincent van Gogh",
+  "data": "September 1888 (Arles)",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Starry_Night_Over_the_Rhone.jpg"
  }
 }
