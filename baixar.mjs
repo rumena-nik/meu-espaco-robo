@@ -1,13 +1,11 @@
 import sharp from 'sharp'
 import { mkdir, writeFile } from 'node:fs/promises'
 const busca = {
- fundo: ['Albert Bierstadt Yosemite Falls', 'Bierstadt Bridal Veil Falls', 'Thomas Cole Kaaterskill Falls', 'Frederic Church Tequendama Falls', 'Turner Falls of the Rhine Schaffhausen'],
- peixes: ['Van Gogh Fishing Boats on the Beach at Saintes-Maries', 'Manet Still Life with Fish'],
- carnes: ['Rosa Bonheur Labourage nivernais', 'Aelbert Cuyp cows river'],
- massas: ['Van Gogh Wheat Field with Cypresses', 'Van Gogh The Harvest 1888'],
- doces: ['Monet Galettes'],
- mineiras: ['Almeida Júnior Cozinha caipira', 'Almeida Júnior caipira'],
- brasileiras: ['Estêvão Silva natureza morta', 'Benedito Calixto praia', 'Antônio Parreiras paisagem'],
+ pfundo: ['Frederic Edwin Church Twilight in the Wilderness', 'Church Aurora Borealis 1865'],
+ pcapa: ['Melozzo da Forli angel musician lute', 'Van Gogh Starry Night Over the Rhone'],
+ pnova: ['Renoir Girls at the Piano 1892', 'Rosso Fiorentino Musical Angel'],
+ pchurrasco: ['Renoir Luncheon of the Boating Party', 'Renoir Bal du moulin de la Galette'],
+ padoracao: ['Jean-Francois Millet The Angelus', 'Fra Angelico angels musicians'],
 }
 const UA = { 'User-Agent': 'art-downloader/1.0 (public domain paintings; GitHub Actions)' }
 const { readFile } = await import('node:fs/promises')
