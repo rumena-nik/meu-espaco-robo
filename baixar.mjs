@@ -1,7 +1,7 @@
 import sharp from 'sharp'
 import { mkdir, writeFile } from 'node:fs/promises'
 const busca = {
- s: ['Albert Bierstadt Yosemite Valley painting', 'Albert Bierstadt Lake Lucerne', 'Albert Bierstadt mountain lake', 'Frederic Edwin Church river of light'],
+ t: ['Martin Johnson Heade hummingbirds orchids', 'Wilhelm Kuhnert lion painting', 'Wilhelm Kuhnert elephants', 'Bruno Liljefors swans', 'Albert Bierstadt deer', 'Heade Orchids and Hummingbird Brazil', 'Wilhelm Kuhnert tiger'],
 }
 const UA = { 'User-Agent': 'art-downloader/1.0 (public domain paintings; GitHub Actions)' }
 const { readFile } = await import('node:fs/promises')
@@ -9,7 +9,7 @@ const cred = JSON.parse(await readFile('fotos/creditos.json', 'utf8'))
 const pegar = async (u) => { for (let n = 0; ; n++) { const r = await fetch(u, { headers: UA }); if (r.ok || n > 3) return r; await new Promise(k => setTimeout(k, 15000 * (n + 1))) } }
 await mkdir('fotos', { recursive: true })
 for (const [nome, termos] of Object.entries(busca)) for (const [t, termo] of termos.entries()) {
-  await new Promise(r => setTimeout(r, 5000))
+  await new Promise(r => setTimeout(r, 3000))
   try {
     const u = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=2&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1280&gsrsearch=' + encodeURIComponent(termo + ' filetype:bitmap')
     const pgs = Object.values((await (await pegar(u)).json()).query?.pages ?? {}).sort((a, b) => a.index - b.index)
