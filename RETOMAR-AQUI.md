@@ -18,5 +18,4 @@
 - Não mudar o que a proprietária não pediu. Explicar a ela em português simples.
 
 ## Próximo passo
-1. Conferir de vez em quando `dados/status.json`: a data deve ser a do dia.
-2. Falar com a proprietária antes de qualquer mudança no projeto: ela já tem um plano para o Lux.
+Conferir de vez em quando `dados/status.json`: a data deve ser a do dia.
