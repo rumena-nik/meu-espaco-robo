@@ -1,5 +1,180 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-21T23:24:29.784Z",
- "itens": []
+ "atualizadoEm": "2026-12-22T17:52:48.971Z",
+ "itens": [
+  {
+   "mercadoId": "atacadao",
+   "nome": "Ovo Branco Grande Bandeja com 30 unidades",
+   "preco": 15.7,
+   "precoClube": 12.9,
+   "clube": "Meu Atacadão",
+   "validade": "2026-12-22",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Contra Filé Maturatta Resfriada Preço por quilo na peça",
+   "preco": 59.9,
+   "validade": "2026-12-22",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Farinha de Trigo Margarida Tipo 1 Pacote com 1kg",
+   "preco": 2.69,
+   "validade": "2026-12-22",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Amaciante para Roupas Urca Brisa/ Floral Bombona com 5L",
+   "preco": 10.98,
+   "validade": "2026-12-22",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Peixe Tilápia em Postas Copacol/ Aurora Congelado Pacote com 800g",
+   "preco": 19.98,
+   "precoClube": 16.98,
+   "clube": "APP MEU ATACADÃO",
+   "validade": "2026-12-28",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Filezinho de Peito de Frango Perdigão Congelado Bandeja com 1kg",
+   "preco": 16.99,
+   "precoClube": 14.39,
+   "clube": "APP MEU ATACADÃO",
+   "validade": "2026-12-28",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Assado de Forno/ Cozido ao Molho/ Friboi Resfriada Preço por quilo na peça",
+   "preco": 31.9,
+   "precoClube": 27.9,
+   "clube": "APP MEU ATACADÃO",
+   "validade": "2026-12-28",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Farinha de Trigo Farina Pacote com 1kg",
+   "preco": 2.89,
+   "precoClube": 2.48,
+   "clube": "APP MEU ATACADÃO",
+   "validade": "2026-12-28",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Leite Condensado Piracanjuba Semidesnatado TP com 395g",
+   "preco": 5.99,
+   "precoClube": 5.49,
+   "clube": "APP MEU ATACADÃO",
+   "validade": "2026-12-28",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Biscoito Porto Alegre Champagne Pacote com 150g",
+   "preco": 7.99,
+   "precoClube": 6.29,
+   "clube": "APP MEU ATACADÃO",
+   "validade": "2026-12-28",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Vinho Casa Rodrigues Vários tipos Garrafa com 1L",
+   "preco": 15.9,
+   "precoClube": 13.4,
+   "clube": "APP MEU ATACADÃO",
+   "validade": "2026-12-28",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Coquetel de Vinho Cantina da Serra Garrafa com 1,5L",
+   "preco": 9.99,
+   "precoClube": 8.09,
+   "clube": "APP MEU ATACADÃO",
+   "validade": "2026-12-28",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Refresco Líquido Guaraviton Vários sabores Pet com 500ml",
+   "preco": 2.49,
+   "precoClube": 2.05,
+   "clube": "APP MEU ATACADÃO",
+   "validade": "2026-12-28",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Lava Roupas em Pó Surf Explosão de Flores/ Delicadeza do Coco Pacote com 1,6kg",
+   "preco": 13.79,
+   "precoClube": 11.49,
+   "clube": "APP MEU ATACADÃO",
+   "validade": "2026-12-28",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Sabonete Above Extreme Black/ Cream Original Pack com 6x75g",
+   "preco": 9.99,
+   "precoClube": 8.09,
+   "clube": "APP MEU ATACADÃO",
+   "validade": "2026-12-28",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Ovo Branco Grande Bandeja com 20 unidades",
+   "preco": 10.7,
+   "precoClube": 9.2,
+   "clube": "APP MEU ATACADÃO",
+   "validade": "2026-12-28",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Coco Verde Unidade",
+   "preco": 3.99,
+   "precoClube": 3.15,
+   "clube": "APP MEU ATACADÃO",
+   "validade": "2026-12-28",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Laranja-pera Saco com 3kg",
+   "preco": 8.9,
+   "precoClube": 7.1,
+   "clube": "APP MEU ATACADÃO",
+   "validade": "2026-12-28",
+   "desde": "2026-12-22",
+   "tipo": "entrou"
+  }
+ ]
 }

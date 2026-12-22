@@ -231,7 +231,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "26aaa1f065e0": {
   "lidaEm": "2026-12-21",
@@ -637,7 +637,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "596db48a68c3": {
   "lidaEm": "2026-12-21",
@@ -1057,7 +1057,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "de97f9da4027": {
   "lidaEm": "2026-12-21",
@@ -1429,7 +1429,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "3d3adc490513": {
   "lidaEm": "2026-12-21",
@@ -1591,7 +1591,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "3a182d411c93": {
   "lidaEm": "2026-12-21",
@@ -1681,7 +1681,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "d6ca374917a4": {
   "lidaEm": "2026-12-21",
@@ -1771,12 +1771,13 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "85129e88c38d": {
   "lidaEm": "2026-12-21",
   "itens": [],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22",
+  "relida": true
  },
  "fb3351c22fa2": {
   "lidaEm": "2026-12-21",
@@ -1926,7 +1927,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "7a3087805aaf": {
   "lidaEm": "2026-12-21",
@@ -2040,7 +2041,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "6ff01a32877e": {
   "lidaEm": "2026-12-21",
@@ -2214,7 +2215,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "0e20049e512c": {
   "lidaEm": "2026-12-21",
@@ -2358,7 +2359,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "08bc51f74d76": {
   "lidaEm": "2026-12-21",
@@ -2472,7 +2473,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "8a9b45f16542": {
   "lidaEm": "2026-12-21",
@@ -2616,7 +2617,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "7230dd43f97d": {
   "lidaEm": "2026-12-21",
@@ -2766,7 +2767,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "bbabd0b88b73": {
   "lidaEm": "2026-12-21",
@@ -2928,7 +2929,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "a4055e8ac43b": {
   "lidaEm": "2026-12-21",
@@ -3070,7 +3071,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "6bd9848260a5": {
   "lidaEm": "2026-12-21",
@@ -3196,7 +3197,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "fd0e0da58db1": {
   "lidaEm": "2026-12-21",
@@ -3348,7 +3349,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "8d5f9f35997c": {
   "lidaEm": "2026-12-21",
@@ -3482,7 +3483,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "e1185e32be7d": {
   "lidaEm": "2026-12-21",
@@ -3620,7 +3621,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "40f8d5165222": {
   "lidaEm": "2026-12-21",
@@ -3868,7 +3869,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
  },
  "c9cd9db7d8fa": {
   "lidaEm": "2026-12-21",
@@ -4152,6 +4153,188 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-21"
+  "vistaEm": "2026-12-22"
+ },
+ "e7187dbe31fc": {
+  "lidaEm": "2026-12-22",
+  "itens": [
+   {
+    "nome": "Ovo Branco Grande Bandeja com 30 unidades",
+    "preco": 15.7,
+    "precoClube": 12.9,
+    "clube": "Meu Atacadão",
+    "validade": "2026-12-22",
+    "conferir": false
+   },
+   {
+    "nome": "Carne Bovina Contra Filé Maturatta Resfriada Preço por quilo na peça",
+    "preco": 59.9,
+    "validade": "2026-12-22",
+    "conferir": false
+   },
+   {
+    "nome": "Farinha de Trigo Margarida Tipo 1 Pacote com 1kg",
+    "preco": 2.69,
+    "validade": "2026-12-22",
+    "conferir": false
+   },
+   {
+    "nome": "Amaciante para Roupas Urca Brisa/ Floral Bombona com 5L",
+    "preco": 10.98,
+    "validade": "2026-12-22",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-22"
+ },
+ "02180d54a06e": {
+  "lidaEm": "2026-12-22",
+  "itens": [
+   {
+    "nome": "Peixe Tilápia em Postas Copacol/ Aurora Congelado Pacote com 800g",
+    "preco": 19.98,
+    "precoClube": 16.98,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   },
+   {
+    "nome": "Filezinho de Peito de Frango Perdigão Congelado Bandeja com 1kg",
+    "preco": 16.99,
+    "precoClube": 14.39,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   },
+   {
+    "nome": "Carne Bovina Assado de Forno/ Cozido ao Molho/ Friboi Resfriada Preço por quilo na peça",
+    "preco": 31.9,
+    "precoClube": 27.9,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   },
+   {
+    "nome": "Farinha de Trigo Farina Pacote com 1kg",
+    "preco": 2.89,
+    "precoClube": 2.48,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   },
+   {
+    "nome": "Leite Condensado Piracanjuba Semidesnatado TP com 395g",
+    "preco": 5.99,
+    "precoClube": 5.49,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   },
+   {
+    "nome": "Biscoito Porto Alegre Champagne Pacote com 150g",
+    "preco": 7.99,
+    "precoClube": 6.29,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Casa Rodrigues Vários tipos Garrafa com 1L",
+    "preco": 15.9,
+    "precoClube": 13.4,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   },
+   {
+    "nome": "Coquetel de Vinho Cantina da Serra Garrafa com 1,5L",
+    "preco": 9.99,
+    "precoClube": 8.09,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   },
+   {
+    "nome": "Refresco Líquido Guaraviton Vários sabores Pet com 500ml",
+    "preco": 2.49,
+    "precoClube": 2.05,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   },
+   {
+    "nome": "Lava Roupas em Pó Surf Explosão de Flores/ Delicadeza do Coco Pacote com 1,6kg",
+    "preco": 13.79,
+    "precoClube": 11.49,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   },
+   {
+    "nome": "Lava Roupas Líquido Surf Lavanda/ Coco Bombona com 3L",
+    "preco": 43.98,
+    "precoClube": 36.98,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": true
+   },
+   {
+    "nome": "Sabonete Above Extreme Black/ Cream Original Pack com 6x75g",
+    "preco": 9.99,
+    "precoClube": 8.09,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   },
+   {
+    "nome": "Ovo Branco Grande Bandeja com 20 unidades",
+    "preco": 10.7,
+    "precoClube": 9.2,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   },
+   {
+    "nome": "Alho a granel Quilo",
+    "preco": 18.9,
+    "precoClube": 16.9,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   },
+   {
+    "nome": "Batata Bolinha/ Cebola para Conserva Quilo/ Saco com 1kg",
+    "preco": 5.99,
+    "precoClube": 4.49,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   },
+   {
+    "nome": "Uva Passa Escura Pote com 200g",
+    "preco": 7.99,
+    "precoClube": 6.29,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   },
+   {
+    "nome": "Coco Verde Unidade",
+    "preco": 3.99,
+    "precoClube": 3.15,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   },
+   {
+    "nome": "Laranja-pera Saco com 3kg",
+    "preco": 8.9,
+    "precoClube": 7.1,
+    "clube": "APP MEU ATACADÃO",
+    "validade": "2026-12-28",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-22"
  }
 }
