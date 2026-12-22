@@ -8,3 +8,4 @@
 
 ### Registro — 22/12/2026
 - O Lux ganhou identidade própria: guia, histórico de versões e ramo de segurança `referencia/lux-v1.0.0`. O funcionamento não mudou.
+- Revisão geral: testes e dados conferidos, documentos em dia e cópia de segurança guardada pela proprietária.
