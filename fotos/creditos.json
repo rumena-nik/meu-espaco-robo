@@ -352,5 +352,47 @@
   "data": "1868date QS:P571,+1868-00-00T00:00:00Z/9",
   "licenca": "Public domain",
   "pagina": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_001.jpg"
+ },
+ "s-1a": {
+  "titulo": "File:Looking Down Yosemite-Valley.jpg",
+  "artista": "Albert Bierstadt",
+  "data": "1865date QS:P571,+1865-00-00T00:00:00Z/9",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Looking_Down_Yosemite-Valley.jpg"
+ },
+ "s-1b": {
+  "titulo": "File:Albert Bierstadt - Looking Up the Yosemite Valley.jpg",
+  "artista": "Albert Bierstadt",
+  "data": "1865-1867",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_Looking_Up_the_Yosemite_Valley.jpg"
+ },
+ "s-2a": {
+  "titulo": "File:Albert Bierstadt - Lake Lucerne - Google Art Project.jpg",
+  "artista": "Albert Bierstadt",
+  "data": "1858 ",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_Lake_Lucerne_-_Google_Art_Project.jpg"
+ },
+ "s-2b": {
+  "titulo": "File:Bierstadt LakeLucerne 1858 closeup1.jpg",
+  "artista": "Albert Bierstadt",
+  "data": "1858date QS:P571,+1858-00-00T00:00:00Z/9",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bierstadt_LakeLucerne_1858_closeup1.jpg"
+ },
+ "s-4a": {
+  "titulo": "File:El Rio de Luz (The River of Light) Frederic Edwin Church.jpg",
+  "artista": "Frederic Edwin Church",
+  "data": "1877date QS:P571,+1877-00-00T00:00:00Z/9",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:El_Rio_de_Luz_(The_River_of_Light)_Frederic_Edwin_Church.jpg"
+ },
+ "s-4b": {
+  "titulo": "File:Frederic Edwin Church - El Rio De Luz.tif",
+  "artista": "National Gallery of Art",
+  "data": "2013-08-10 02:34:00",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_El_Rio_De_Luz.tif"
  }
 }
