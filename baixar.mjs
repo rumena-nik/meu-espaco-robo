@@ -1,7 +1,7 @@
 import sharp from 'sharp'
 import { mkdir, writeFile } from 'node:fs/promises'
 const busca = {
- t: ['Martin Johnson Heade hummingbirds orchids', 'Wilhelm Kuhnert lion painting', 'Wilhelm Kuhnert elephants', 'Bruno Liljefors swans', 'Albert Bierstadt deer', 'Heade Orchids and Hummingbird Brazil', 'Wilhelm Kuhnert tiger'],
+ u: ['Wilhelm Kuhnert elephants savanna painting', 'Wilhelm Kuhnert tiger painting', 'Wilhelm Kuhnert zebras', 'Henri Rousseau Tropical Forest with Monkeys', 'Henri Rousseau tiger tropical storm', 'Bierstadt Rocky Mountain landscape deer lake', 'Carl Rungius moose painting', 'Friedrich Wilhelm Kuhnert giraffes'],
 }
 const UA = { 'User-Agent': 'art-downloader/1.0 (public domain paintings; GitHub Actions)' }
 const { readFile } = await import('node:fs/promises')
