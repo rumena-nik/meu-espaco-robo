@@ -448,5 +448,33 @@
   "data": "1871date QS:P571,+1871-00-00T00:00:00Z/9",
   "licenca": "Public domain",
   "pagina": "https://commons.wikimedia.org/wiki/File:Martin_Johnson_Heade-Cattleya_Orchid_and_Three_Brazilian_Hummingbirds.jpg"
+ },
+ "u-4a": {
+  "titulo": "File:Henri Rousseau, Tropical Forest with Monkeys, 1910, NGA 61253.jpg",
+  "artista": "Henri Rousseau",
+  "data": "1910date QS:P571,+1910-00-00T00:00:00Z/9",
+  "licenca": "CC0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau,_Tropical_Forest_with_Monkeys,_1910,_NGA_61253.jpg"
+ },
+ "u-4b": {
+  "titulo": "File:Henri Rousseau - Tropical Forest with Monkeys.jpg",
+  "artista": "Henri Rousseau",
+  "data": "1910date QS:P571,+1910-00-00T00:00:00Z/9",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Tropical_Forest_with_Monkeys.jpg"
+ },
+ "u-6a": {
+  "titulo": "File:Albert Bierstadt - Estes Park, Colorado, Whyte's Lake.jpg",
+  "artista": "Albert Bierstadt",
+  "data": "circa 1877date QS:P571,+1877-00-00T00:00:00Z/9,P1480,Q5727902",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_Estes_Park,_Colorado,_Whyte%27s_Lake.jpg"
+ },
+ "u-6b": {
+  "titulo": "File:Albert Bierstadt - Estes Park, Colorado.jpg",
+  "artista": "Albert Bierstadt",
+  "data": "circa 1877date QS:P,+1877-00-00T00:00:00Z/9,P1480,Q5727902",
+  "licenca": "Public domain",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_Estes_Park,_Colorado.jpg"
  }
 }
