@@ -1,7 +1,17 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-23T17:45:12.518Z",
+ "atualizadoEm": "2026-12-24T17:34:15.757Z",
  "itens": [
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Linguiça Suína SEARA kg",
+   "preco": 14.98,
+   "validade": "2026-12-24",
+   "desde": "2026-12-24",
+   "tipo": "baixou",
+   "precoCostume": 16.98,
+   "quedaPct": 12
+  },
   {
    "mercadoId": "big-oferta",
    "nome": "Ovos Brancos Graúdo Bdja c/ 30un",
@@ -314,52 +324,66 @@
   },
   {
    "mercadoId": "rede-economia",
+   "nome": "Contrafilé Peça kg",
+   "preco": 49.98,
+   "validade": "2026-12-24",
+   "desde": "2026-12-24",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Picanha PUL Peça kg",
+   "preco": 69.9,
+   "validade": "2026-12-24",
+   "desde": "2026-12-24",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Bife Chorizo ou Baby Beef PUL SELECTION Peça kg",
+   "preco": 59.9,
+   "validade": "2026-12-24",
+   "desde": "2026-12-24",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
    "nome": "Chester PERDIGÃO kg",
    "preco": 24.98,
-   "validade": "2026-12-23",
+   "validade": "2026-12-24",
    "desde": "2026-12-23",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Ave Supreme SADIA kg",
+   "preco": 21.49,
+   "validade": "2026-12-24",
+   "desde": "2026-12-24",
    "tipo": "entrou"
   },
   {
    "mercadoId": "rede-economia",
    "nome": "Ave Fiesta SEARA kg",
    "preco": 22.98,
-   "validade": "2026-12-23",
+   "validade": "2026-12-24",
    "desde": "2026-12-23",
    "tipo": "entrou"
   },
   {
    "mercadoId": "rede-economia",
-   "nome": "Alcatra c/Maminha Peça Inteira kg",
-   "preco": 39.98,
-   "validade": "2026-12-23",
-   "desde": "2026-12-23",
+   "nome": "Tender IMPÉRIO kg",
+   "preco": 32.98,
+   "validade": "2026-12-24",
+   "desde": "2026-12-24",
    "tipo": "entrou"
   },
   {
    "mercadoId": "rede-economia",
-   "nome": "Melão Amarelo kg",
-   "preco": 6.99,
-   "validade": "2026-12-23",
-   "desde": "2026-12-23",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Uva Thompson Bdj. 500g",
-   "preco": 8.99,
-   "validade": "2026-12-23",
-   "desde": "2026-12-23",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Coquetel Bananinha BE LONG 960ml",
-   "preco": 19.9,
-   "precoClube": 18.9,
-   "clube": "Clube Redeconomia",
-   "validade": "2026-12-23",
-   "desde": "2026-12-23",
+   "nome": "Azeite Extra Virgem GALLO ou FILIPPO BERIO VD 500ml",
+   "preco": 26.98,
+   "validade": "2026-12-24",
+   "desde": "2026-12-24",
    "tipo": "entrou"
   },
   {
@@ -368,8 +392,18 @@
    "preco": 23.9,
    "precoClube": 21.9,
    "clube": "Clube Redeconomia",
-   "validade": "2026-12-23",
+   "validade": "2026-12-24",
    "desde": "2026-12-23",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Vinho Argentino Blend TORREON 750ml",
+   "preco": 22.9,
+   "precoClube": 19.9,
+   "clube": "Clube Redeconomia",
+   "validade": "2026-12-24",
+   "desde": "2026-12-24",
    "tipo": "entrou"
   },
   {
@@ -378,70 +412,70 @@
    "preco": 23.9,
    "precoClube": 21.9,
    "clube": "Clube Redeconomia",
-   "validade": "2026-12-23",
+   "validade": "2026-12-24",
    "desde": "2026-12-23",
    "tipo": "entrou"
   },
   {
    "mercadoId": "rede-economia",
-   "nome": "Cerveja ANTARCTICA 550ml",
-   "preco": 4.59,
-   "validade": "2026-12-23",
-   "desde": "2026-12-23",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Iogurte Polpa NINHO 540g",
-   "preco": 10.99,
-   "precoClube": 9.99,
-   "clube": "Clube Redeconomia",
-   "validade": "2026-12-23",
-   "desde": "2026-12-23",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Margarina CLAYBOM 500g com Sal",
+   "nome": "Margarina CLAYBOM 500g",
    "preco": 6.99,
    "precoClube": 5.99,
    "clube": "Clube Redeconomia",
-   "validade": "2026-12-23",
-   "desde": "2026-12-23",
+   "validade": "2026-12-24",
+   "desde": "2026-12-24",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Desinfetante Cloro Ativo SAPONI Lv3/Pg2 500ml",
+   "preco": 10.9,
+   "precoClube": 8.9,
+   "clube": "Clube Redeconomia",
+   "validade": "2026-12-24",
+   "desde": "2026-12-24",
    "tipo": "entrou"
   },
   {
    "mercadoId": "atacadao",
-   "nome": "Cebola Quilo",
-   "preco": 8.99,
+   "nome": "Batata Lavada Quilo",
+   "preco": 7.99,
    "precoClube": 5.99,
-   "clube": "Meu Atacadão",
-   "validade": "2026-12-23",
-   "desde": "2026-12-23",
+   "clube": "App Meu Atacadão",
+   "validade": "2026-12-24",
+   "desde": "2026-12-24",
    "tipo": "entrou"
   },
   {
    "mercadoId": "atacadao",
-   "nome": "Lombo de Bacalhau Dessalgado Bom Porto Congelado Caixa com 600g",
-   "preco": 109.9,
-   "validade": "2026-12-23",
-   "desde": "2026-12-23",
+   "nome": "Posta/Lombo de Bacalhau Costa Sul Congelado Dessalgado Caixeta com 600g/500g",
+   "preco": 79.9,
+   "validade": "2026-12-24",
+   "desde": "2026-12-24",
    "tipo": "entrou"
   },
   {
    "mercadoId": "atacadao",
-   "nome": "Arroz Kicaldo Agulinha Tipo 1 Pacote com 5kg",
-   "preco": 19.9,
-   "validade": "2026-12-23",
-   "desde": "2026-12-23",
+   "nome": "Sidra Cereser Tradicional Garrafa com 660ml",
+   "preco": 13.9,
+   "validade": "2026-12-24",
+   "desde": "2026-12-24",
    "tipo": "entrou"
   },
   {
    "mercadoId": "atacadao",
-   "nome": "Chester Perdigão Congelado Preço por quilo na peça",
-   "preco": 22.98,
-   "validade": "2026-12-23",
-   "desde": "2026-12-23",
+   "nome": "Cerveja Corona Extra/Zero Álcool Long neck com 330ml",
+   "preco": 6.99,
+   "validade": "2026-12-24",
+   "desde": "2026-12-24",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Cerveja Brahma Chopp Latão com 550ml",
+   "preco": 4.89,
+   "validade": "2026-12-24",
+   "desde": "2026-12-24",
    "tipo": "entrou"
   },
   {

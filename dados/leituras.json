@@ -231,7 +231,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-23"
+  "vistaEm": "2026-12-24"
  },
  "26aaa1f065e0": {
   "lidaEm": "2026-12-21",
@@ -637,7 +637,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-23"
+  "vistaEm": "2026-12-24"
  },
  "596db48a68c3": {
   "lidaEm": "2026-12-21",
@@ -1057,7 +1057,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-23"
+  "vistaEm": "2026-12-24"
  },
  "de97f9da4027": {
   "lidaEm": "2026-12-21",
@@ -1429,7 +1429,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-23"
+  "vistaEm": "2026-12-24"
  },
  "3d3adc490513": {
   "lidaEm": "2026-12-21",
@@ -4153,7 +4153,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-23"
+  "vistaEm": "2026-12-24"
  },
  "e7187dbe31fc": {
   "lidaEm": "2026-12-22",
@@ -4335,7 +4335,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-23"
+  "vistaEm": "2026-12-24"
  },
  "d64a32d2ddce": {
   "lidaEm": "2026-12-23",
@@ -4463,7 +4463,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-23"
+  "vistaEm": "2026-12-24"
  },
  "31bb1a76ff8b": {
   "lidaEm": "2026-12-23",
@@ -4583,7 +4583,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-23"
+  "vistaEm": "2026-12-24"
  },
  "70a9ad646dd1": {
   "lidaEm": "2026-12-23",
@@ -4754,5 +4754,193 @@
    }
   ],
   "vistaEm": "2026-12-23"
+ },
+ "edab04dc7b73": {
+  "lidaEm": "2026-12-24",
+  "itens": [
+   {
+    "nome": "Contrafilé Peça kg",
+    "preco": 49.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Picanha PUL Peça kg",
+    "preco": 69.9,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Bife Chorizo ou Baby Beef PUL SELECTION Peça kg",
+    "preco": 59.9,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Linguiça Suína SEARA kg",
+    "preco": 14.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Pernil Suíno Congelado kg",
+    "preco": 11.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Ave Natalina FAMILIO kg",
+    "preco": 14.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Chester PERDIGÃO kg",
+    "preco": 24.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Ave Supreme SADIA kg",
+    "preco": 21.49,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Ave Fiesta SEARA kg",
+    "preco": 22.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Tender IMPÉRIO kg",
+    "preco": 32.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Azeite Extra Virgem GALLO ou FILIPPO BERIO VD 500ml",
+    "preco": 26.98,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Tinto Nacional Suave BODEGÃO 2L",
+    "preco": 23.9,
+    "precoClube": 21.9,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Argentino Blend TORREON 750ml",
+    "preco": 22.9,
+    "precoClube": 19.9,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Chileno HACIENDA DE LOS ANDES 750ml",
+    "preco": 23.9,
+    "precoClube": 21.9,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Chileno Reservado CONCHA Y TORO 750ml",
+    "preco": 24.9,
+    "precoClube": 23.9,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Espumante Nacional VERO GARIBALDI 750ml",
+    "preco": 33.99,
+    "precoClube": 29.9,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Margarina CLAYBOM 500g",
+    "preco": 6.99,
+    "precoClube": 5.99,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Pizza SADIA 460g",
+    "preco": 21.99,
+    "precoClube": 19.99,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Desinfetante Cloro Ativo SAPONI Lv3/Pg2 500ml",
+    "preco": 10.9,
+    "precoClube": 8.9,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Lava Roupas Líquido MON BIJOU 3L",
+    "preco": 29.8,
+    "precoClube": 27.98,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-24",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-24"
+ },
+ "df10d7f1541e": {
+  "lidaEm": "2026-12-24",
+  "itens": [
+   {
+    "nome": "Batata Lavada Quilo",
+    "preco": 7.99,
+    "precoClube": 5.99,
+    "clube": "App Meu Atacadão",
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Posta/Lombo de Bacalhau Costa Sul Congelado Dessalgado Caixeta com 600g/500g",
+    "preco": 79.9,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Carne Bovina Contra Filé Maturatta Resfriada Preço por quilo na peça",
+    "preco": 59.99,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Sidra Cereser Tradicional Garrafa com 660ml",
+    "preco": 13.9,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Corona Extra/Zero Álcool Long neck com 330ml",
+    "preco": 6.99,
+    "validade": "2026-12-24",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Brahma Chopp Latão com 550ml",
+    "preco": 4.89,
+    "validade": "2026-12-24",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-24"
  }
 }
