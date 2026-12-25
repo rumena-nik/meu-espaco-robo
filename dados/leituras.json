@@ -4335,7 +4335,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-24"
+  "vistaEm": "2026-12-25"
  },
  "d64a32d2ddce": {
   "lidaEm": "2026-12-23",
@@ -4721,7 +4721,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-23"
+  "vistaEm": "2026-12-25"
  },
  "5188689a34ed": {
   "lidaEm": "2026-12-23",
@@ -4942,5 +4942,1301 @@
    }
   ],
   "vistaEm": "2026-12-24"
+ },
+ "64f9f9e2a090": {
+  "lidaEm": "2026-12-25",
+  "itens": [
+   {
+    "nome": "Lombo de Bacalhau Dessalg. Cong. Morhua Riberalves 800g",
+    "preco": 199.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bacalhau do Porto Norueguês Kg",
+    "preco": 149.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bacalhau Saith 7/9 Kg",
+    "preco": 99.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Filé de Bacalhau Saith Congelado Kg",
+    "preco": 79.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bacalhau Desfiado Kg",
+    "preco": 59.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bolinho de Bacalhau Sabore Ah! Pct 600g",
+    "preco": 24.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Pernil Suíno Congelado Kg",
+    "preco": 10.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Lombo Suíno Congelado Kg",
+    "preco": 19.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Tender Fiesta Landim Kg",
+    "preco": 29.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Queijo Reino Lata Crioulo Kg",
+    "preco": 89.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Azeitona Preta Azapa Kg",
+    "preco": 75.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Azeitona Preta Portuguesa Kg",
+    "preco": 49.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Azeitona Verde c/ Caroço Kg",
+    "preco": 28.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Azeitona Verde S/ Caroço/Fatiada Kg",
+    "preco": 39.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Uva Passa Preta s/ Caroço Kg",
+    "preco": 29.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Ameixa s/ Caroço Kg",
+    "preco": 49.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Castanha Portuguesa Kg",
+    "preco": 69.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Nozes c/ Casca Kg",
+    "preco": 49.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Nozes s/ Casca Mariposa Kg",
+    "preco": 89.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Tremoços Kg",
+    "preco": 39.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-25"
+ },
+ "92168efdbd97": {
+  "lidaEm": "2026-12-25",
+  "itens": [
+   {
+    "nome": "Lentilha Rosa 500g",
+    "preco": 6.59,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Grão de Bico Rosa 500g",
+    "preco": 5.59,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Feijão Fradinho Rosa 500g",
+    "preco": 4.49,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Trigo p/ Kibe Rosa 500g",
+    "preco": 4.39,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bisc. Champagne Bauducco c/ Açúcar Cristal 150g",
+    "preco": 12.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bisc. Champagne Porto Alegre 150g",
+    "preco": 8.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Azeite Borges/ Terrano Extra Virgem 500ml",
+    "preco": 25.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Panettone Bauducco 400g Natural",
+    "preco": 19.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Chocottone Bauducco 400g Natural",
+    "preco": 19.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Panettone Parati 400g Frutas",
+    "preco": 17.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Panettone da Casa",
+    "preco": 9.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Chocottone da Casa",
+    "preco": 12.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Pão de Rabanada da Casa",
+    "preco": 5.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Espumante Chandon 750ml",
+    "preco": 99.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Espumante Salton 750ml",
+    "preco": 36.89,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Sidra Lider 660ml",
+    "preco": 8.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Coquetel de Vinho Frizante Pink Moon 750ml",
+    "preco": 15.29,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Whisky Johnnie Walker Red Label 750ml",
+    "preco": 69.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Whisky Johnnie Walker Black Label 750ml",
+    "preco": 148.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Gin Tanqueray 700/750ml",
+    "preco": 99.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vodka Skyy 980ml",
+    "preco": 27.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vodka Smirnoff 998ml",
+    "preco": 29.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vodka Miskov 900ml",
+    "preco": 9.89,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Campari 998ml",
+    "preco": 59.89,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Licor Don Cream Dulce de Leche 750ml",
+    "preco": 69.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Licor Amarula 750ml",
+    "preco": 99.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Gin Theros 1L",
+    "preco": 29.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Chileno Concha Y Toro 750ml",
+    "preco": 23.59,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Chileno Santa Carolina 750ml",
+    "preco": 23.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Chileno Chilano 750ml",
+    "preco": 24.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Português Periquita 750ml",
+    "preco": 59.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Africano Nederburg Rose 750ml",
+    "preco": 56.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Argentino Cordero Con Piel de Lobo 750ml",
+    "preco": 54.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Chileno Santa Helena 750ml",
+    "preco": 25.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Sangria Cantina da Serra 750ml",
+    "preco": 5.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Cantina da Serra 1,5L",
+    "preco": 11.49,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Coquetel Gin Tonica QN 355ml",
+    "preco": 6.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Pink Moon 275ml",
+    "preco": 4.79,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Ice Smirnoff 275ml",
+    "preco": 6.49,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Ice 51 Good Idea 275ml",
+    "preco": 5.39,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Ice Syn 300ml",
+    "preco": 2.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Lunae 750ml",
+    "preco": 25.79,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Galiotto Tinto 1L",
+    "preco": 21.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Pérgola Tinto 1L",
+    "preco": 21.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Dom Bosco 750ml",
+    "preco": 12.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Heineken Latão 473ml",
+    "preco": 5.59,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Coca-Cola Original/Zero 1,5L",
+    "preco": 6.69,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Coca-Cola Original/Zero 2,5L",
+    "preco": 8.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Energético Red Hot 2L",
+    "preco": 7.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Choop Vinho Pink Moon 600ml Pet",
+    "preco": 7.69,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Império Ultra Long Neck 210ml",
+    "preco": 3.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Império Gold Long Neck 210ml",
+    "preco": 3.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Amstel Latão 473ml",
+    "preco": 4.39,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Brahma Latão 473ml",
+    "preco": 4.19,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Therezopolis Latão 473ml",
+    "preco": 4.19,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Antarctica Latão 473ml",
+    "preco": 4.09,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Império Puro Malte Latão 473ml",
+    "preco": 3.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Tijuca Latão 473ml",
+    "preco": 2.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-25"
+ },
+ "e59227b85d9f": {
+  "lidaEm": "2026-12-25",
+  "itens": [
+   {
+    "nome": "Arroz Granjeiro Branco Tipo 1 5kg",
+    "preco": 24.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Arroz Prato Bom Ouro Branco Tipo 1 5kg",
+    "preco": 20.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Feijão Preto Flor do Sul 1kg",
+    "preco": 7.89,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Farinha de Mandioca Rosa Torrada 1kg",
+    "preco": 4.39,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Feijão Vermelho Rosa 500g",
+    "preco": 4.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Milho de Pipoca Rosa 500g",
+    "preco": 3.59,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Farinha de Milho Flocada Rosa 500g",
+    "preco": 2.39,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Tapioca Rosa 500g",
+    "preco": 4.89,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Pipoca p/ Microondas Yoki 100g",
+    "preco": 3.59,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Massa Galo Espaguete 8 Sêmola 1kg",
+    "preco": 5.59,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Massa Galo Parafuso Sêmola 1kg",
+    "preco": 6.49,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Mac Inst Nissin Lamen 85g",
+    "preco": 2.79,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Cup Noodles Nissin 67g",
+    "preco": 5.59,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Café Pimpinela Golden/Trad. 250g",
+    "preco": 11.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Cappuccino 3 Corações 200g",
+    "preco": 16.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Leite em Pó Int. Mimmo 400g Sch",
+    "preco": 12.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Achoc Nescau 550g Sch Grátis 50g",
+    "preco": 14.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Aveia Flocos Italianinho 170g",
+    "preco": 3.89,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Amido de Milho Kimimo 200g",
+    "preco": 3.59,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Gelatina Dr Oetker Sem Sabor 24g",
+    "preco": 8.59,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Gelatina Dr Oetker 20g",
+    "preco": 1.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Leite Cond. Piracanjuba Semidesn. 395g TP",
+    "preco": 5.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Creme de Leite Piracanjuba 200g TP",
+    "preco": 3.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Coco Ralado Menina 100g",
+    "preco": 2.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Coco em Flocos Menina 100g",
+    "preco": 3.89,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Mistura p/ Bolo Regina 400g",
+    "preco": 3.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bisc Piraquê Leite Maltado Trad. 132g",
+    "preco": 3.39,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bisc Piraquê Maizena 175g",
+    "preco": 2.89,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bisc Piraquê 100g Presunto/Queijo/Salgadinho",
+    "preco": 2.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bisc Recheado Trakinas 126g",
+    "preco": 2.49,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bisc Marilan 300g (Exceto Maizena, C. Far. Láctea e Ferm. Natural)",
+    "preco": 4.99,
+    "validade": "2026-12-29",
+    "conferir": true
+   },
+   {
+    "nome": "Bisc Bauducco Wafer 92g",
+    "preco": 2.59,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bisc Vitarella Delicita Doce 414g",
+    "preco": 6.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Óleo de Soja Liza 900ml",
+    "preco": 7.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Óleo de Soja Soya 900ml",
+    "preco": 7.79,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Molho de Tomate Predilecta Trad. 300g Sch",
+    "preco": 1.39,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Molho Pomarola Tradicional Sch 300g",
+    "preco": 2.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Extrato de Tomate Elefante 300g Pote",
+    "preco": 6.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Azeitona Nucete Verde c/ Caroço 500g",
+    "preco": 13.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Ervilha Fugini Sch 170g",
+    "preco": 2.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Milho Verde Fugini Sch 170g",
+    "preco": 3.39,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Atum Ralado 88 140g",
+    "preco": 7.59,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Maionese Hellmann's Tradicional 500g",
+    "preco": 8.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Caldo Sazon 32,5g",
+    "preco": 2.29,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Tempero Sazon 60g",
+    "preco": 5.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Lava Roupas Líq Suprema 5L",
+    "preco": 25.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Amaciante Mon Bijou 1,7L",
+    "preco": 8.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Kit UAU Cloro Ativo 500ml (2 Cloro Ativo + 1 Multiuso)",
+    "preco": 10.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Glade Aero 360ml",
+    "preco": 12.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Amaciante Suprema 2L",
+    "preco": 6.59,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Desinfetante Suprema 2L",
+    "preco": 5.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Papel Hig Bingo 20m Lv 12 Pg 11",
+    "preco": 9.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Shampoo OX 500ml",
+    "preco": 24.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Condicionador OX 500ml",
+    "preco": 26.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Desod. Aero Nivea 200ml",
+    "preco": 12.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Cr Dental Oral B 4em 1 70g",
+    "preco": 2.69,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Creme Facial Nivea 100g",
+    "preco": 22.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Hidratante Nivea 200ml (5 Milk/Intens/ P. Ext. Seca/L Express/P. Negra)",
+    "preco": 12.99,
+    "validade": "2026-12-29",
+    "conferir": true
+   },
+   {
+    "nome": "Sabonete Francis Brasilidade 80g",
+    "preco": 2.49,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Refresco em Pó Trink 15g",
+    "preco": 0.79,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Refrigerante Coca-Cola Zero/ Tradicional 350ml",
+    "preco": 3.59,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Néctar Tial 1L (Exceto 100%)",
+    "preco": 5.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Leite Int. Macuco 1L",
+    "preco": 4.59,
+    "validade": "2026-12-29",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-25"
+ },
+ "57447344aad0": {
+  "lidaEm": "2026-12-25",
+  "itens": [
+   {
+    "nome": "Pão de Alho Mencucini 300g",
+    "preco": 9.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Mortadela Def. Sadia Fatiada Kg",
+    "preco": 20.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Mortadela Perdigão Trad Fatiada Kg",
+    "preco": 15.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Presunto Perdigão Fatiado Kg",
+    "preco": 29.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Salsicha Perdigão / Sadia Kg",
+    "preco": 9.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Pão de Queijo Tradic. Tino 400g",
+    "preco": 6.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Hambúrguer Perdigão Trad 672g",
+    "preco": 14.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Batata Bem Brasil 2kg",
+    "preco": 25.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Frango à Passarinho Temperado Lar Pct 700g",
+    "preco": 8.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Coxa e Sobrecoxa c/ Dorso Pct Kg",
+    "preco": 7.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Filé de Peito de Frango Pct Kg",
+    "preco": 16.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Drumete de Frango Pct. Kg",
+    "preco": 13.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Coração de Frango Jaguá Pct 1kg",
+    "preco": 39.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Linguiça de Frango Aurora Kg",
+    "preco": 19.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Linguiça Suína Saudali Kg",
+    "preco": 14.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Linguiça de Pernil Seara Kg",
+    "preco": 19.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Linguiça Tipo Calabresa Perdigão/Sadia Kg",
+    "preco": 21.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bacon Manta Kg",
+    "preco": 24.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Chuleta Suína Temperada Kg",
+    "preco": 14.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Costela Suína Cong. Kg",
+    "preco": 24.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Acém/Músculo 2ª Bovino Kg",
+    "preco": 32.99,
+    "validade": "2026-12-29",
+    "conferir": true
+   },
+   {
+    "nome": "Pá Bovina Kg",
+    "preco": 32.99,
+    "validade": "2026-12-29",
+    "conferir": true
+   },
+   {
+    "nome": "Lombinho/Capa de Filé/Peito Bovino Kg",
+    "preco": 39.99,
+    "validade": "2026-12-29",
+    "conferir": true
+   },
+   {
+    "nome": "Acém c/ Osso Bovino Kg",
+    "preco": 37.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Lagarto Redondo/Plano Bovino Kg",
+    "preco": 47.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Costela em Tiras/Minga Bovina Kg",
+    "preco": 31.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Short Rib/Temp/Ponta de Peito Temp. p/ Churrasco Kg",
+    "preco": 44.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Chuleta Bovina Kg",
+    "preco": 56.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Cupim Bovino Temp. Kg",
+    "preco": 44.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Fraldinha Bovina Kg",
+    "preco": 47.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bifão Bovino Temp. p/ Grelha Kg",
+    "preco": 49.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Contra Filé Premium Big Oferta/em Tiras Kg",
+    "preco": 64.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Baby Beef Bovino Kg",
+    "preco": 62.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bife Ancho Bovino Kg",
+    "preco": 64.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Filé Mignon Bovino Kg",
+    "preco": 79.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Picanha Bovina Fresca Kg",
+    "preco": 79.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Fraldinha Valencio Peça Kg",
+    "preco": 49.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Alcatra Bovina Valencio Peça/Pedaço Kg",
+    "preco": 54.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Contra Filé Trad Valencio Peça/Pedaço Kg",
+    "preco": 56.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bife de Chorizo Valencio 1998 Peça Kg",
+    "preco": 59.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Picanha Fatiada Valencio Pct Kg",
+    "preco": 54.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Contra Filé Chorizo Pul Selection Peça Kg",
+    "preco": 69.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Baby Beef Pul Sélection Minerva Peça Kg",
+    "preco": 69.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Picanha Pul Selection Peça Kg",
+    "preco": 99.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Picanha Pul Minerva Peça Kg",
+    "preco": 79.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-25"
+ },
+ "b58d45b17b33": {
+  "lidaEm": "2026-12-25",
+  "itens": [
+   {
+    "nome": "Sidra sem Álcool Cereser Vários sabores Garrafa com 660ml",
+    "preco": 12.9,
+    "validade": "2026-12-28",
+    "conferir": true
+   },
+   {
+    "nome": "Sidra Cereser Tradicional Garrafa com 660ml",
+    "preco": 13.9,
+    "validade": "2026-12-28",
+    "conferir": true
+   },
+   {
+    "nome": "Filtrado Chuva de Prata Branco/Rosé Garrafa com 660ml",
+    "preco": 17.9,
+    "validade": "2026-12-28",
+    "conferir": true
+   },
+   {
+    "nome": "Espumante Aurora Moscatel Vários tipos Garrafa com 750ml",
+    "preco": 29.9,
+    "validade": "2026-12-28",
+    "conferir": true
+   },
+   {
+    "nome": "Espumante Chandon Vários tipos Garrafa com 750ml",
+    "preco": 89.9,
+    "validade": "2026-12-28",
+    "conferir": true
+   },
+   {
+    "nome": "Espumante Casa Perini Vários tipos Garrafa com 750ml",
+    "preco": 34.9,
+    "validade": "2026-12-28",
+    "conferir": true
+   },
+   {
+    "nome": "Espumante Salton Classic Vários tipos Garrafa com 750ml",
+    "preco": 24.9,
+    "validade": "2026-12-28",
+    "conferir": true
+   },
+   {
+    "nome": "Espumante Rio Sol Vários tipos Garrafa com 750ml",
+    "preco": 24.9,
+    "validade": "2026-12-28",
+    "conferir": true
+   },
+   {
+    "nome": "Espumante Cava Freixenet Vários tipos Garrafa com 200ml",
+    "preco": 24.9,
+    "validade": "2026-12-28",
+    "conferir": true
+   },
+   {
+    "nome": "Espumante Cava Freixenet Vários tipos Garrafa com 750ml",
+    "preco": 49.9,
+    "validade": "2026-12-28",
+    "conferir": true
+   },
+   {
+    "nome": "Espumante Monte Paschoal Vários tipos Garrafa com 750ml",
+    "preco": 13.9,
+    "validade": "2026-12-28",
+    "conferir": true
+   },
+   {
+    "nome": "Sidra Cereser Maçã Verde/Uva Garrafa com 660ml",
+    "preco": 17.9,
+    "validade": "2026-12-28",
+    "conferir": true
+   }
+  ],
+  "vistaEm": "2026-12-25"
+ },
+ "3aed72064ed6": {
+  "lidaEm": "2026-12-25",
+  "itens": [
+   {
+    "nome": "Café Pilão Almofada Pacote com 500g/250g",
+    "preco": 23.9,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Café em Cápsula L'OR Vários tipos Caixa com 52g",
+    "preco": 19.6,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Café em Cápsula L'OR/Café em Cápsulas L'OR Espresso Colômbia/ Ristretto Caixa com 104g",
+    "preco": 39.2,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Café em Cápsulas Pilão Espresso 7 Tradicional/ Brasil Caixa com 10x5,2g",
+    "preco": 16.27,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Café Solúvel L'OR Classique Vidro com 130g",
+    "preco": 33.9,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Café Solúvel L'OR Montanhas Capixabas Vidro com 84g",
+    "preco": 25.9,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Cappuccino Solúvel L'OR Baunilha Sachê com 20,3g",
+    "preco": 2.39,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Café L'OR Equilibrado Doy Bag com 250g",
+    "preco": 25.98,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Café Gourmet L'OR Ultimo Doy Bag com 250g",
+    "preco": 25.98,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Café em Grãos Pilão Espresso Pacote com 1kg",
+    "preco": 79.9,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Café Pilão Cafeteria Italiano Pouch com 500g",
+    "preco": 27.9,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Café Solúvel Pilão Cafeteria Sachê com 40g",
+    "preco": 7.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-25"
  }
 }

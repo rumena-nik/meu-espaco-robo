@@ -1,19 +1,52 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-24T17:34:15.757Z",
+ "atualizadoEm": "2026-12-25T17:31:09.195Z",
  "inicio": {
   "big-oferta": "2026-12-21",
   "rede-economia": "2026-12-21",
   "atacadao": "2026-12-21"
  },
  "produtos": {
+  "atacadao|104g cafe caixa capsula capsulas colombia com em espresso or ristretto": {
+   "mercadoId": "atacadao",
+   "nome": "Café em Cápsula L'OR/Café em Cápsulas L'OR Espresso Colômbia/ Ristretto Caixa com 104g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 39.2
+    }
+   ]
+  },
+  "atacadao|10x5p2g brasil cafe caixa capsulas com em espresso pilao tradicional": {
+   "mercadoId": "atacadao",
+   "nome": "Café em Cápsulas Pilão Espresso 7 Tradicional/ Brasil Caixa com 10x5,2g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 16.27
+    }
+   ]
+  },
+  "atacadao|130g cafe classique com or soluvel vidro": {
+   "mercadoId": "atacadao",
+   "nome": "Café Solúvel L'OR Classique Vidro com 130g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 33.9
+    }
+   ]
+  },
   "atacadao|150g alegre biscoito champagne com pacote porto": {
    "mercadoId": "atacadao",
    "nome": "Biscoito Porto Alegre Champagne Pacote com 150g",
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 7.99,
      "precoClube": 6.29
     }
@@ -25,7 +58,7 @@
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 16.99,
      "precoClube": 14.39
     }
@@ -37,9 +70,20 @@
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 5.99,
      "precoClube": 4.49
+    }
+   ]
+  },
+  "atacadao|1kg cafe com em espresso graos pacote pilao": {
+   "mercadoId": "atacadao",
+   "nome": "Café em Grãos Pilão Espresso Pacote com 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 79.9
     }
    ]
   },
@@ -49,7 +93,7 @@
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 2.89,
      "precoClube": 2.48
     }
@@ -83,7 +127,7 @@
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 15.9,
      "precoClube": 13.4
     }
@@ -95,7 +139,7 @@
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 9.99,
      "precoClube": 8.09
     }
@@ -107,7 +151,7 @@
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 13.79,
      "precoClube": 11.49
     }
@@ -119,7 +163,7 @@
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 10.7,
      "precoClube": 9.2
     }
@@ -131,9 +175,53 @@
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 7.99,
      "precoClube": 6.29
+    }
+   ]
+  },
+  "atacadao|20p3g baunilha cappuccino com or sache soluvel": {
+   "mercadoId": "atacadao",
+   "nome": "Cappuccino Solúvel L'OR Baunilha Sachê com 20,3g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 2.39
+    }
+   ]
+  },
+  "atacadao|250g 500g almofada cafe com pacote pilao": {
+   "mercadoId": "atacadao",
+   "nome": "Café Pilão Almofada Pacote com 500g/250g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 23.9
+    }
+   ]
+  },
+  "atacadao|250g bag cafe com doy equilibrado or": {
+   "mercadoId": "atacadao",
+   "nome": "Café L'OR Equilibrado Doy Bag com 250g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 25.98
+    }
+   ]
+  },
+  "atacadao|250g bag cafe com doy gourmet or ultimo": {
+   "mercadoId": "atacadao",
+   "nome": "Café Gourmet L'OR Ultimo Doy Bag com 250g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 25.98
     }
    ]
   },
@@ -177,7 +265,7 @@
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 5.99,
      "precoClube": 5.49
     }
@@ -189,9 +277,20 @@
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 8.9,
      "precoClube": 7.1
+    }
+   ]
+  },
+  "atacadao|40g cafe cafeteria com pilao sache soluvel": {
+   "mercadoId": "atacadao",
+   "nome": "Café Solúvel Pilão Cafeteria Sachê com 40g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 7.99
     }
    ]
   },
@@ -206,15 +305,37 @@
     }
    ]
   },
+  "atacadao|500g cafe cafeteria com italiano pilao pouch": {
+   "mercadoId": "atacadao",
+   "nome": "Café Pilão Cafeteria Italiano Pouch com 500g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 27.9
+    }
+   ]
+  },
   "atacadao|500ml com guaraviton liquido pet refresco sabores varios": {
    "mercadoId": "atacadao",
    "nome": "Refresco Líquido Guaraviton Vários sabores Pet com 500ml",
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 2.49,
      "precoClube": 2.05
+    }
+   ]
+  },
+  "atacadao|52g cafe caixa capsula com em or tipos varios": {
+   "mercadoId": "atacadao",
+   "nome": "Café em Cápsula L'OR Vários tipos Caixa com 52g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 19.6
     }
    ]
   },
@@ -279,7 +400,7 @@
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 9.99,
      "precoClube": 8.09
     }
@@ -291,9 +412,20 @@
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 19.98,
      "precoClube": 16.98
+    }
+   ]
+  },
+  "atacadao|84g cafe capixabas com montanhas or soluvel vidro": {
+   "mercadoId": "atacadao",
+   "nome": "Café Solúvel L'OR Montanhas Capixabas Vidro com 84g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 25.9
     }
    ]
   },
@@ -315,7 +447,7 @@
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 18.9,
      "precoClube": 16.9
     }
@@ -327,7 +459,7 @@
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 31.9,
      "precoClube": 27.9
     }
@@ -533,7 +665,7 @@
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 3.99,
      "precoClube": 3.15
     }
@@ -556,7 +688,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 5.99
     }
    ]
@@ -583,6 +715,28 @@
     }
    ]
   },
+  "big-oferta|100g bisc piraque presunto queijo salgadinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Piraquê 100g Presunto/Queijo/Salgadinho",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 2.99
+    }
+   ]
+  },
+  "big-oferta|100g coco em flocos menina": {
+   "mercadoId": "big-oferta",
+   "nome": "Coco em Flocos Menina 100g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 3.89
+    }
+   ]
+  },
   "big-oferta|100g coco flocos menina ralado": {
    "mercadoId": "big-oferta",
    "nome": "Coco Ralado Menina Flocos 100g",
@@ -602,6 +756,22 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 3.29
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 2.99
+    }
+   ]
+  },
+  "big-oferta|100g creme facial nivea": {
+   "mercadoId": "big-oferta",
+   "nome": "Creme Facial Nivea 100g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 22.99
     }
    ]
   },
@@ -616,6 +786,17 @@
     }
    ]
   },
+  "big-oferta|100g microondas pipoca yoki": {
+   "mercadoId": "big-oferta",
+   "nome": "Pipoca p/ Microondas Yoki 100g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 3.59
+    }
+   ]
+  },
   "big-oferta|100g perdigao steak": {
    "mercadoId": "big-oferta",
    "nome": "Steak Perdigão 100g",
@@ -624,6 +805,17 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 2.29
+    }
+   ]
+  },
+  "big-oferta|11 12 20m bingo hig lv papel pg": {
+   "mercadoId": "big-oferta",
+   "nome": "Papel Hig Bingo 20m Lv 12 Pg 11",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 9.99
     }
    ]
   },
@@ -638,6 +830,17 @@
     }
    ]
   },
+  "big-oferta|126g bisc recheado trakinas": {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Recheado Trakinas 126g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 2.49
+    }
+   ]
+  },
   "big-oferta|12un 20m da hig neve papel seda toque": {
    "mercadoId": "big-oferta",
    "nome": "Papel Hig. Neve Toque da Seda 20m c/ 12un",
@@ -646,6 +849,28 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 14.99
+    }
+   ]
+  },
+  "big-oferta|132g bisc leite maltado piraque trad": {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Piraquê Leite Maltado Trad. 132g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 3.39
+    }
+   ]
+  },
+  "big-oferta|140g 88 atum ralado": {
+   "mercadoId": "big-oferta",
+   "nome": "Atum Ralado 88 140g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 7.59
     }
    ]
   },
@@ -668,6 +893,22 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 13.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 12.99
+    }
+   ]
+  },
+  "big-oferta|150g alegre bisc champagne porto": {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc. Champagne Porto Alegre 150g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 8.99
     }
    ]
   },
@@ -691,6 +932,17 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 3.79
+    }
+   ]
+  },
+  "big-oferta|15g em po refresco trink": {
+   "mercadoId": "big-oferta",
+   "nome": "Refresco em Pó Trink 15g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 0.79
     }
    ]
   },
@@ -727,6 +979,28 @@
     }
    ]
   },
+  "big-oferta|170g aveia flocos italianinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Aveia Flocos Italianinho 170g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 3.89
+    }
+   ]
+  },
+  "big-oferta|170g ervilha fugini sch": {
+   "mercadoId": "big-oferta",
+   "nome": "Ervilha Fugini Sch 170g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 2.99
+    }
+   ]
+  },
   "big-oferta|170g fugini milho sch verde": {
    "mercadoId": "big-oferta",
    "nome": "Milho Verde Fugini Sch 170g",
@@ -735,6 +1009,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 3.15
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 3.39
     }
    ]
   },
@@ -744,7 +1023,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 2.89
     }
    ]
@@ -757,6 +1036,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 64.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 59.99
     }
    ]
   },
@@ -790,6 +1074,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 38.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 39.99
     }
    ]
   },
@@ -810,8 +1099,19 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 4.39
+    }
+   ]
+  },
+  "big-oferta|1kg do feijao flor preto sul": {
+   "mercadoId": "big-oferta",
+   "nome": "Feijão Preto Flor do Sul 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 7.89
     }
    ]
   },
@@ -821,7 +1121,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 5.59
     }
    ]
@@ -834,6 +1134,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 6.29
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 6.49
     }
    ]
   },
@@ -865,7 +1170,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 21.99
     }
    ]
@@ -876,8 +1181,19 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 29.99
+    }
+   ]
+  },
+  "big-oferta|1l int leite macuco": {
+   "mercadoId": "big-oferta",
+   "nome": "Leite Int. Macuco 1L",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 4.59
     }
    ]
   },
@@ -898,7 +1214,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 21.99
     }
    ]
@@ -920,7 +1236,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 11.49
     }
    ]
@@ -931,8 +1247,19 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 6.69
+    }
+   ]
+  },
+  "big-oferta|1p7l amaciante bijou mon": {
+   "mercadoId": "big-oferta",
+   "nome": "Amaciante Mon Bijou 1,7L",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 8.99
     }
    ]
   },
@@ -944,6 +1271,22 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 3.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 3.59
+    }
+   ]
+  },
+  "big-oferta|200g cappuccino coracoes": {
+   "mercadoId": "big-oferta",
+   "nome": "Cappuccino 3 Corações 200g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 16.99
     }
    ]
   },
@@ -975,7 +1318,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 3.99
     }
    ]
@@ -997,7 +1340,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 12.99
     }
    ]
@@ -1043,6 +1386,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 2.29
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 1.99
     }
    ]
   },
@@ -1052,7 +1400,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 3.99
     }
    ]
@@ -1063,7 +1411,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 3.99
     }
    ]
@@ -1096,7 +1444,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 8.59
     }
    ]
@@ -1109,6 +1457,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 10.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 11.99
     }
    ]
   },
@@ -1121,6 +1474,11 @@
      "ate": "2026-12-24",
      "preco": 5.49,
      "precoClube": 5.39
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 5.39
     }
    ]
   },
@@ -1130,7 +1488,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 6.49
     }
    ]
@@ -1141,7 +1499,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 4.79
     }
    ]
@@ -1154,6 +1512,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 24.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 25.99
     }
    ]
   },
@@ -1165,6 +1528,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 6.79
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 6.59
     }
    ]
   },
@@ -1176,6 +1544,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 5.69
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 5.99
     }
    ]
   },
@@ -1185,7 +1558,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 7.99
     }
    ]
@@ -1196,7 +1569,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 8.99
     }
    ]
@@ -1209,6 +1582,33 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 8.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 9.99
+    }
+   ]
+  },
+  "big-oferta|300g de elefante extrato pote tomate": {
+   "mercadoId": "big-oferta",
+   "nome": "Extrato de Tomate Elefante 300g Pote",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 6.99
+    }
+   ]
+  },
+  "big-oferta|300g de molho predilecta sch tomate trad": {
+   "mercadoId": "big-oferta",
+   "nome": "Molho de Tomate Predilecta Trad. 300g Sch",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 1.39
     }
    ]
   },
@@ -1231,6 +1631,17 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 3.59
+    }
+   ]
+  },
+  "big-oferta|300g molho pomarola sch tradicional": {
+   "mercadoId": "big-oferta",
+   "nome": "Molho Pomarola Tradicional Sch 300g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 2.99
     }
    ]
   },
@@ -1262,7 +1673,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 2.99
     }
    ]
@@ -1287,6 +1698,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 2.39
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 2.29
     }
    ]
   },
@@ -1323,14 +1739,36 @@
     }
    ]
   },
+  "big-oferta|350ml coca cola refrigerante tradicional zero": {
+   "mercadoId": "big-oferta",
+   "nome": "Refrigerante Coca-Cola Zero/ Tradicional 350ml",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 3.59
+    }
+   ]
+  },
   "big-oferta|355ml coquetel gin qn tonica": {
    "mercadoId": "big-oferta",
    "nome": "Coquetel Gin Tonica QN 355ml",
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 6.99
+    }
+   ]
+  },
+  "big-oferta|360ml aero glade": {
+   "mercadoId": "big-oferta",
+   "nome": "Glade Aero 360ml",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 12.99
     }
    ]
   },
@@ -1342,6 +1780,17 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 5.79
+    }
+   ]
+  },
+  "big-oferta|395g cond leite piracanjuba semidesn tp": {
+   "mercadoId": "big-oferta",
+   "nome": "Leite Cond. Piracanjuba Semidesn. 395g TP",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 5.99
     }
    ]
   },
@@ -1373,7 +1822,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 19.99
     }
    ]
@@ -1384,8 +1833,19 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 19.99
+    }
+   ]
+  },
+  "big-oferta|400g bolo mistura regina": {
+   "mercadoId": "big-oferta",
+   "nome": "Mistura p/ Bolo Regina 400g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 3.99
     }
    ]
   },
@@ -1408,6 +1868,22 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 5.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 6.99
+    }
+   ]
+  },
+  "big-oferta|400g em int leite mimmo po sch": {
+   "mercadoId": "big-oferta",
+   "nome": "Leite em Pó Int. Mimmo 400g Sch",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 12.99
     }
    ]
   },
@@ -1422,6 +1898,17 @@
     }
    ]
   },
+  "big-oferta|400g frutas panettone parati": {
+   "mercadoId": "big-oferta",
+   "nome": "Panettone Parati 400g Frutas",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 17.99
+    }
+   ]
+  },
   "big-oferta|400g ketchup predilecta trad": {
    "mercadoId": "big-oferta",
    "nome": "Ketchup Predilecta 400g Trad.",
@@ -1430,6 +1917,17 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 4.99
+    }
+   ]
+  },
+  "big-oferta|414g bisc delicita doce vitarella": {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Vitarella Delicita Doce 414g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 6.99
     }
    ]
   },
@@ -1473,7 +1971,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 4.39
     }
    ]
@@ -1484,8 +1982,19 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 4.09
+    }
+   ]
+  },
+  "big-oferta|473ml brahma cerveja latao": {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Brahma Latão 473ml",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 4.19
     }
    ]
   },
@@ -1509,6 +2018,11 @@
      "ate": "2026-12-24",
      "preco": 5.79,
      "precoClube": 5.69
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 5.59
     }
    ]
   },
@@ -1518,8 +2032,19 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 3.99
+    }
+   ]
+  },
+  "big-oferta|473ml cerveja latao therezopolis": {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Therezopolis Latão 473ml",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 4.19
     }
    ]
   },
@@ -1529,8 +2054,19 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 2.99
+    }
+   ]
+  },
+  "big-oferta|4em 70g cr dental oral": {
+   "mercadoId": "big-oferta",
+   "nome": "Cr Dental Oral B 4em 1 70g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 2.69
     }
    ]
   },
@@ -1578,6 +2114,17 @@
     }
    ]
   },
+  "big-oferta|500g azeitona caroco nucete verde": {
+   "mercadoId": "big-oferta",
+   "nome": "Azeitona Nucete Verde c/ Caroço 500g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 13.99
+    }
+   ]
+  },
   "big-oferta|500g bacalhau beirao bolinho da de serra": {
    "mercadoId": "big-oferta",
    "nome": "Bolinho de Bacalhau Beirão da Serra 500g",
@@ -1595,7 +2142,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 5.59
     }
    ]
@@ -1630,6 +2177,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 2.59
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 2.39
     }
    ]
   },
@@ -1641,6 +2193,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 3.49
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 3.59
     }
    ]
   },
@@ -1653,6 +2210,33 @@
      "ate": "2026-12-24",
      "preco": 4.49,
      "precoClube": 4.39
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 4.49
+    }
+   ]
+  },
+  "big-oferta|500g feijao rosa vermelho": {
+   "mercadoId": "big-oferta",
+   "nome": "Feijão Vermelho Rosa 500g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 4.99
+    }
+   ]
+  },
+  "big-oferta|500g hellmann maionese tradicional": {
+   "mercadoId": "big-oferta",
+   "nome": "Maionese Hellmann's Tradicional 500g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 8.99
     }
    ]
   },
@@ -1662,7 +2246,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 4.39
     }
    ]
@@ -1673,7 +2257,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 6.59
     }
    ]
@@ -1689,6 +2273,17 @@
     }
    ]
   },
+  "big-oferta|500g rosa tapioca": {
+   "mercadoId": "big-oferta",
+   "nome": "Tapioca Rosa 500g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 4.89
+    }
+   ]
+  },
   "big-oferta|500ml amaciante downy": {
    "mercadoId": "big-oferta",
    "nome": "Amaciante Downy 500ml",
@@ -1697,6 +2292,17 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 9.99
+    }
+   ]
+  },
+  "big-oferta|500ml ativo cloro kit multiuso uau": {
+   "mercadoId": "big-oferta",
+   "nome": "Kit UAU Cloro Ativo 500ml (2 Cloro Ativo + 1 Multiuso)",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 10.99
     }
    ]
   },
@@ -1709,6 +2315,11 @@
      "ate": "2026-12-24",
      "preco": 26.99,
      "precoClube": 25.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 25.99
     }
    ]
   },
@@ -1720,6 +2331,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 24.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 26.99
     }
    ]
   },
@@ -1742,6 +2358,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 22.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 24.99
     }
    ]
   },
@@ -1751,7 +2372,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 14.99
     }
    ]
@@ -1767,14 +2388,36 @@
     }
    ]
   },
+  "big-oferta|5kg arroz bom branco ouro prato tipo": {
+   "mercadoId": "big-oferta",
+   "nome": "Arroz Prato Bom Ouro Branco Tipo 1 5kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 20.99
+    }
+   ]
+  },
   "big-oferta|5kg arroz branco granjeiro tipo": {
    "mercadoId": "big-oferta",
    "nome": "Arroz Granjeiro Branco Tipo 1 5kg",
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 24.99
+    }
+   ]
+  },
+  "big-oferta|5l lava liq roupas suprema": {
+   "mercadoId": "big-oferta",
+   "nome": "Lava Roupas Líq Suprema 5L",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 25.99
     }
    ]
   },
@@ -1784,7 +2427,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 24.99
     }
    ]
@@ -1806,7 +2449,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 7.69
     }
    ]
@@ -1839,7 +2482,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 5.99
     }
    ]
@@ -1875,6 +2518,11 @@
      "ate": "2026-12-24",
      "preco": 8.99,
      "precoClube": 8.89
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 8.99
     }
    ]
   },
@@ -1884,8 +2532,19 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 14.99
+    }
+   ]
+  },
+  "big-oferta|67g cup nissin noodles": {
+   "mercadoId": "big-oferta",
+   "nome": "Cup Noodles Nissin 67g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 5.59
     }
    ]
   },
@@ -1906,8 +2565,19 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 99.99
+    }
+   ]
+  },
+  "big-oferta|700g frango lar passarinho pct temperado": {
+   "mercadoId": "big-oferta",
+   "nome": "Frango à Passarinho Temperado Lar Pct 700g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 8.99
     }
    ]
   },
@@ -1939,7 +2609,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 56.99
     }
    ]
@@ -1950,7 +2620,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 99.99
     }
    ]
@@ -1961,7 +2631,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 54.99
     }
    ]
@@ -1986,6 +2656,11 @@
      "ate": "2026-12-24",
      "preco": 149.99,
      "precoClube": 148.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 148.99
     }
    ]
   },
@@ -1995,7 +2670,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 12.99
     }
    ]
@@ -2009,6 +2684,11 @@
      "ate": "2026-12-24",
      "preco": 6.29,
      "precoClube": 5.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 5.99
     }
    ]
   },
@@ -2018,7 +2698,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 23.99
     }
    ]
@@ -2052,7 +2732,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 99.99
     }
    ]
@@ -2063,8 +2743,19 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 24.99
+    }
+   ]
+  },
+  "big-oferta|750ml chileno concha toro vinho": {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Chileno Concha Y Toro 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 23.59
     }
    ]
   },
@@ -2074,7 +2765,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 25.99
     }
    ]
@@ -2097,7 +2788,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 15.29
     }
    ]
@@ -2108,7 +2799,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 69.99
     }
    ]
@@ -2119,7 +2810,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 36.89
     }
    ]
@@ -2130,7 +2821,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 69.99
     }
    ]
@@ -2144,6 +2835,11 @@
      "ate": "2026-12-24",
      "preco": 25.99,
      "precoClube": 25.79
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 25.79
     }
    ]
   },
@@ -2153,7 +2849,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 59.99
     }
    ]
@@ -2186,7 +2882,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 199.99
     }
    ]
@@ -2197,8 +2893,19 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 2.49
+    }
+   ]
+  },
+  "big-oferta|85g inst lamen mac nissin": {
+   "mercadoId": "big-oferta",
+   "nome": "Mac Inst Nissin Lamen 85g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 2.79
     }
    ]
   },
@@ -2208,7 +2915,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 7.99
     }
    ]
@@ -2219,7 +2926,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 7.79
     }
    ]
@@ -2233,6 +2940,11 @@
      "ate": "2026-12-24",
      "preco": 9.99,
      "precoClube": 9.89
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 9.89
     }
    ]
   },
@@ -2247,13 +2959,24 @@
     }
    ]
   },
+  "big-oferta|92g bauducco bisc wafer": {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Bauducco Wafer 92g",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 2.59
+    }
+   ]
+  },
   "big-oferta|980ml skyy vodka": {
    "mercadoId": "big-oferta",
    "nome": "Vodka Skyy 980ml",
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 27.99
     }
    ]
@@ -2267,6 +2990,11 @@
      "ate": "2026-12-24",
      "preco": 59.99,
      "precoClube": 59.89
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 59.89
     }
    ]
   },
@@ -2276,8 +3004,19 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 29.99
+    }
+   ]
+  },
+  "big-oferta|9kg bacalhau saith": {
+   "mercadoId": "big-oferta",
+   "nome": "Bacalhau Saith 7/9 Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 99.99
     }
    ]
   },
@@ -2298,7 +3037,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 37.99
     }
    ]
@@ -2322,6 +3061,17 @@
     {
      "de": "2026-12-21",
      "ate": "2026-12-24",
+     "preco": 54.99
+    }
+   ]
+  },
+  "big-oferta|alcatra bovina kg peca pedaco valencio": {
+   "mercadoId": "big-oferta",
+   "nome": "Alcatra Bovina Valencio Peça/Pedaço Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
      "preco": 54.99
     }
    ]
@@ -2365,7 +3115,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 49.99
     }
    ]
@@ -2398,7 +3148,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 64.99
     }
    ]
@@ -2411,6 +3161,17 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 13.99
+    }
+   ]
+  },
+  "big-oferta|aurora de frango kg linguica": {
+   "mercadoId": "big-oferta",
+   "nome": "Linguiça de Frango Aurora Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 19.99
     }
    ]
   },
@@ -2433,6 +3194,22 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 69.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 75.99
+    }
+   ]
+  },
+  "big-oferta|azeitona caroco fatiada kg verde": {
+   "mercadoId": "big-oferta",
+   "nome": "Azeitona Verde S/ Caroço/Fatiada Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 39.99
     }
    ]
   },
@@ -2453,7 +3230,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 28.99
     }
    ]
@@ -2475,7 +3252,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 49.99
     }
    ]
@@ -2486,8 +3263,19 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 62.99
+    }
+   ]
+  },
+  "big-oferta|baby beef kg minerva peca pul selection": {
+   "mercadoId": "big-oferta",
+   "nome": "Baby Beef Pul Sélection Minerva Peça Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 69.99
     }
    ]
   },
@@ -2497,7 +3285,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 79.99
     }
    ]
@@ -2508,7 +3296,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 59.99
     }
    ]
@@ -2519,7 +3307,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 149.99
     }
    ]
@@ -2532,6 +3320,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 19.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 24.99
     }
    ]
   },
@@ -2587,7 +3380,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 49.99
     }
    ]
@@ -2620,7 +3413,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 64.99
     }
    ]
@@ -2675,7 +3468,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 56.99
     }
    ]
@@ -2686,7 +3479,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 31.99
     }
    ]
@@ -2708,7 +3501,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 47.99
     }
    ]
@@ -2719,7 +3512,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 79.99
     }
    ]
@@ -2752,7 +3545,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 44.99
     }
    ]
@@ -2763,7 +3556,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 79.99
     }
    ]
@@ -2776,6 +3569,17 @@
      "de": "2026-12-23",
      "ate": "2026-12-24",
      "preco": 45.99
+    }
+   ]
+  },
+  "big-oferta|bovino kg lagarto plano redondo": {
+   "mercadoId": "big-oferta",
+   "nome": "Lagarto Redondo/Plano Bovino Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 47.99
     }
    ]
   },
@@ -2823,6 +3627,17 @@
     }
    ]
   },
+  "big-oferta|calabresa kg linguica perdigao sadia tipo": {
+   "mercadoId": "big-oferta",
+   "nome": "Linguiça Tipo Calabresa Perdigão/Sadia Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 21.99
+    }
+   ]
+  },
   "big-oferta|calabresa kg linguica perdigao tp": {
    "mercadoId": "big-oferta",
    "nome": "Linguiça Tp Calabresa Perdigão Kg",
@@ -2862,7 +3677,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 29.99
     }
    ]
@@ -2884,7 +3699,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 12.99
     }
    ]
@@ -2895,7 +3710,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 5.99
     }
    ]
@@ -2906,7 +3721,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 9.99
     }
    ]
@@ -2917,7 +3732,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 89.99
     }
    ]
@@ -2928,7 +3743,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 49.99
     }
    ]
@@ -2939,7 +3754,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 69.99
     }
    ]
@@ -2989,14 +3804,36 @@
     }
    ]
   },
+  "big-oferta|chorizo contra file kg peca pul selection": {
+   "mercadoId": "big-oferta",
+   "nome": "Contra Filé Chorizo Pul Selection Peça Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 69.99
+    }
+   ]
+  },
   "big-oferta|chuleta kg suina temperada": {
    "mercadoId": "big-oferta",
    "nome": "Chuleta Suína Temperada Kg",
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 14.99
+    }
+   ]
+  },
+  "big-oferta|churrasco de kg peito ponta rib short temp": {
+   "mercadoId": "big-oferta",
+   "nome": "Short Rib/Temp/Ponta de Peito Temp. p/ Churrasco Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 44.99
     }
    ]
   },
@@ -3022,13 +3859,24 @@
     }
    ]
   },
+  "big-oferta|cong costela kg suina": {
+   "mercadoId": "big-oferta",
+   "nome": "Costela Suína Cong. Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 24.99
+    }
+   ]
+  },
   "big-oferta|congelado kg lombo suino": {
    "mercadoId": "big-oferta",
    "nome": "Lombo Suíno Congelado Kg",
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 19.99
     }
    ]
@@ -3039,7 +3887,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 10.99
     }
    ]
@@ -3050,7 +3898,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 56.99
     }
    ]
@@ -3085,6 +3933,33 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 7.79
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 7.99
+    }
+   ]
+  },
+  "big-oferta|crioulo kg lata queijo reino": {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo Reino Lata Crioulo Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 89.99
+    }
+   ]
+  },
+  "big-oferta|de drumete frango kg pct": {
+   "mercadoId": "big-oferta",
+   "nome": "Drumete de Frango Pct. Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 13.99
     }
    ]
   },
@@ -3094,7 +3969,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 16.99
     }
    ]
@@ -3110,6 +3985,17 @@
     }
    ]
   },
+  "big-oferta|de kg linguica pernil seara": {
+   "mercadoId": "big-oferta",
+   "nome": "Linguiça de Pernil Seara Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 19.99
+    }
+   ]
+  },
   "big-oferta|def fatiada kg mortadela sadia": {
    "mercadoId": "big-oferta",
    "nome": "Mortadela Def. Sadia Fatiada Kg",
@@ -3118,6 +4004,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 19.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 20.99
     }
    ]
   },
@@ -3140,6 +4031,22 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 14.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 15.99
+    }
+   ]
+  },
+  "big-oferta|fatiada kg pct picanha valencio": {
+   "mercadoId": "big-oferta",
+   "nome": "Picanha Fatiada Valencio Pct Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 54.99
     }
    ]
   },
@@ -3173,6 +4080,22 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 27.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 29.99
+    }
+   ]
+  },
+  "big-oferta|fiesta kg landim tender": {
+   "mercadoId": "big-oferta",
+   "nome": "Tender Fiesta Landim Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 29.99
     }
    ]
   },
@@ -3195,6 +4118,17 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 89.99
+    }
+   ]
+  },
+  "big-oferta|fraldinha kg peca valencio": {
+   "mercadoId": "big-oferta",
+   "nome": "Fraldinha Valencio Peça Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 49.99
     }
    ]
   },
@@ -3327,6 +4261,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 13.99
+    },
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 14.99
     }
    ]
   },
@@ -3341,6 +4280,17 @@
     }
    ]
   },
+  "big-oferta|kg minerva peca picanha pul": {
+   "mercadoId": "big-oferta",
+   "nome": "Picanha Pul Minerva Peça Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 79.99
+    }
+   ]
+  },
   "big-oferta|kg panceta suina": {
    "mercadoId": "big-oferta",
    "nome": "Panceta Suína Kg",
@@ -3349,6 +4299,28 @@
      "de": "2026-12-23",
      "ate": "2026-12-24",
      "preco": 21.99
+    }
+   ]
+  },
+  "big-oferta|kg peca picanha pul selection": {
+   "mercadoId": "big-oferta",
+   "nome": "Picanha Pul Selection Peça Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 99.99
+    }
+   ]
+  },
+  "big-oferta|kg perdigao sadia salsicha": {
+   "mercadoId": "big-oferta",
+   "nome": "Salsicha Perdigão / Sadia Kg",
+   "pontos": [
+    {
+     "de": "2026-12-25",
+     "ate": "2026-12-25",
+     "preco": 9.99
     }
    ]
   },
@@ -3380,7 +4352,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-25",
      "preco": 39.99
     }
    ]
