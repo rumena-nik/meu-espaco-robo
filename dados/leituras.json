@@ -4335,7 +4335,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-25"
+  "vistaEm": "2026-12-26"
  },
  "d64a32d2ddce": {
   "lidaEm": "2026-12-23",
@@ -5067,7 +5067,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-25"
+  "vistaEm": "2026-12-26"
  },
  "92168efdbd97": {
   "lidaEm": "2026-12-25",
@@ -5421,7 +5421,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-25"
+  "vistaEm": "2026-12-26"
  },
  "e59227b85d9f": {
   "lidaEm": "2026-12-25",
@@ -5805,7 +5805,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-25"
+  "vistaEm": "2026-12-26"
  },
  "57447344aad0": {
   "lidaEm": "2026-12-25",
@@ -6081,7 +6081,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-25"
+  "vistaEm": "2026-12-26"
  },
  "b58d45b17b33": {
   "lidaEm": "2026-12-25",
@@ -6159,7 +6159,8 @@
     "conferir": true
    }
   ],
-  "vistaEm": "2026-12-25"
+  "vistaEm": "2026-12-26",
+  "relida": true
  },
  "3aed72064ed6": {
   "lidaEm": "2026-12-25",
@@ -6238,5 +6239,143 @@
    }
   ],
   "vistaEm": "2026-12-25"
+ },
+ "8ba743aef4d6": {
+  "lidaEm": "2026-12-26",
+  "itens": [
+   {
+    "nome": "Contrafilé Peça kg",
+    "preco": 49.98,
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Bife Chorizo ou Baby Beef PUL SELECTION Peça kg",
+    "preco": 59.9,
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Pernil Suíno Congelado kg",
+    "preco": 11.98,
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Coxinha da Asa Congelada kg",
+    "preco": 11.98,
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Arroz Branco TIO MINGOTE 5kg",
+    "preco": 21.95,
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Sorvete Tradicional NESTLÉ 1,5L Sabores",
+    "preco": 18.99,
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Palmito Inteiro ROYAL PALMS Pt. 300g",
+    "preco": 25.99,
+    "precoClube": 23.99,
+    "clube": "Clube RedECONOMIA",
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Espumante Nacional Moscatel PRIMÍCIAS 660ml",
+    "preco": 24.99,
+    "precoClube": 19.9,
+    "clube": "Clube RedECONOMIA",
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Chopp de Vinho BODEGÃO Garrafa 2L",
+    "preco": 21.9,
+    "precoClube": 19.9,
+    "clube": "Clube RedECONOMIA",
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Refrigerante PEPSI Black ou Twist 2 Litros",
+    "preco": 6.99,
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja SPATEN Latão 473ml",
+    "preco": 4.99,
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja ANTARCTICA Lata 550ml",
+    "preco": 4.59,
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Lava Roupas Líquido SAPONI 3L",
+    "preco": 15.9,
+    "precoClube": 13.9,
+    "clube": "Clube RedECONOMIA",
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Shampoo PANTENE 175ml",
+    "preco": 15.98,
+    "precoClube": 13.98,
+    "clube": "Clube RedECONOMIA",
+    "validade": "2026-12-27",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-26"
+ },
+ "ba6d7095ca19": {
+  "lidaEm": "2026-12-26",
+  "itens": [
+   {
+    "nome": "Uva Thompson/Vitória Bandeja com 500g / 400g",
+    "preco": 7.99,
+    "precoClube": 5.99,
+    "clube": "Aplicativo",
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Carne Bovina Assado de Forno/Cozido ao Molho/Carne de Panela Friboi Resfriada",
+    "preco": 24.99,
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Fiesta Temperado Seara Congelado",
+    "preco": 20.98,
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Corona Extra/Zero Álcool Long Neck com 330ml",
+    "preco": 6.99,
+    "validade": "2026-12-27",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Brahma Chopp Latão com 550ml",
+    "preco": 4.89,
+    "validade": "2026-12-27",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-26"
  }
 }

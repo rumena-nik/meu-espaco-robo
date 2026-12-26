@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-25T17:31:09.195Z",
+ "atualizadoEm": "2026-12-26T16:47:41.054Z",
  "itens": [
   {
    "mercadoId": "big-oferta",
@@ -10,6 +10,16 @@
    "desde": "2026-12-25",
    "tipo": "baixou",
    "precoCostume": 2.29,
+   "quedaPct": 13
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Sorvete Tradicional NESTLÉ 1,5L Sabores",
+   "preco": 18.99,
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "baixou",
+   "precoCostume": 21.9,
    "quedaPct": 13
   },
   {
@@ -503,99 +513,159 @@
    "tipo": "entrou"
   },
   {
-   "mercadoId": "atacadao",
-   "nome": "Café Pilão Almofada Pacote com 500g/250g",
-   "preco": 23.9,
-   "validade": "2026-12-31",
-   "desde": "2026-12-25",
+   "mercadoId": "rede-economia",
+   "nome": "Contrafilé Peça kg",
+   "preco": 49.98,
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Bife Chorizo ou Baby Beef PUL SELECTION Peça kg",
+   "preco": 59.9,
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Pernil Suíno Congelado kg",
+   "preco": 11.98,
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Coxinha da Asa Congelada kg",
+   "preco": 11.98,
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Arroz Branco TIO MINGOTE 5kg",
+   "preco": 21.95,
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Palmito Inteiro ROYAL PALMS Pt. 300g",
+   "preco": 25.99,
+   "precoClube": 23.99,
+   "clube": "Clube RedECONOMIA",
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Espumante Nacional Moscatel PRIMÍCIAS 660ml",
+   "preco": 24.99,
+   "precoClube": 19.9,
+   "clube": "Clube RedECONOMIA",
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Chopp de Vinho BODEGÃO Garrafa 2L",
+   "preco": 21.9,
+   "precoClube": 19.9,
+   "clube": "Clube RedECONOMIA",
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Refrigerante PEPSI Black ou Twist 2 Litros",
+   "preco": 6.99,
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja SPATEN Latão 473ml",
+   "preco": 4.99,
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja ANTARCTICA Lata 550ml",
+   "preco": 4.59,
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Lava Roupas Líquido SAPONI 3L",
+   "preco": 15.9,
+   "precoClube": 13.9,
+   "clube": "Clube RedECONOMIA",
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Shampoo PANTENE 175ml",
+   "preco": 15.98,
+   "precoClube": 13.98,
+   "clube": "Clube RedECONOMIA",
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
    "tipo": "entrou"
   },
   {
    "mercadoId": "atacadao",
-   "nome": "Café em Cápsula L'OR Vários tipos Caixa com 52g",
-   "preco": 19.6,
-   "validade": "2026-12-31",
-   "desde": "2026-12-25",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Café em Cápsula L'OR/Café em Cápsulas L'OR Espresso Colômbia/ Ristretto Caixa com 104g",
-   "preco": 39.2,
-   "validade": "2026-12-31",
-   "desde": "2026-12-25",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Café em Cápsulas Pilão Espresso 7 Tradicional/ Brasil Caixa com 10x5,2g",
-   "preco": 16.27,
-   "validade": "2026-12-31",
-   "desde": "2026-12-25",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Café Solúvel L'OR Classique Vidro com 130g",
-   "preco": 33.9,
-   "validade": "2026-12-31",
-   "desde": "2026-12-25",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Café Solúvel L'OR Montanhas Capixabas Vidro com 84g",
-   "preco": 25.9,
-   "validade": "2026-12-31",
-   "desde": "2026-12-25",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Cappuccino Solúvel L'OR Baunilha Sachê com 20,3g",
-   "preco": 2.39,
-   "validade": "2026-12-31",
-   "desde": "2026-12-25",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Café L'OR Equilibrado Doy Bag com 250g",
-   "preco": 25.98,
-   "validade": "2026-12-31",
-   "desde": "2026-12-25",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Café Gourmet L'OR Ultimo Doy Bag com 250g",
-   "preco": 25.98,
-   "validade": "2026-12-31",
-   "desde": "2026-12-25",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Café em Grãos Pilão Espresso Pacote com 1kg",
-   "preco": 79.9,
-   "validade": "2026-12-31",
-   "desde": "2026-12-25",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Café Pilão Cafeteria Italiano Pouch com 500g",
-   "preco": 27.9,
-   "validade": "2026-12-31",
-   "desde": "2026-12-25",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Café Solúvel Pilão Cafeteria Sachê com 40g",
+   "nome": "Uva Thompson/Vitória Bandeja com 500g / 400g",
    "preco": 7.99,
-   "validade": "2026-12-31",
-   "desde": "2026-12-25",
+   "precoClube": 5.99,
+   "clube": "Aplicativo",
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Assado de Forno/Cozido ao Molho/Carne de Panela Friboi Resfriada",
+   "preco": 24.99,
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Fiesta Temperado Seara Congelado",
+   "preco": 20.98,
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Cerveja Corona Extra/Zero Álcool Long Neck com 330ml",
+   "preco": 6.99,
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Cerveja Brahma Chopp Latão com 550ml",
+   "preco": 4.89,
+   "validade": "2026-12-27",
+   "desde": "2026-12-26",
    "tipo": "entrou"
   }
  ]
