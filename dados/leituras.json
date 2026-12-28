@@ -5067,7 +5067,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-27"
+  "vistaEm": "2026-12-28"
  },
  "92168efdbd97": {
   "lidaEm": "2026-12-25",
@@ -5421,7 +5421,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-27"
+  "vistaEm": "2026-12-28"
  },
  "e59227b85d9f": {
   "lidaEm": "2026-12-25",
@@ -5805,7 +5805,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-27"
+  "vistaEm": "2026-12-28"
  },
  "57447344aad0": {
   "lidaEm": "2026-12-25",
@@ -6081,7 +6081,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-27"
+  "vistaEm": "2026-12-28"
  },
  "b58d45b17b33": {
   "lidaEm": "2026-12-25",
@@ -6377,5 +6377,137 @@
    }
   ],
   "vistaEm": "2026-12-27"
+ },
+ "0a8dd4217ee4": {
+  "lidaEm": "2026-12-28",
+  "itens": [
+   {
+    "nome": "Alcatra c/Maminha Peça Inteira kg",
+    "preco": 39.98,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Bife Chorizo ou Baby Beef PUL SELECTION Peça kg",
+    "preco": 59.9,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Coxinha da Asa Congelada kg",
+    "preco": 11.98,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Linguiça Suína SEARA kg",
+    "preco": 14.98,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Iogurte Líquido NESTLÉ Garrafa 1150g",
+    "preco": 18.99,
+    "precoClube": 17.99,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Pão de Forma Artesanale PANCO 350g",
+    "preco": 9.99,
+    "precoClube": 8.99,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Farofa Receita Caseira GRANFINO 250g",
+    "preco": 6.99,
+    "precoClube": 5.99,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Refrigerante PEPSI Black ou Twist 2 Litros",
+    "preco": 6.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Espumante CASA PERINI 750ml",
+    "preco": 42.98,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Espumante Nacional Vero GARIBALDI 750ml",
+    "preco": 33.99,
+    "precoClube": 29.9,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Chileno HACIENDA DE LOS ANDES 750ml",
+    "preco": 23.9,
+    "precoClube": 21.9,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Chileno RESERVADO CONCHA Y TORO 750ml",
+    "preco": 24.9,
+    "precoClube": 23.9,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Argentino Reservado Malbec JARDÍN DE PECADOS 750ml",
+    "preco": 29.9,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Vinho Tinto Nacional Suave BODEGÃO 2L",
+    "preco": 23.9,
+    "precoClube": 21.9,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja SPATEN Latão 473ml",
+    "preco": 4.99,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja ANTARCTICA Lata 550ml",
+    "preco": 4.59,
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Papel Higiênico OLÉ Folha Dupla 12 rolos 20m",
+    "preco": 10.98,
+    "precoClube": 9.98,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-29",
+    "conferir": false
+   },
+   {
+    "nome": "Shampoo 200ml Anticaspa HEAD & SHOULDERS",
+    "preco": 18.98,
+    "precoClube": 15.98,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-29",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-28"
  }
 }
