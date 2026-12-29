@@ -1,7 +1,27 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-28T21:22:41.437Z",
+ "atualizadoEm": "2026-12-29T18:32:26.060Z",
  "itens": [
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Costela Bovina Kg",
+   "preco": 25.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "baixou",
+   "precoCostume": 29.99,
+   "quedaPct": 13
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Pimentão Verde",
+   "preco": 10.49,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "baixou",
+   "precoCostume": 11.89,
+   "quedaPct": 12
+  },
   {
    "mercadoId": "rede-economia",
    "nome": "Linguiça Suína SEARA kg",
@@ -13,27 +33,399 @@
    "quedaPct": 12
   },
   {
+   "mercadoId": "big-oferta",
+   "nome": "Tomate tp Salada kg",
+   "preco": 8.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Pepino",
+   "preco": 2.89,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Berinjela",
+   "preco": 3.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Pêssego Nacional",
+   "preco": 12.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Limão",
+   "preco": 3.69,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Uva Vitória s/ Caroço Bdja",
+   "preco": 11.89,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Banana D'água",
+   "preco": 4.49,
+   "precoClube": 3.99,
+   "clube": "Clube de Descontos",
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Banana Prata",
+   "preco": 4.49,
+   "precoClube": 3.99,
+   "clube": "Clube de Descontos",
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Arroz Granjeiro Branco 5kg",
+   "preco": 24.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Farinha Flocada Rosa 500g",
+   "preco": 2.59,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Espaguete Sêmola Galo 1kg",
+   "preco": 5.29,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Parafuso Sêmola Galo 1kg",
+   "preco": 5.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Café Pilão 250g Tradicional",
+   "preco": 12.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Achoc. Predilecta 700g Sch",
+   "preco": 10.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Leite Cond. Semidesn. Italac 395g TP",
+   "preco": 5.89,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Gelatina Royal 25g",
+   "preco": 2.39,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Piraquê Água Gergelim 215g",
+   "preco": 4.59,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Piraquê Cream Cracker 184g",
+   "preco": 3.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Torrada Marilan Magic Toast 110g",
+   "preco": 6.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Molho de Tomate Tarantella Tradicional 300g Sch",
+   "preco": 1.69,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Atum Ralado Gomes da Costa 170g",
+   "preco": 8.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Ketchup Tradicional Hemmer 750g",
+   "preco": 13.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Det em Pó Invicto 1,6kg",
+   "preco": 9.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Amaciante Downy 500ml",
+   "preco": 9.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Limpador Coala Zulu 500ml",
+   "preco": 3.29,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bebida Láctea Piracanjuba Pirakids 200ml",
+   "preco": 1.39,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Leite Ninho Sem. Levinho/Ninho Integ/Molico Desnatado 1L",
+   "preco": 5.69,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Requeijão Guthi 200g Tradicional",
+   "preco": 6.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo Prato Fatiado Las Tres Niñas Kg",
+   "preco": 42.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo Mussarela Lombarde Fatiado Kg",
+   "preco": 39.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Queijo Minas Frescal Guthi Kg",
+   "preco": 29.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Mortadela Defumada Sadia Fatiada Kg",
+   "preco": 19.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Presunto Dália Fatiado Kg",
+   "preco": 18.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Pernil Suíno c/ Toucinho Fresco Kg",
+   "preco": 13.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Paleta Suína c/ Toucinho Fresco Kg",
+   "preco": 13.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Copa Lombo Suíno c/ Osso Fresco Kg",
+   "preco": 19.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Lombinho Suíno Fresco Kg",
+   "preco": 20.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Filé Mignon Suíno Kg",
+   "preco": 23.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Panceta Suína Kg",
+   "preco": 21.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Costela Suína c/ Toucinho Fresco Kg",
+   "preco": 22.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Pé Suíno Fresco Kg",
+   "preco": 9.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Carne p/ Churrasquinho Suíno Kg",
+   "preco": 16.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Joelho Suíno Fresco Kg",
+   "preco": 12.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cafta Bovina Kg",
+   "preco": 47.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bife Borboleta Bovino Kg",
+   "preco": 44.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bife Caçarola Bovino Kg",
+   "preco": 45.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Músculo de 1ª Bovino Kg",
+   "preco": 44.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Chã Bovina Kg",
+   "preco": 48.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-29",
+   "tipo": "entrou"
+  },
+  {
    "mercadoId": "rede-economia",
    "nome": "Alcatra c/Maminha Peça Inteira kg",
    "preco": 39.98,
    "validade": "2026-12-29",
    "desde": "2026-12-28",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Bife Chorizo ou Baby Beef PUL SELECTION Peça kg",
-   "preco": 59.9,
-   "validade": "2026-12-29",
-   "desde": "2026-12-26",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Coxinha da Asa Congelada kg",
-   "preco": 11.98,
-   "validade": "2026-12-29",
-   "desde": "2026-12-26",
    "tipo": "entrou"
   },
   {
@@ -44,14 +436,6 @@
    "clube": "Clube Redeconomia",
    "validade": "2026-12-29",
    "desde": "2026-12-28",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Refrigerante PEPSI Black ou Twist 2 Litros",
-   "preco": 6.99,
-   "validade": "2026-12-29",
-   "desde": "2026-12-26",
    "tipo": "entrou"
   },
   {
@@ -98,22 +482,6 @@
    "clube": "Clube Redeconomia",
    "validade": "2026-12-29",
    "desde": "2026-12-28",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Cerveja SPATEN Latão 473ml",
-   "preco": 4.99,
-   "validade": "2026-12-29",
-   "desde": "2026-12-26",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Cerveja ANTARCTICA Lata 550ml",
-   "preco": 4.59,
-   "validade": "2026-12-29",
-   "desde": "2026-12-26",
    "tipo": "entrou"
   },
   {

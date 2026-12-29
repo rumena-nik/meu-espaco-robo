@@ -5067,7 +5067,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-28"
+  "vistaEm": "2026-12-29"
  },
  "92168efdbd97": {
   "lidaEm": "2026-12-25",
@@ -5421,7 +5421,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-28"
+  "vistaEm": "2026-12-29"
  },
  "e59227b85d9f": {
   "lidaEm": "2026-12-25",
@@ -5805,7 +5805,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-28"
+  "vistaEm": "2026-12-29"
  },
  "57447344aad0": {
   "lidaEm": "2026-12-25",
@@ -6081,7 +6081,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-28"
+  "vistaEm": "2026-12-29"
  },
  "b58d45b17b33": {
   "lidaEm": "2026-12-25",
@@ -6508,6 +6508,442 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-28"
+  "vistaEm": "2026-12-29"
+ },
+ "6781b6657db2": {
+  "lidaEm": "2026-12-29",
+  "itens": [
+   {
+    "nome": "Ovos Brancos Graúdo Bdja c/ 30un",
+    "preco": 15.75,
+    "precoClube": 13.99,
+    "clube": "Clube de Descontos",
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Tomate tp Salada kg",
+    "preco": 8.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Cebola Nacional",
+    "preco": 8.75,
+    "precoClube": 7.99,
+    "clube": "Clube de Descontos",
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Batata Inglesa",
+    "preco": 7.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Alho Graúdo",
+    "preco": 20.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Cenoura",
+    "preco": 9.1,
+    "precoClube": 8.49,
+    "clube": "Clube de Descontos",
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Pepino",
+    "preco": 2.89,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Berinjela",
+    "preco": 3.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Pimentão Verde",
+    "preco": 10.49,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Maçã Nacional",
+    "preco": 9.17,
+    "precoClube": 8.49,
+    "clube": "Clube de Descontos",
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Pêssego Nacional",
+    "preco": 12.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Ameixa Nacional",
+    "preco": 13.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Melancia",
+    "preco": 4.89,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Limão",
+    "preco": 3.69,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Melão Amarelo",
+    "preco": 5.76,
+    "precoClube": 4.99,
+    "clube": "Clube de Descontos",
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Uva Thompson s/ Caroço Bdja",
+    "preco": 11.2,
+    "precoClube": 10.99,
+    "clube": "Clube de Descontos",
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Uva Vitória s/ Caroço Bdja",
+    "preco": 11.89,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Banana D'água",
+    "preco": 4.49,
+    "precoClube": 3.99,
+    "clube": "Clube de Descontos",
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Banana Prata",
+    "preco": 4.49,
+    "precoClube": 3.99,
+    "clube": "Clube de Descontos",
+    "validade": "2026-12-31",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-29"
+ },
+ "df9c4d2ab06c": {
+  "lidaEm": "2026-12-29",
+  "itens": [
+   {
+    "nome": "Arroz Granjeiro Branco 5kg",
+    "preco": 24.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Feijão Preto Flor do Sul 1kg",
+    "preco": 7.59,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Grão de Bico Rosa 500g",
+    "preco": 5.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Tapioca Rosa 500g",
+    "preco": 4.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Farinha Flocada Rosa 500g",
+    "preco": 2.59,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Espaguete Sêmola Galo 1kg",
+    "preco": 5.29,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Parafuso Sêmola Galo 1kg",
+    "preco": 5.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Café Pilão 250g Tradicional",
+    "preco": 12.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Achoc. Predilecta 700g Sch",
+    "preco": 10.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Creme de Leite Piracanjuba 200g TP",
+    "preco": 3.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Leite Cond. Semidesn. Italac 395g TP",
+    "preco": 5.89,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Gelatina Royal 25g",
+    "preco": 2.39,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Bisc Piraquê Água Gergelim 215g",
+    "preco": 4.59,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Bisc Piraquê Cream Cracker 184g",
+    "preco": 3.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Torrada Marilan Magic Toast 110g",
+    "preco": 6.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Molho de Tomate Tarantella Tradicional 300g Sch",
+    "preco": 1.69,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Maionese Hellmann's Sch 1kg",
+    "preco": 15.59,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Atum Ralado Gomes da Costa 170g",
+    "preco": 8.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Ketchup Tradicional Hemmer 750g",
+    "preco": 13.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Det em Pó Invicto 1,6kg",
+    "preco": 9.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Amaciante Downy 500ml",
+    "preco": 9.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Limpador Coala Zulu 500ml",
+    "preco": 3.29,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Bebida Láctea Piracanjuba Pirakids 200ml",
+    "preco": 1.39,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Leite Ninho Sem. Levinho/Ninho Integ/Molico Desnatado 1L",
+    "preco": 5.69,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Requeijão Guthi 200g Tradicional",
+    "preco": 6.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Queijo Prato Fatiado Las Tres Niñas Kg",
+    "preco": 42.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Queijo Mussarela Lombarde Fatiado Kg",
+    "preco": 39.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Queijo Minas Frescal Guthi Kg",
+    "preco": 29.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Mortadela Defumada Sadia Fatiada Kg",
+    "preco": 19.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Presunto Dália Fatiado Kg",
+    "preco": 18.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Pernil Suíno c/ Toucinho Fresco Kg",
+    "preco": 13.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Paleta Suína c/ Toucinho Fresco Kg",
+    "preco": 13.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Copa Lombo Suíno c/ Osso Fresco Kg",
+    "preco": 19.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Lombinho Suíno Fresco Kg",
+    "preco": 20.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Filé Mignon Suíno Kg",
+    "preco": 23.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Panceta Suína Kg",
+    "preco": 21.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Costela Suína c/ Toucinho Fresco Kg",
+    "preco": 22.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Pé Suíno Fresco Kg",
+    "preco": 9.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Toucinho Suíno Fresco Kg",
+    "preco": 16.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Carne p/ Churrasquinho Suíno Kg",
+    "preco": 16.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Joelho Suíno Fresco Kg",
+    "preco": 12.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Costela Bovina Kg",
+    "preco": 25.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Cafta Bovina Kg",
+    "preco": 47.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Bife Borboleta Bovino Kg",
+    "preco": 44.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Bife Caçarola Bovino Kg",
+    "preco": 45.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Músculo de 1ª Bovino Kg",
+    "preco": 44.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Lagarto Plano/Redondo Bovino Kg",
+    "preco": 45.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Patinho Bovino Kg",
+    "preco": 47.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Chã Bovina Kg",
+    "preco": 48.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-29"
  }
 }

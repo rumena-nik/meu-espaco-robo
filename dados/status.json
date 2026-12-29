@@ -1,26 +1,26 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-28T21:22:41.437Z",
- "dia": "2026-12-28",
+ "atualizadoEm": "2026-12-29T18:32:26.060Z",
+ "dia": "2026-12-29",
  "fontes": {
   "big-oferta": {
    "ok": true,
-   "imagens": 4,
-   "lidasHoje": 0,
+   "imagens": 6,
+   "lidasHoje": 2,
    "reaproveitadas": 4,
    "pendentes": 0,
-   "itens": 186,
-   "ultimaColeta": "2026-12-28T21:22:41.437Z",
+   "itens": 249,
+   "ultimaColeta": "2026-12-29T18:32:26.060Z",
    "erros": []
   },
   "rede-economia": {
    "ok": true,
    "imagens": 1,
-   "lidasHoje": 1,
-   "reaproveitadas": 0,
+   "lidasHoje": 0,
+   "reaproveitadas": 1,
    "pendentes": 0,
    "itens": 18,
-   "ultimaColeta": "2026-12-28T21:22:41.437Z",
+   "ultimaColeta": "2026-12-29T18:32:26.060Z",
    "erros": []
   },
   "atacadao": {
@@ -29,7 +29,7 @@
    "lidasHoje": 0,
    "reaproveitadas": 0,
    "pendentes": 0,
-   "itens": 30,
+   "itens": 0,
    "ultimaColeta": "2026-12-27T17:18:10.980Z",
    "erros": [
     "o site respondeu 404"
@@ -37,7 +37,7 @@
   },
   "tempo": {
    "ok": true,
-   "ultimaColeta": "2026-12-28T21:22:41.437Z",
+   "ultimaColeta": "2026-12-29T18:32:26.060Z",
    "erros": []
   }
  }
