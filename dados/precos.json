@@ -1,31 +1,11 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-29T18:32:26.060Z",
+ "atualizadoEm": "2026-12-30T23:09:59.801Z",
  "encartes": {
   "big-oferta": {
    "fonte": "https://www.supermercadobigoferta.com/encarte.php",
-   "atualizadoEm": "2026-12-29T18:32:26.060Z",
+   "atualizadoEm": "2026-12-30T23:09:59.801Z",
    "imagens": [
-    {
-     "origem": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-     "hash": "64f9f9e2a090",
-     "desde": "2026-12-25"
-    },
-    {
-     "origem": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-     "hash": "92168efdbd97",
-     "desde": "2026-12-25"
-    },
-    {
-     "origem": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-     "hash": "e59227b85d9f",
-     "desde": "2026-12-25"
-    },
-    {
-     "origem": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-     "hash": "57447344aad0",
-     "desde": "2026-12-25"
-    },
     {
      "origem": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
      "hash": "6781b6657db2",
@@ -35,1903 +15,53 @@
      "origem": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
      "hash": "df9c4d2ab06c",
      "desde": "2026-12-29"
+    },
+    {
+     "origem": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+     "hash": "72d481ef4f9d",
+     "desde": "2026-12-30"
+    },
+    {
+     "origem": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+     "hash": "8e94afd2e8bf",
+     "desde": "2026-12-30"
     }
    ]
   },
   "rede-economia": {
    "fonte": "https://www.redeconomia.com.br/encartes/",
-   "atualizadoEm": "2026-12-29T18:32:26.060Z",
+   "atualizadoEm": "2026-12-30T23:09:59.801Z",
    "imagens": [
     {
-     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-     "hash": "0a8dd4217ee4",
-     "desde": "2026-12-28"
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
+     "hash": "2661c8dae956",
+     "desde": "2026-12-30"
     }
    ]
   },
   "atacadao": {
    "fonte": "https://www.atacadao.com.br/loja/cabo-frio",
-   "atualizadoEm": "2026-12-27T17:18:10.980Z",
+   "atualizadoEm": "2026-12-30T23:09:59.801Z",
    "imagens": [
     {
-     "origem": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1N-22qUfKld2zDCImRyg5jr0DF18dD-CO",
-     "hash": "ba6d7095ca19",
-     "desde": "2026-12-26"
+     "origem": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=156CNisP76IcJIxIX_MDx6fVMpCIb0NY0",
+     "hash": "1e0fdc7c6d53",
+     "desde": "2026-12-30"
     },
     {
-     "origem": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=13JCj7c1p1OjO_hmAxSkIVs__MafkYbzE",
-     "hash": "02180d54a06e",
-     "desde": "2026-12-22"
+     "origem": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+     "hash": "414446f350cf",
+     "desde": "2026-12-30"
     },
     {
-     "origem": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1uQTqQk18_azZn1Q4r26VjFTA8vur0PMx",
-     "hash": "b58d45b17b33",
-     "desde": "2026-12-25"
+     "origem": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+     "hash": "4b9339f83b29",
+     "desde": "2026-12-30"
     }
    ]
   }
  },
  "itens": [
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Lombo de Bacalhau Dessalg. Cong. Morhua Riberalves 800g",
-   "preco": 199.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bacalhau do Porto Norueguês Kg",
-   "preco": 149.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bacalhau Saith 7/9 Kg",
-   "preco": 99.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Filé de Bacalhau Saith Congelado Kg",
-   "preco": 79.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bacalhau Desfiado Kg",
-   "preco": 59.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bolinho de Bacalhau Sabore Ah! Pct 600g",
-   "preco": 24.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Pernil Suíno Congelado Kg",
-   "preco": 10.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Lombo Suíno Congelado Kg",
-   "preco": 19.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Tender Fiesta Landim Kg",
-   "preco": 29.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Queijo Reino Lata Crioulo Kg",
-   "preco": 89.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Azeitona Preta Azapa Kg",
-   "preco": 75.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Azeitona Preta Portuguesa Kg",
-   "preco": 49.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Azeitona Verde c/ Caroço Kg",
-   "preco": 28.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Azeitona Verde S/ Caroço/Fatiada Kg",
-   "preco": 39.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Uva Passa Preta s/ Caroço Kg",
-   "preco": 29.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Ameixa s/ Caroço Kg",
-   "preco": 49.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Castanha Portuguesa Kg",
-   "preco": 69.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Nozes c/ Casca Kg",
-   "preco": 49.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Nozes s/ Casca Mariposa Kg",
-   "preco": 89.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Tremoços Kg",
-   "preco": 39.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg01.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Lentilha Rosa 500g",
-   "preco": 6.59,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Grão de Bico Rosa 500g",
-   "preco": 5.99,
-   "validade": "2026-12-31",
-   "conferir": true,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-29"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Feijão Fradinho Rosa 500g",
-   "preco": 4.49,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Trigo p/ Kibe Rosa 500g",
-   "preco": 4.39,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bisc. Champagne Bauducco c/ Açúcar Cristal 150g",
-   "preco": 12.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bisc. Champagne Porto Alegre 150g",
-   "preco": 8.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Azeite Borges/ Terrano Extra Virgem 500ml",
-   "preco": 25.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Panettone Bauducco 400g Natural",
-   "preco": 19.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Chocottone Bauducco 400g Natural",
-   "preco": 19.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Panettone Parati 400g Frutas",
-   "preco": 17.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Panettone da Casa",
-   "preco": 9.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Chocottone da Casa",
-   "preco": 12.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Pão de Rabanada da Casa",
-   "preco": 5.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Espumante Chandon 750ml",
-   "preco": 99.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Espumante Salton 750ml",
-   "preco": 36.89,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Sidra Lider 660ml",
-   "preco": 8.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Coquetel de Vinho Frizante Pink Moon 750ml",
-   "preco": 15.29,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Whisky Johnnie Walker Red Label 750ml",
-   "preco": 69.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Whisky Johnnie Walker Black Label 750ml",
-   "preco": 148.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Gin Tanqueray 700/750ml",
-   "preco": 99.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Vodka Skyy 980ml",
-   "preco": 27.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Vodka Smirnoff 998ml",
-   "preco": 29.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Vodka Miskov 900ml",
-   "preco": 9.89,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Campari 998ml",
-   "preco": 59.89,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Licor Don Cream Dulce de Leche 750ml",
-   "preco": 69.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Licor Amarula 750ml",
-   "preco": 99.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Gin Theros 1L",
-   "preco": 29.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Vinho Chileno Concha Y Toro 750ml",
-   "preco": 23.59,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Vinho Chileno Santa Carolina 750ml",
-   "preco": 23.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Vinho Chileno Chilano 750ml",
-   "preco": 24.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Vinho Português Periquita 750ml",
-   "preco": 59.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Vinho Africano Nederburg Rose 750ml",
-   "preco": 56.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Vinho Argentino Cordero Con Piel de Lobo 750ml",
-   "preco": 54.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Vinho Chileno Santa Helena 750ml",
-   "preco": 25.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Sangria Cantina da Serra 750ml",
-   "preco": 5.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Vinho Cantina da Serra 1,5L",
-   "preco": 11.49,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Coquetel Gin Tonica QN 355ml",
-   "preco": 6.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Pink Moon 275ml",
-   "preco": 4.79,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Ice Smirnoff 275ml",
-   "preco": 6.49,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Ice 51 Good Idea 275ml",
-   "preco": 5.39,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Ice Syn 300ml",
-   "preco": 2.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Vinho Lunae 750ml",
-   "preco": 25.79,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Vinho Galiotto Tinto 1L",
-   "preco": 21.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Vinho Pérgola Tinto 1L",
-   "preco": 21.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Vinho Dom Bosco 750ml",
-   "preco": 12.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Cerveja Heineken Latão 473ml",
-   "preco": 5.59,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Coca-Cola Original/Zero 1,5L",
-   "preco": 6.69,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Coca-Cola Original/Zero 2,5L",
-   "preco": 8.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Energético Red Hot 2L",
-   "preco": 7.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Choop Vinho Pink Moon 600ml Pet",
-   "preco": 7.69,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Cerveja Império Ultra Long Neck 210ml",
-   "preco": 3.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Cerveja Império Gold Long Neck 210ml",
-   "preco": 3.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Cerveja Amstel Latão 473ml",
-   "preco": 4.39,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Cerveja Brahma Latão 473ml",
-   "preco": 4.19,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Cerveja Therezopolis Latão 473ml",
-   "preco": 4.19,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Cerveja Antarctica Latão 473ml",
-   "preco": 4.09,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Cerveja Império Puro Malte Latão 473ml",
-   "preco": 3.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Cerveja Tijuca Latão 473ml",
-   "preco": 2.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Arroz Granjeiro Branco Tipo 1 5kg",
-   "preco": 24.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Arroz Prato Bom Ouro Branco Tipo 1 5kg",
-   "preco": 20.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Feijão Preto Flor do Sul 1kg",
-   "preco": 7.89,
-   "validade": "2026-12-29",
-   "conferir": true,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Farinha de Mandioca Rosa Torrada 1kg",
-   "preco": 4.39,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Feijão Vermelho Rosa 500g",
-   "preco": 4.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Milho de Pipoca Rosa 500g",
-   "preco": 3.59,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Farinha de Milho Flocada Rosa 500g",
-   "preco": 2.39,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Tapioca Rosa 500g",
-   "preco": 4.99,
-   "validade": "2026-12-31",
-   "conferir": true,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-29"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Pipoca p/ Microondas Yoki 100g",
-   "preco": 3.59,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Massa Galo Espaguete 8 Sêmola 1kg",
-   "preco": 5.59,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Massa Galo Parafuso Sêmola 1kg",
-   "preco": 6.49,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Mac Inst Nissin Lamen 85g",
-   "preco": 2.79,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Cup Noodles Nissin 67g",
-   "preco": 5.59,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Café Pimpinela Golden/Trad. 250g",
-   "preco": 11.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Cappuccino 3 Corações 200g",
-   "preco": 16.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Leite em Pó Int. Mimmo 400g Sch",
-   "preco": 12.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Achoc Nescau 550g Sch Grátis 50g",
-   "preco": 14.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Aveia Flocos Italianinho 170g",
-   "preco": 3.89,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Amido de Milho Kimimo 200g",
-   "preco": 3.59,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Gelatina Dr Oetker Sem Sabor 24g",
-   "preco": 8.59,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Gelatina Dr Oetker 20g",
-   "preco": 1.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Leite Cond. Piracanjuba Semidesn. 395g TP",
-   "preco": 5.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Creme de Leite Piracanjuba 200g TP",
-   "preco": 3.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Coco Ralado Menina 100g",
-   "preco": 2.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Coco em Flocos Menina 100g",
-   "preco": 3.89,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Mistura p/ Bolo Regina 400g",
-   "preco": 3.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bisc Piraquê Leite Maltado Trad. 132g",
-   "preco": 3.39,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bisc Piraquê Maizena 175g",
-   "preco": 2.89,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bisc Piraquê 100g Presunto/Queijo/Salgadinho",
-   "preco": 2.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bisc Recheado Trakinas 126g",
-   "preco": 2.49,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bisc Marilan 300g (Exceto Maizena, C. Far. Láctea e Ferm. Natural)",
-   "preco": 4.99,
-   "validade": "2026-12-29",
-   "conferir": true,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bisc Bauducco Wafer 92g",
-   "preco": 2.59,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bisc Vitarella Delicita Doce 414g",
-   "preco": 6.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Óleo de Soja Liza 900ml",
-   "preco": 7.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Óleo de Soja Soya 900ml",
-   "preco": 7.79,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Molho de Tomate Predilecta Trad. 300g Sch",
-   "preco": 1.39,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Molho Pomarola Tradicional Sch 300g",
-   "preco": 2.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Extrato de Tomate Elefante 300g Pote",
-   "preco": 6.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Azeitona Nucete Verde c/ Caroço 500g",
-   "preco": 13.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Ervilha Fugini Sch 170g",
-   "preco": 2.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Milho Verde Fugini Sch 170g",
-   "preco": 3.39,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Atum Ralado 88 140g",
-   "preco": 7.59,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Maionese Hellmann's Tradicional 500g",
-   "preco": 8.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Caldo Sazon 32,5g",
-   "preco": 2.29,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Tempero Sazon 60g",
-   "preco": 5.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Lava Roupas Líq Suprema 5L",
-   "preco": 25.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Amaciante Mon Bijou 1,7L",
-   "preco": 8.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Kit UAU Cloro Ativo 500ml (2 Cloro Ativo + 1 Multiuso)",
-   "preco": 10.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Glade Aero 360ml",
-   "preco": 12.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Amaciante Suprema 2L",
-   "preco": 6.59,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Desinfetante Suprema 2L",
-   "preco": 5.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Papel Hig Bingo 20m Lv 12 Pg 11",
-   "preco": 9.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Shampoo OX 500ml",
-   "preco": 24.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Condicionador OX 500ml",
-   "preco": 26.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Desod. Aero Nivea 200ml",
-   "preco": 12.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Cr Dental Oral B 4em 1 70g",
-   "preco": 2.69,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Creme Facial Nivea 100g",
-   "preco": 22.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Hidratante Nivea 200ml (5 Milk/Intens/ P. Ext. Seca/L Express/P. Negra)",
-   "preco": 12.99,
-   "validade": "2026-12-29",
-   "conferir": true,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Sabonete Francis Brasilidade 80g",
-   "preco": 2.49,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Refresco em Pó Trink 15g",
-   "preco": 0.79,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Refrigerante Coca-Cola Zero/ Tradicional 350ml",
-   "preco": 3.59,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Néctar Tial 1L (Exceto 100%)",
-   "preco": 5.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Leite Int. Macuco 1L",
-   "preco": 4.59,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg03.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Pão de Alho Mencucini 300g",
-   "preco": 9.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Mortadela Def. Sadia Fatiada Kg",
-   "preco": 20.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Mortadela Perdigão Trad Fatiada Kg",
-   "preco": 15.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Presunto Perdigão Fatiado Kg",
-   "preco": 29.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Salsicha Perdigão / Sadia Kg",
-   "preco": 9.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Pão de Queijo Tradic. Tino 400g",
-   "preco": 6.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Hambúrguer Perdigão Trad 672g",
-   "preco": 14.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Batata Bem Brasil 2kg",
-   "preco": 25.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Frango à Passarinho Temperado Lar Pct 700g",
-   "preco": 8.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Coxa e Sobrecoxa c/ Dorso Pct Kg",
-   "preco": 7.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Filé de Peito de Frango Pct Kg",
-   "preco": 16.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Drumete de Frango Pct. Kg",
-   "preco": 13.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Coração de Frango Jaguá Pct 1kg",
-   "preco": 39.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Linguiça de Frango Aurora Kg",
-   "preco": 19.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Linguiça Suína Saudali Kg",
-   "preco": 14.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Linguiça de Pernil Seara Kg",
-   "preco": 19.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Linguiça Tipo Calabresa Perdigão/Sadia Kg",
-   "preco": 21.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bacon Manta Kg",
-   "preco": 24.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Chuleta Suína Temperada Kg",
-   "preco": 14.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Costela Suína Cong. Kg",
-   "preco": 24.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Acém/Músculo 2ª Bovino Kg",
-   "preco": 32.99,
-   "validade": "2026-12-29",
-   "conferir": true,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Pá Bovina Kg",
-   "preco": 32.99,
-   "validade": "2026-12-29",
-   "conferir": true,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Lombinho/Capa de Filé/Peito Bovino Kg",
-   "preco": 39.99,
-   "validade": "2026-12-29",
-   "conferir": true,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Acém c/ Osso Bovino Kg",
-   "preco": 37.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Lagarto Redondo/Plano Bovino Kg",
-   "preco": 47.99,
-   "validade": "2026-12-29",
-   "conferir": true,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Costela em Tiras/Minga Bovina Kg",
-   "preco": 31.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Short Rib/Temp/Ponta de Peito Temp. p/ Churrasco Kg",
-   "preco": 44.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Chuleta Bovina Kg",
-   "preco": 56.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Cupim Bovino Temp. Kg",
-   "preco": 44.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Fraldinha Bovina Kg",
-   "preco": 47.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bifão Bovino Temp. p/ Grelha Kg",
-   "preco": 49.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Contra Filé Premium Big Oferta/em Tiras Kg",
-   "preco": 64.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Baby Beef Bovino Kg",
-   "preco": 62.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bife Ancho Bovino Kg",
-   "preco": 64.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Filé Mignon Bovino Kg",
-   "preco": 79.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Picanha Bovina Fresca Kg",
-   "preco": 79.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Fraldinha Valencio Peça Kg",
-   "preco": 49.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Alcatra Bovina Valencio Peça/Pedaço Kg",
-   "preco": 54.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Contra Filé Trad Valencio Peça/Pedaço Kg",
-   "preco": 56.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-21"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bife de Chorizo Valencio 1998 Peça Kg",
-   "preco": 59.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Picanha Fatiada Valencio Pct Kg",
-   "preco": 54.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Contra Filé Chorizo Pul Selection Peça Kg",
-   "preco": 69.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Baby Beef Pul Sélection Minerva Peça Kg",
-   "preco": 69.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Picanha Pul Selection Peça Kg",
-   "preco": 99.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Picanha Pul Minerva Peça Kg",
-   "preco": 79.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/ano-pg04.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-25"
-  },
   {
    "mercadoId": "big-oferta",
    "nome": "Ovos Brancos Graúdo Bdja c/ 30un",
@@ -1941,7 +71,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -1951,7 +81,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -1963,7 +93,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -1973,7 +103,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -1983,7 +113,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -1995,7 +125,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2005,7 +135,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2015,7 +145,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2025,7 +155,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2037,7 +167,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2047,7 +177,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2057,7 +187,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2067,7 +197,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2077,7 +207,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2089,7 +219,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2101,7 +231,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2111,7 +241,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2123,7 +253,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2135,7 +265,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2145,7 +275,37 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-29"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Feijão Preto Flor do Sul 1kg",
+   "preco": 7.59,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-29"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Grão de Bico Rosa 500g",
+   "preco": 5.99,
+   "validade": "2026-12-31",
+   "conferir": true,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-29"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Tapioca Rosa 500g",
+   "preco": 4.99,
+   "validade": "2026-12-31",
+   "conferir": true,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2155,7 +315,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2165,7 +325,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2175,7 +335,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2185,7 +345,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2195,8 +355,18 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Creme de Leite Piracanjuba 200g TP",
+   "preco": 3.99,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
   },
   {
    "mercadoId": "big-oferta",
@@ -2205,7 +375,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2215,7 +385,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2225,7 +395,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2235,7 +405,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2245,7 +415,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2255,7 +425,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2265,7 +435,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2275,7 +445,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2285,7 +455,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2295,7 +465,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2305,7 +475,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2315,7 +485,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2325,7 +495,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2335,7 +505,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2345,7 +515,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2355,7 +525,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2365,7 +535,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2375,7 +545,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2385,7 +555,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2395,7 +565,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2405,7 +575,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2415,7 +585,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2425,7 +595,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2435,7 +605,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2445,7 +615,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2455,7 +625,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2465,7 +635,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2475,7 +645,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2485,7 +655,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2495,7 +665,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2505,7 +675,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2515,7 +685,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2525,7 +695,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2535,7 +705,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2545,7 +715,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2555,7 +725,17 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-29"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Lagarto Plano/Redondo Bovino Kg",
+   "preco": 45.99,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2565,7 +745,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
@@ -2575,104 +755,1138 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-29",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-29"
   },
   {
-   "mercadoId": "rede-economia",
-   "nome": "Alcatra c/Maminha Peça Inteira kg",
-   "preco": 39.98,
-   "validade": "2026-12-29",
+   "mercadoId": "big-oferta",
+   "nome": "Azeite Borges/ Terrano Extra Virgem 500ml",
+   "preco": 25.99,
+   "validade": "2027-01-03",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-28"
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Lentilha Rosa 500g",
+   "preco": 6.59,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Feijão Fradinho Rosa 500g",
+   "preco": 4.49,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Trigo p/ Kibe Rosa 500g",
+   "preco": 4.39,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc. Champagne Bauducco c/ Açúcar Cristal 150g",
+   "preco": 12.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc. Champagne Porto Alegre 150g",
+   "preco": 8.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Panettone Parati 400g Frutas",
+   "preco": 17.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Panetone Bauducco 400g Natural",
+   "preco": 19.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Espumante Chandon 750ml",
+   "preco": 99.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Espumante Salton 750ml",
+   "preco": 36.89,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Panettone da Casa",
+   "preco": 9.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Chocottone da Casa",
+   "preco": 12.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Pão de Rabanada da Casa",
+   "preco": 5.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Whisky Johnnie Walker Black Label 750ml",
+   "preco": 148.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Gin Theros 1L",
+   "preco": 29.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Gin Tanqueray 700/750ml",
+   "preco": 99.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Sidra Lider 660ml",
+   "preco": 8.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Coquetel de Vinho Frizante Pink Moon 750ml",
+   "preco": 16.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Whisky Johnnie Walker Red Label 750ml",
+   "preco": 69.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Campari 998ml",
+   "preco": 59.89,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Licor Don Cream Dulce de Leche 750ml",
+   "preco": 69.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Licor Amarula 750ml",
+   "preco": 99.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vodka Skyy 980ml",
+   "preco": 27.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vodka Smirnoff 998ml",
+   "preco": 29.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vodka Miskov 900ml",
+   "preco": 9.89,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Português Periquita 750ml",
+   "preco": 59.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Africano Nederburg Rose 750ml",
+   "preco": 56.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Argentino Cordero Con Piel de Lobo 750ml",
+   "preco": 54.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Chileno Santa Helena 750ml",
+   "preco": 25.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Chileno Concha Y Toro 750ml",
+   "preco": 23.59,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Chileno Santa Carolina 750ml",
+   "preco": 23.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Chileno Chilano 750ml",
+   "preco": 24.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Lunae 750ml",
+   "preco": 25.79,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Galiotto Tinto 1L",
+   "preco": 21.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Pérgola Tinto 1L",
+   "preco": 19.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Dom Bosco 750ml",
+   "preco": 12.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Vinho Cantina da Serra 1,5L",
+   "preco": 11.49,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Pink Moon 275ml",
+   "preco": 4.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Ice Smirnoff 275ml",
+   "preco": 6.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Ice 51 Good Idea 275ml",
+   "preco": 5.39,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Ice Syn 300ml",
+   "preco": 2.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Matte Leão/ Ice Tea 1,5L",
+   "preco": 7.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Coca-Cola Original/Zero 2,5L",
+   "preco": 9.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Energético Red Hot 2L",
+   "preco": 7.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Choop Vinho Pink Moon 600ml Pet",
+   "preco": 7.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Império Ultra Long Neck 210ml",
+   "preco": 3.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Amstel Latão 473ml",
+   "preco": 3.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Brahma Latão 473ml",
+   "preco": 3.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Therezópolis Latão 473ml",
+   "preco": 3.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Antarctica Latão 473ml",
+   "preco": 3.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Heineken Latão 473ml",
+   "preco": 4.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Arroz Granjeiro Branco Tipo1 5kg",
+   "preco": 24.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Arroz Prato Bom Ouro Branco Tipo 1 5kg",
+   "preco": 20.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Farinha de Mandioca Rosa Torrada 1kg",
+   "preco": 4.39,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Feijão Vermelho Rosa 500g",
+   "preco": 4.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Milho de Pipoca Rosa 500g",
+   "preco": 3.59,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Farinha de Milho Flocada Rosa 500g",
+   "preco": 2.39,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Pipoca p/ Microondas Yoki 100g",
+   "preco": 3.59,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Massa Galo Espaguete 8 Sêmola 1kg",
+   "preco": 5.59,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Massa Galo Parafuso Sêmola 1kg",
+   "preco": 6.49,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Mac Inst Nissin Lamen 85g",
+   "preco": 2.79,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cup Noodles Nissin 67g",
+   "preco": 5.59,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Café Pimpinela Golden/Trad. 250g",
+   "preco": 12.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cappuccino 3 Corações 200g",
+   "preco": 16.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Leite em Pó Int. Mimo 400g Sch",
+   "preco": 13.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Achoc Nescau 550g Sch Grátis 50g",
+   "preco": 14.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Aveia Flocos Italianinho 170g",
+   "preco": 3.89,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Amido de Milho Kimimo 200g",
+   "preco": 3.59,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Gelatina Dr Oetker Sem Sabor 24g",
+   "preco": 8.59,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Gelatina Dr Oetker 20g",
+   "preco": 1.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Leite Cond. Piracanjuba Semidesn. 395g TP",
+   "preco": 5.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Coco Ralado Menina 100g",
+   "preco": 2.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Coco em Flocos Menina 100g",
+   "preco": 3.89,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Mistura p/ Bolo Regina 400g",
+   "preco": 3.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Piraquê Leite Maltado Trad. 132g",
+   "preco": 3.39,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Piraquê Maizena 175g",
+   "preco": 2.89,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Piraquê 100g Presuntinho/Queijo/Salgadinho",
+   "preco": 2.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Recheado Trakinas 126g",
+   "preco": 2.49,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Marilan 300g (Exceto Maizena F. c/ Far., Láctea e Fern. Natural)",
+   "preco": 4.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Bauducco Wafer 92g",
+   "preco": 2.59,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Vitarella Delicita Doce 414g",
+   "preco": 6.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Óleo de Soja Liza 900ml",
+   "preco": 7.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Óleo de Soja Soya 900ml",
+   "preco": 7.79,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Molho de Tomate Predilecta Trad. 300g Sch",
+   "preco": 1.39,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Molho Pomarola Tradicional Sch 300g",
+   "preco": 2.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Extrato de Tomate Elefante 300g Pote",
+   "preco": 6.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Ervilha Fugini Sch 170g",
+   "preco": 2.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Milho Verde Fugini Sch 170g",
+   "preco": 3.39,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Atum Ralado 88 140g",
+   "preco": 7.59,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Maionese Hellmann's Tradicional 500g",
+   "preco": 8.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Caldo Sazon 32,5g",
+   "preco": 2.29,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Tempero Sazon 60g",
+   "preco": 5.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Lava Roupas Liq Suprema 5L",
+   "preco": 25.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Amaciante Mon Bijou 1,7L",
+   "preco": 8.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Desod. Aero Nivea 200ml",
+   "preco": 12.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Kit UAU Claro Ativo 500ml (2 Cloro Ativo + 1 Multiuso)",
+   "preco": 10.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Glade Aero 360ml",
+   "preco": 12.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Amaciante Suprema 2L",
+   "preco": 6.59,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Desinfetante Suprema 2L",
+   "preco": 5.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Shampoo OX 500ml",
+   "preco": 24.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Condicionador OX 500ml",
+   "preco": 26.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cr Dental Oral B 4 em 1 70g",
+   "preco": 2.69,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Creme Facial Nivea 100g",
+   "preco": 22.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Hidratante Nivea 200ml (S. Milk/C In/Ext. P. Est. Seca/L. Express/P. Negra)",
+   "preco": 12.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Sabonete Francis Brasilidade 80g",
+   "preco": 2.49,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Refresco em Pó Trink 15g",
+   "preco": 0.79,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Néctar Tial 1L (Exceto 100 %)",
+   "preco": 5.99,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-21"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Leite Int. Macuco 1L",
+   "preco": 4.59,
+   "validade": "2027-01-03",
+   "conferir": false,
+   "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-25"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Alcatra com Maminha Peça Inteira kg",
+   "preco": 39.98,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Picanha PUL Peça kg",
+   "preco": 69.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
   },
   {
    "mercadoId": "rede-economia",
    "nome": "Bife Chorizo ou Baby Beef PUL SELECTION Peça kg",
    "preco": 59.9,
-   "validade": "2026-12-29",
+   "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-26"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Coxinha da Asa Congelada kg",
-   "preco": 11.98,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-26"
   },
   {
    "mercadoId": "rede-economia",
    "nome": "Linguiça Suína SEARA kg",
    "preco": 14.98,
-   "validade": "2026-12-29",
+   "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-28"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Iogurte Líquido NESTLÉ Garrafa 1150g",
-   "preco": 18.99,
-   "precoClube": 17.99,
-   "clube": "Clube Redeconomia",
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-28"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Pão de Forma Artesanale PANCO 350g",
-   "preco": 9.99,
-   "precoClube": 8.99,
-   "clube": "Clube Redeconomia",
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-28"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Farofa Receita Caseira GRANFINO 250g",
-   "preco": 6.99,
-   "precoClube": 5.99,
-   "clube": "Clube Redeconomia",
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-28"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Refrigerante PEPSI Black ou Twist 2 Litros",
-   "preco": 6.99,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-26"
   },
   {
    "mercadoId": "rede-economia",
    "nome": "Espumante CASA PERINI 750ml",
-   "preco": 42.98,
-   "validade": "2026-12-29",
+   "preco": 42.9,
+   "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-28"
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
   },
   {
    "mercadoId": "rede-economia",
@@ -2680,101 +1894,479 @@
    "preco": 33.99,
    "precoClube": 29.9,
    "clube": "Clube Redeconomia",
-   "validade": "2026-12-29",
+   "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-28"
   },
   {
    "mercadoId": "rede-economia",
-   "nome": "Vinho Chileno HACIENDA DE LOS ANDES 750ml",
-   "preco": 23.9,
-   "precoClube": 21.9,
-   "clube": "Clube Redeconomia",
-   "validade": "2026-12-29",
+   "nome": "Cerveja MICHELOB Long Neck 330ml",
+   "preco": 5.99,
+   "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-28"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Vinho Chileno RESERVADO CONCHA Y TORO 750ml",
-   "preco": 24.9,
-   "precoClube": 23.9,
-   "clube": "Clube Redeconomia",
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-28"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Vinho Argentino Reservado Malbec JARDÍN DE PECADOS 750ml",
-   "preco": 29.9,
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-28"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Vinho Tinto Nacional Suave BODEGÃO 2L",
-   "preco": 23.9,
-   "precoClube": 21.9,
-   "clube": "Clube Redeconomia",
-   "validade": "2026-12-29",
-   "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-28"
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
   },
   {
    "mercadoId": "rede-economia",
    "nome": "Cerveja SPATEN Latão 473ml",
    "preco": 4.99,
-   "validade": "2026-12-29",
+   "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-26"
   },
   {
    "mercadoId": "rede-economia",
    "nome": "Cerveja ANTARCTICA Lata 550ml",
    "preco": 4.59,
-   "validade": "2026-12-29",
+   "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
+   "vistoEm": "2026-12-30",
    "desde": "2026-12-26"
   },
   {
-   "mercadoId": "rede-economia",
-   "nome": "Papel Higiênico OLÉ Folha Dupla 12 rolos 20m",
-   "preco": 10.98,
-   "precoClube": 9.98,
-   "clube": "Clube Redeconomia",
-   "validade": "2026-12-29",
+   "mercadoId": "atacadao",
+   "nome": "Ovo Branco Grande Bandeja com 30 unidades",
+   "preco": 15.7,
+   "precoClube": 12.9,
+   "clube": "Meu Atacadão",
+   "validade": "2026-12-30",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-28"
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=156CNisP76IcJIxIX_MDx6fVMpCIb0NY0",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
   },
   {
-   "mercadoId": "rede-economia",
-   "nome": "Shampoo 200ml Anticaspa HEAD & SHOULDERS",
-   "preco": 18.98,
-   "precoClube": 15.98,
-   "clube": "Clube Redeconomia",
-   "validade": "2026-12-29",
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Contra Filé Friboi Resfriada Preço por quilo na peça",
+   "preco": 47.9,
+   "validade": "2026-12-30",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/ac5e1da8-759a-4e88-a9d1-15c1bf8183de.jpg",
-   "vistoEm": "2026-12-29",
-   "desde": "2026-12-28"
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=156CNisP76IcJIxIX_MDx6fVMpCIb0NY0",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Açúcar Refinado Guarani Pacote com 1kg",
+   "preco": 3.85,
+   "validade": "2026-12-30",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=156CNisP76IcJIxIX_MDx6fVMpCIb0NY0",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Cerveja Brahma Chopp Latão com 550ml",
+   "preco": 4.89,
+   "validade": "2026-12-30",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=156CNisP76IcJIxIX_MDx6fVMpCIb0NY0",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Cerveja Spaten Lata com 473ml",
+   "preco": 5.29,
+   "validade": "2026-12-30",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=156CNisP76IcJIxIX_MDx6fVMpCIb0NY0",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Cerveja Moema Pilsen Lata com 350ml",
+   "preco": 1.99,
+   "validade": "2026-12-30",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=156CNisP76IcJIxIX_MDx6fVMpCIb0NY0",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Filé de Peixe Tilápia Copacol/ Aurora Congelado Pacote com 800g",
+   "preco": 34.9,
+   "precoClube": 32.9,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Queijo Mussarela Porto Alegre F4 Preço por quilo na peça",
+   "preco": 32.99,
+   "precoClube": 31.99,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Filezinho Sassami Copacol Congelado Pacote com 1kg",
+   "preco": 16.99,
+   "precoClube": 14.95,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Macarrão de Sêmola Bertani Espaguete Pacote com 1kg",
+   "preco": 4.19,
+   "precoClube": 3.89,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Sal Pirâmide Moído - Iodado Pacote com 1kg",
+   "preco": 2.19,
+   "precoClube": 1.99,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Vinagre de Álcool Único Colorido Pat com 750ml",
+   "preco": 2.19,
+   "precoClube": 1.99,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Cerveja Amstel Lata com 269ml",
+   "preco": 3.19,
+   "precoClube": 2.99,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Sidra sem Álcool Cereser Vários tipos Garrafa com 660ml",
+   "preco": 14.9,
+   "precoClube": 11.99,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Whisky White Horse Garrafa com 1L",
+   "preco": 79.9,
+   "precoClube": 69.9,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Amaciante para Roupas Urca Brisa Bombora com 5L",
+   "preco": 11.75,
+   "precoClube": 10.75,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Lava Roupas em Pó Urca Pacota com 4kg",
+   "preco": 18.98,
+   "precoClube": 17.98,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Sabonete Above Extreme Black/ Cream Original Pack com 6x75g",
+   "preco": 9.99,
+   "precoClube": 8.99,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Batata Bolinha/Cebola para Conserva Quilo",
+   "preco": 4.99,
+   "precoClube": 3.99,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Alho a granel Quilo",
+   "preco": 17.9,
+   "precoClube": 16.9,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Ovo Branco Grande Bandeja com 20 unidades",
+   "preco": 10.9,
+   "precoClube": 9.9,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Abacaxi Unidade",
+   "preco": 7.9,
+   "precoClube": 6.9,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Coco Verde Unidade",
+   "preco": 4.99,
+   "precoClube": 3.99,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Laranja-pera Saco com 3kg",
+   "preco": 8.9,
+   "precoClube": 7.9,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Contrafilé Reserva Resfriada Preço por quilo",
+   "preco": 67.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Miolo da Alcatra Reserva Resfriada Preço por quilo",
+   "preco": 64.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Patinho sem Osso Reserva Resfriada Preço por quilo",
+   "preco": 55.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Acém / Paleta / Ponta de Peito sem Osso Reserva Resfriada Preço por quilo",
+   "preco": 45.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Músculo Reserva Resfriada Preço por quilo",
+   "preco": 45.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Asa de Frango Resfriada Preço por quilo",
+   "preco": 15.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Coxinha da Asa de Frango Resfriada Preço por quilo",
+   "preco": 14.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Carne Suína Pernil com Osso Calabresa Resfriada Preço por quilo",
+   "preco": 12.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Queijo Mussarela Porto Alegre / Lira Fatiado Preço por quilo",
+   "preco": 49.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Presunto Cozido Perdigão Fatiado Preço por quilo",
+   "preco": 31.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Bacon Defumado Perdigão Pedaço / Fatiado Preço por quilo",
+   "preco": 29.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Linguiça tipo Calabresa Perdigão Resfriada Peça / Fatiada Preço por quilo",
+   "preco": 25.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Farinha de Rosca Marquespan Preço por quilo",
+   "preco": 11.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Pão Doce Marquespan Preço por quilo",
+   "preco": 14.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Pão Francês Marquespan Preço por quilo",
+   "preco": 14.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Pão Rabanada Marquespan Preço por quilo",
+   "preco": 16.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
+   "vistoEm": "2026-12-30",
+   "desde": "2026-12-30"
   }
  ]
 }

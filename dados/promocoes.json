@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-29T18:32:26.060Z",
+ "atualizadoEm": "2026-12-30T23:09:59.801Z",
  "itens": [
   {
    "mercadoId": "big-oferta",
@@ -23,10 +23,20 @@
    "quedaPct": 12
   },
   {
+   "mercadoId": "big-oferta",
+   "nome": "Cerveja Heineken Latão 473ml",
+   "preco": 4.99,
+   "validade": "2027-01-03",
+   "desde": "2026-12-30",
+   "tipo": "baixou",
+   "precoCostume": 5.69,
+   "quedaPct": 12
+  },
+  {
    "mercadoId": "rede-economia",
    "nome": "Linguiça Suína SEARA kg",
    "preco": 14.98,
-   "validade": "2026-12-29",
+   "validade": "2026-12-31",
    "desde": "2026-12-28",
    "tipo": "baixou",
    "precoCostume": 16.98,
@@ -421,29 +431,83 @@
    "tipo": "entrou"
   },
   {
+   "mercadoId": "big-oferta",
+   "nome": "Panetone Bauducco 400g Natural",
+   "preco": 19.99,
+   "validade": "2027-01-03",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Matte Leão/ Ice Tea 1,5L",
+   "preco": 7.99,
+   "validade": "2027-01-03",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Arroz Granjeiro Branco Tipo1 5kg",
+   "preco": 24.99,
+   "validade": "2027-01-03",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Leite em Pó Int. Mimo 400g Sch",
+   "preco": 13.99,
+   "validade": "2027-01-03",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Marilan 300g (Exceto Maizena F. c/ Far., Láctea e Fern. Natural)",
+   "preco": 4.99,
+   "validade": "2027-01-03",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Kit UAU Claro Ativo 500ml (2 Cloro Ativo + 1 Multiuso)",
+   "preco": 10.99,
+   "validade": "2027-01-03",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Cr Dental Oral B 4 em 1 70g",
+   "preco": 2.69,
+   "validade": "2027-01-03",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "big-oferta",
+   "nome": "Hidratante Nivea 200ml (S. Milk/C In/Ext. P. Est. Seca/L. Express/P. Negra)",
+   "preco": 12.99,
+   "validade": "2027-01-03",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
    "mercadoId": "rede-economia",
-   "nome": "Alcatra c/Maminha Peça Inteira kg",
+   "nome": "Alcatra com Maminha Peça Inteira kg",
    "preco": 39.98,
-   "validade": "2026-12-29",
-   "desde": "2026-12-28",
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
    "tipo": "entrou"
   },
   {
    "mercadoId": "rede-economia",
-   "nome": "Iogurte Líquido NESTLÉ Garrafa 1150g",
-   "preco": 18.99,
-   "precoClube": 17.99,
-   "clube": "Clube Redeconomia",
-   "validade": "2026-12-29",
-   "desde": "2026-12-28",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Espumante CASA PERINI 750ml",
-   "preco": 42.98,
-   "validade": "2026-12-29",
-   "desde": "2026-12-28",
+   "nome": "Picanha PUL Peça kg",
+   "preco": 69.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
    "tipo": "entrou"
   },
   {
@@ -452,56 +516,324 @@
    "preco": 33.99,
    "precoClube": 29.9,
    "clube": "Clube Redeconomia",
-   "validade": "2026-12-29",
+   "validade": "2026-12-31",
    "desde": "2026-12-28",
    "tipo": "entrou"
   },
   {
    "mercadoId": "rede-economia",
-   "nome": "Vinho Chileno HACIENDA DE LOS ANDES 750ml",
-   "preco": 23.9,
-   "precoClube": 21.9,
-   "clube": "Clube Redeconomia",
-   "validade": "2026-12-29",
-   "desde": "2026-12-28",
+   "nome": "Cerveja MICHELOB Long Neck 330ml",
+   "preco": 5.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
    "tipo": "entrou"
   },
   {
-   "mercadoId": "rede-economia",
-   "nome": "Vinho Argentino Reservado Malbec JARDÍN DE PECADOS 750ml",
-   "preco": 29.9,
-   "validade": "2026-12-29",
-   "desde": "2026-12-28",
+   "mercadoId": "atacadao",
+   "nome": "Ovo Branco Grande Bandeja com 30 unidades",
+   "preco": 15.7,
+   "precoClube": 12.9,
+   "clube": "Meu Atacadão",
+   "validade": "2026-12-30",
+   "desde": "2026-12-30",
    "tipo": "entrou"
   },
   {
-   "mercadoId": "rede-economia",
-   "nome": "Vinho Tinto Nacional Suave BODEGÃO 2L",
-   "preco": 23.9,
-   "precoClube": 21.9,
-   "clube": "Clube Redeconomia",
-   "validade": "2026-12-29",
-   "desde": "2026-12-28",
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Contra Filé Friboi Resfriada Preço por quilo na peça",
+   "preco": 47.9,
+   "validade": "2026-12-30",
+   "desde": "2026-12-30",
    "tipo": "entrou"
   },
   {
-   "mercadoId": "rede-economia",
-   "nome": "Papel Higiênico OLÉ Folha Dupla 12 rolos 20m",
-   "preco": 10.98,
-   "precoClube": 9.98,
-   "clube": "Clube Redeconomia",
-   "validade": "2026-12-29",
-   "desde": "2026-12-28",
+   "mercadoId": "atacadao",
+   "nome": "Açúcar Refinado Guarani Pacote com 1kg",
+   "preco": 3.85,
+   "validade": "2026-12-30",
+   "desde": "2026-12-30",
    "tipo": "entrou"
   },
   {
-   "mercadoId": "rede-economia",
-   "nome": "Shampoo 200ml Anticaspa HEAD & SHOULDERS",
+   "mercadoId": "atacadao",
+   "nome": "Cerveja Brahma Chopp Latão com 550ml",
+   "preco": 4.89,
+   "validade": "2026-12-30",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Cerveja Spaten Lata com 473ml",
+   "preco": 5.29,
+   "validade": "2026-12-30",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Cerveja Moema Pilsen Lata com 350ml",
+   "preco": 1.99,
+   "validade": "2026-12-30",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Filé de Peixe Tilápia Copacol/ Aurora Congelado Pacote com 800g",
+   "preco": 34.9,
+   "precoClube": 32.9,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Queijo Mussarela Porto Alegre F4 Preço por quilo na peça",
+   "preco": 32.99,
+   "precoClube": 31.99,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Filezinho Sassami Copacol Congelado Pacote com 1kg",
+   "preco": 16.99,
+   "precoClube": 14.95,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Macarrão de Sêmola Bertani Espaguete Pacote com 1kg",
+   "preco": 4.19,
+   "precoClube": 3.89,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Sal Pirâmide Moído - Iodado Pacote com 1kg",
+   "preco": 2.19,
+   "precoClube": 1.99,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Vinagre de Álcool Único Colorido Pat com 750ml",
+   "preco": 2.19,
+   "precoClube": 1.99,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Cerveja Amstel Lata com 269ml",
+   "preco": 3.19,
+   "precoClube": 2.99,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Sidra sem Álcool Cereser Vários tipos Garrafa com 660ml",
+   "preco": 14.9,
+   "precoClube": 11.99,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Whisky White Horse Garrafa com 1L",
+   "preco": 79.9,
+   "precoClube": 69.9,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Amaciante para Roupas Urca Brisa Bombora com 5L",
+   "preco": 11.75,
+   "precoClube": 10.75,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Lava Roupas em Pó Urca Pacota com 4kg",
    "preco": 18.98,
-   "precoClube": 15.98,
-   "clube": "Clube Redeconomia",
-   "validade": "2026-12-29",
-   "desde": "2026-12-28",
+   "precoClube": 17.98,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Batata Bolinha/Cebola para Conserva Quilo",
+   "preco": 4.99,
+   "precoClube": 3.99,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Abacaxi Unidade",
+   "preco": 7.9,
+   "precoClube": 6.9,
+   "clube": "APP",
+   "validade": "2027-01-04",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Contrafilé Reserva Resfriada Preço por quilo",
+   "preco": 67.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Miolo da Alcatra Reserva Resfriada Preço por quilo",
+   "preco": 64.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Patinho sem Osso Reserva Resfriada Preço por quilo",
+   "preco": 55.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Acém / Paleta / Ponta de Peito sem Osso Reserva Resfriada Preço por quilo",
+   "preco": 45.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Músculo Reserva Resfriada Preço por quilo",
+   "preco": 45.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Asa de Frango Resfriada Preço por quilo",
+   "preco": 15.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Coxinha da Asa de Frango Resfriada Preço por quilo",
+   "preco": 14.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Carne Suína Pernil com Osso Calabresa Resfriada Preço por quilo",
+   "preco": 12.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Queijo Mussarela Porto Alegre / Lira Fatiado Preço por quilo",
+   "preco": 49.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Presunto Cozido Perdigão Fatiado Preço por quilo",
+   "preco": 31.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Bacon Defumado Perdigão Pedaço / Fatiado Preço por quilo",
+   "preco": 29.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Linguiça tipo Calabresa Perdigão Resfriada Peça / Fatiada Preço por quilo",
+   "preco": 25.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Farinha de Rosca Marquespan Preço por quilo",
+   "preco": 11.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Pão Doce Marquespan Preço por quilo",
+   "preco": 14.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Pão Francês Marquespan Preço por quilo",
+   "preco": 14.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Pão Rabanada Marquespan Preço por quilo",
+   "preco": 16.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-30",
    "tipo": "entrou"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-29T18:32:26.060Z",
+ "atualizadoEm": "2026-12-30T23:09:59.801Z",
  "inicio": {
   "big-oferta": "2026-12-21",
   "rede-economia": "2026-12-21",
@@ -52,6 +52,17 @@
     }
    ]
   },
+  "atacadao|1kg acucar com guarani pacote refinado": {
+   "mercadoId": "atacadao",
+   "nome": "Açúcar Refinado Guarani Pacote com 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 3.85
+    }
+   ]
+  },
   "atacadao|1kg bandeja com congelado de filezinho frango peito perdigao": {
    "mercadoId": "atacadao",
    "nome": "Filezinho de Peito de Frango Perdigão Congelado Bandeja com 1kg",
@@ -76,6 +87,18 @@
     }
    ]
   },
+  "atacadao|1kg bertani com de espaguete macarrao pacote semola": {
+   "mercadoId": "atacadao",
+   "nome": "Macarrão de Sêmola Bertani Espaguete Pacote com 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 4.19,
+     "precoClube": 3.89
+    }
+   ]
+  },
   "atacadao|1kg cafe com em espresso graos pacote pilao": {
    "mercadoId": "atacadao",
    "nome": "Café em Grãos Pilão Espresso Pacote com 1kg",
@@ -84,6 +107,18 @@
      "de": "2026-12-25",
      "ate": "2026-12-25",
      "preco": 79.9
+    }
+   ]
+  },
+  "atacadao|1kg com congelado copacol filezinho pacote sassami": {
+   "mercadoId": "atacadao",
+   "nome": "Filezinho Sassami Copacol Congelado Pacote com 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 16.99,
+     "precoClube": 14.95
     }
    ]
   },
@@ -121,6 +156,18 @@
     }
    ]
   },
+  "atacadao|1kg com iodado moido pacote piramide sal": {
+   "mercadoId": "atacadao",
+   "nome": "Sal Pirâmide Moído - Iodado Pacote com 1kg",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 2.19,
+     "precoClube": 1.99
+    }
+   ]
+  },
   "atacadao|1l casa com garrafa rodrigues tipos varios vinho": {
    "mercadoId": "atacadao",
    "nome": "Vinho Casa Rodrigues Vários tipos Garrafa com 1L",
@@ -130,6 +177,18 @@
      "ate": "2026-12-27",
      "preco": 15.9,
      "precoClube": 13.4
+    }
+   ]
+  },
+  "atacadao|1l com garrafa horse whisky white": {
+   "mercadoId": "atacadao",
+   "nome": "Whisky White Horse Garrafa com 1L",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 79.9,
+     "precoClube": 69.9
     }
    ]
   },
@@ -166,6 +225,12 @@
      "ate": "2026-12-27",
      "preco": 10.7,
      "precoClube": 9.2
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 10.9,
+     "precoClube": 9.9
     }
    ]
   },
@@ -225,13 +290,25 @@
     }
    ]
   },
+  "atacadao|269ml amstel cerveja com lata": {
+   "mercadoId": "atacadao",
+   "nome": "Cerveja Amstel Lata com 269ml",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 3.19,
+     "precoClube": 2.99
+    }
+   ]
+  },
   "atacadao|30 bandeja branco com grande ovo unidades": {
    "mercadoId": "atacadao",
    "nome": "Ovo Branco Grande Bandeja com 30 unidades",
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-22",
+     "ate": "2026-12-30",
      "preco": 15.7,
      "precoClube": 12.9
     }
@@ -245,6 +322,17 @@
      "de": "2026-12-24",
      "ate": "2026-12-27",
      "preco": 6.99
+    }
+   ]
+  },
+  "atacadao|350ml cerveja com lata moema pilsen": {
+   "mercadoId": "atacadao",
+   "nome": "Cerveja Moema Pilsen Lata com 350ml",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 1.99
     }
    ]
   },
@@ -280,6 +368,12 @@
      "ate": "2026-12-27",
      "preco": 8.9,
      "precoClube": 7.1
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 8.9,
+     "precoClube": 7.9
     }
    ]
   },
@@ -303,6 +397,29 @@
      "de": "2026-12-25",
      "ate": "2026-12-25",
      "preco": 7.99
+    }
+   ]
+  },
+  "atacadao|473ml cerveja com lata spaten": {
+   "mercadoId": "atacadao",
+   "nome": "Cerveja Spaten Lata com 473ml",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 5.29
+    }
+   ]
+  },
+  "atacadao|4kg com em lava pacota po roupas urca": {
+   "mercadoId": "atacadao",
+   "nome": "Lava Roupas em Pó Urca Pacota com 4kg",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 18.98,
+     "precoClube": 17.98
     }
    ]
   },
@@ -357,7 +474,7 @@
    "pontos": [
     {
      "de": "2026-12-24",
-     "ate": "2026-12-27",
+     "ate": "2026-12-30",
      "preco": 4.89
     }
    ]
@@ -384,6 +501,18 @@
     }
    ]
   },
+  "atacadao|5l amaciante bombora brisa com para roupas urca": {
+   "mercadoId": "atacadao",
+   "nome": "Amaciante para Roupas Urca Brisa Bombora com 5L",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 11.75,
+     "precoClube": 10.75
+    }
+   ]
+  },
   "atacadao|600g bacalhau bom caixa com congelado de dessalgado lombo porto": {
    "mercadoId": "atacadao",
    "nome": "Lombo de Bacalhau Dessalgado Bom Porto Congelado Caixa com 600g",
@@ -392,6 +521,18 @@
      "de": "2026-12-23",
      "ate": "2026-12-23",
      "preco": 109.9
+    }
+   ]
+  },
+  "atacadao|660ml alcool cereser com garrafa sem sidra tipos varios": {
+   "mercadoId": "atacadao",
+   "nome": "Sidra sem Álcool Cereser Vários tipos Garrafa com 660ml",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 14.9,
+     "precoClube": 11.99
     }
    ]
   },
@@ -415,6 +556,36 @@
      "ate": "2026-12-27",
      "preco": 9.99,
      "precoClube": 8.09
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 9.99,
+     "precoClube": 8.99
+    }
+   ]
+  },
+  "atacadao|750ml alcool colorido com de pat unico vinagre": {
+   "mercadoId": "atacadao",
+   "nome": "Vinagre de Álcool Único Colorido Pat com 750ml",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 2.19,
+     "precoClube": 1.99
+    }
+   ]
+  },
+  "atacadao|800g aurora com congelado copacol de file pacote peixe tilapia": {
+   "mercadoId": "atacadao",
+   "nome": "Filé de Peixe Tilápia Copacol/ Aurora Congelado Pacote com 800g",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 34.9,
+     "precoClube": 32.9
     }
    ]
   },
@@ -450,6 +621,57 @@
      "ate": "2026-12-21",
      "preco": 6.9,
      "precoClube": 4.5
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 7.9,
+     "precoClube": 6.9
+    }
+   ]
+  },
+  "atacadao|acem bovina carne de osso paleta peito ponta por preco quilo reserva resfriada sem": {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Acém / Paleta / Ponta de Peito sem Osso Reserva Resfriada Preço por quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 45.9
+    }
+   ]
+  },
+  "atacadao|alcatra bovina carne da miolo por preco quilo reserva resfriada": {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Miolo da Alcatra Reserva Resfriada Preço por quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 64.9
+    }
+   ]
+  },
+  "atacadao|alegre f4 mussarela na peca por porto preco queijo quilo": {
+   "mercadoId": "atacadao",
+   "nome": "Queijo Mussarela Porto Alegre F4 Preço por quilo na peça",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 32.99,
+     "precoClube": 31.99
+    }
+   ]
+  },
+  "atacadao|alegre fatiado lira mussarela por porto preco queijo quilo": {
+   "mercadoId": "atacadao",
+   "nome": "Queijo Mussarela Porto Alegre / Lira Fatiado Preço por quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 49.9
     }
    ]
   },
@@ -461,6 +683,12 @@
      "de": "2026-12-22",
      "ate": "2026-12-27",
      "preco": 18.9,
+     "precoClube": 16.9
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 17.9,
      "precoClube": 16.9
     }
    ]
@@ -485,6 +713,28 @@
      "de": "2026-12-26",
      "ate": "2026-12-27",
      "preco": 24.99
+    }
+   ]
+  },
+  "atacadao|asa coxinha da de frango por preco quilo resfriada": {
+   "mercadoId": "atacadao",
+   "nome": "Coxinha da Asa de Frango Resfriada Preço por quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 14.9
+    }
+   ]
+  },
+  "atacadao|asa de frango por preco quilo resfriada": {
+   "mercadoId": "atacadao",
+   "nome": "Asa de Frango Resfriada Preço por quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 15.9
     }
    ]
   },
@@ -620,6 +870,29 @@
     }
    ]
   },
+  "atacadao|bacon defumado fatiado pedaco perdigao por preco quilo": {
+   "mercadoId": "atacadao",
+   "nome": "Bacon Defumado Perdigão Pedaço / Fatiado Preço por quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 29.9
+    }
+   ]
+  },
+  "atacadao|batata bolinha cebola conserva para quilo": {
+   "mercadoId": "atacadao",
+   "nome": "Batata Bolinha/Cebola para Conserva Quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 4.99,
+     "precoClube": 3.99
+    }
+   ]
+  },
   "atacadao|batata lavada quilo": {
    "mercadoId": "atacadao",
    "nome": "Batata Lavada Quilo",
@@ -643,6 +916,17 @@
     }
    ]
   },
+  "atacadao|bovina carne contra file friboi na peca por preco quilo resfriada": {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Contra Filé Friboi Resfriada Preço por quilo na peça",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 47.9
+    }
+   ]
+  },
   "atacadao|bovina carne contra file maturatta na peca por preco quilo resfriada": {
    "mercadoId": "atacadao",
    "nome": "Carne Bovina Contra Filé Maturatta Resfriada Preço por quilo na peça",
@@ -656,6 +940,61 @@
      "de": "2026-12-24",
      "ate": "2026-12-24",
      "preco": 59.99
+    }
+   ]
+  },
+  "atacadao|bovina carne contrafile por preco quilo reserva resfriada": {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Contrafilé Reserva Resfriada Preço por quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 67.9
+    }
+   ]
+  },
+  "atacadao|bovina carne musculo por preco quilo reserva resfriada": {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Músculo Reserva Resfriada Preço por quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 45.9
+    }
+   ]
+  },
+  "atacadao|bovina carne osso patinho por preco quilo reserva resfriada sem": {
+   "mercadoId": "atacadao",
+   "nome": "Carne Bovina Patinho sem Osso Reserva Resfriada Preço por quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 55.9
+    }
+   ]
+  },
+  "atacadao|calabresa carne com osso pernil por preco quilo resfriada suina": {
+   "mercadoId": "atacadao",
+   "nome": "Carne Suína Pernil com Osso Calabresa Resfriada Preço por quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 12.9
+    }
+   ]
+  },
+  "atacadao|calabresa fatiada linguica peca perdigao por preco quilo resfriada tipo": {
+   "mercadoId": "atacadao",
+   "nome": "Linguiça tipo Calabresa Perdigão Resfriada Peça / Fatiada Preço por quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 25.9
     }
    ]
   },
@@ -691,6 +1030,12 @@
      "ate": "2026-12-27",
      "preco": 3.99,
      "precoClube": 3.15
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 4.99,
+     "precoClube": 3.99
     }
    ]
   },
@@ -716,13 +1061,68 @@
     }
    ]
   },
+  "atacadao|cozido fatiado perdigao por preco presunto quilo": {
+   "mercadoId": "atacadao",
+   "nome": "Presunto Cozido Perdigão Fatiado Preço por quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 31.9
+    }
+   ]
+  },
+  "atacadao|de farinha marquespan por preco quilo rosca": {
+   "mercadoId": "atacadao",
+   "nome": "Farinha de Rosca Marquespan Preço por quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 11.9
+    }
+   ]
+  },
+  "atacadao|doce marquespan pao por preco quilo": {
+   "mercadoId": "atacadao",
+   "nome": "Pão Doce Marquespan Preço por quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 14.9
+    }
+   ]
+  },
+  "atacadao|frances marquespan pao por preco quilo": {
+   "mercadoId": "atacadao",
+   "nome": "Pão Francês Marquespan Preço por quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 14.9
+    }
+   ]
+  },
+  "atacadao|marquespan pao por preco quilo rabanada": {
+   "mercadoId": "atacadao",
+   "nome": "Pão Rabanada Marquespan Preço por quilo",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 16.9
+    }
+   ]
+  },
   "big-oferta|100 1l exceto nectar tial": {
    "mercadoId": "big-oferta",
    "nome": "Néctar Tial 1L (Exceto 100%)",
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 5.99
     }
    ]
@@ -746,6 +1146,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-24",
      "preco": 3.29
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 2.99
     }
    ]
   },
@@ -766,7 +1171,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 3.89
     }
    ]
@@ -793,7 +1198,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 2.99
     }
    ]
@@ -804,7 +1209,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 22.99
     }
    ]
@@ -826,7 +1231,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 3.59
     }
    ]
@@ -859,7 +1264,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 6.99
     }
    ]
@@ -881,7 +1286,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 2.49
     }
    ]
@@ -903,7 +1308,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 3.39
     }
    ]
@@ -914,7 +1319,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 7.59
     }
    ]
@@ -941,7 +1346,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 12.99
     }
    ]
@@ -952,7 +1357,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 8.99
     }
    ]
@@ -986,7 +1391,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 0.79
     }
    ]
@@ -1030,7 +1435,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 8.99
     }
    ]
@@ -1041,7 +1446,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 3.89
     }
    ]
@@ -1052,7 +1457,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 2.99
     }
    ]
@@ -1068,7 +1473,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 3.39
     }
    ]
@@ -1079,7 +1484,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 2.89
     }
    ]
@@ -1090,7 +1495,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 3.99
     }
    ]
@@ -1166,7 +1571,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 4.39
     }
    ]
@@ -1179,6 +1584,11 @@
      "de": "2026-12-25",
      "ate": "2026-12-28",
      "preco": 7.89
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 7.59
     }
    ]
   },
@@ -1188,7 +1598,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 5.59
     }
    ]
@@ -1199,7 +1609,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 5.29
     }
    ]
@@ -1215,7 +1625,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 6.49
     }
    ]
@@ -1226,7 +1636,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 5.99
     }
    ]
@@ -1242,7 +1652,7 @@
     },
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 15.59
     }
    ]
@@ -1264,7 +1674,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 5.69
     }
    ]
@@ -1275,7 +1685,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 21.99
     }
    ]
@@ -1286,7 +1696,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 29.99
     }
    ]
@@ -1297,7 +1707,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 4.59
     }
    ]
@@ -1321,6 +1731,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-29",
      "preco": 21.99
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 19.99
     }
    ]
   },
@@ -1341,7 +1756,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 11.49
     }
    ]
@@ -1357,13 +1772,24 @@
     }
    ]
   },
+  "big-oferta|1p5l ice leao matte tea": {
+   "mercadoId": "big-oferta",
+   "nome": "Matte Leão/ Ice Tea 1,5L",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 7.99
+    }
+   ]
+  },
   "big-oferta|1p6kg det em invicto po": {
    "mercadoId": "big-oferta",
    "nome": "Det em Pó Invicto 1,6kg",
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 9.99
     }
    ]
@@ -1374,7 +1800,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 8.99
     }
    ]
@@ -1390,7 +1816,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 3.59
     }
    ]
@@ -1401,7 +1827,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 16.99
     }
    ]
@@ -1434,7 +1860,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 3.99
     }
    ]
@@ -1456,7 +1882,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 6.99
     }
    ]
@@ -1467,7 +1893,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 12.99
     }
    ]
@@ -1478,7 +1904,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 1.39
     }
    ]
@@ -1516,6 +1942,17 @@
     }
    ]
   },
+  "big-oferta|200ml est express ext hidratante in milk negra nivea seca": {
+   "mercadoId": "big-oferta",
+   "nome": "Hidratante Nivea 200ml (S. Milk/C In/Ext. P. Est. Seca/L. Express/P. Negra)",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 12.99
+    }
+   ]
+  },
   "big-oferta|20g dr gelatina oetker": {
    "mercadoId": "big-oferta",
    "nome": "Gelatina Dr Oetker 20g",
@@ -1527,7 +1964,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 1.99
     }
    ]
@@ -1549,7 +1986,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 3.99
     }
    ]
@@ -1560,7 +1997,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 4.59
     }
    ]
@@ -1593,7 +2030,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 8.59
     }
    ]
@@ -1611,6 +2048,11 @@
      "de": "2026-12-25",
      "ate": "2026-12-29",
      "preco": 11.99
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 12.99
     }
    ]
   },
@@ -1620,7 +2062,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 12.99
     }
    ]
@@ -1631,7 +2073,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 2.39
     }
    ]
@@ -1648,7 +2090,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 5.39
     }
    ]
@@ -1661,6 +2103,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-29",
      "preco": 6.49
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 6.99
     }
    ]
   },
@@ -1672,6 +2119,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-29",
      "preco": 4.79
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 4.99
     }
    ]
   },
@@ -1702,7 +2154,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 6.59
     }
    ]
@@ -1718,7 +2170,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 5.99
     }
    ]
@@ -1729,7 +2181,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 7.99
     }
    ]
@@ -1742,6 +2194,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-29",
      "preco": 8.99
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 9.99
     }
    ]
   },
@@ -1761,13 +2218,24 @@
     }
    ]
   },
+  "big-oferta|300g bisc exceto far fern lactea maizena marilan natural": {
+   "mercadoId": "big-oferta",
+   "nome": "Bisc Marilan 300g (Exceto Maizena F. c/ Far., Láctea e Fern. Natural)",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 4.99
+    }
+   ]
+  },
   "big-oferta|300g de elefante extrato pote tomate": {
    "mercadoId": "big-oferta",
    "nome": "Extrato de Tomate Elefante 300g Pote",
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 6.99
     }
    ]
@@ -1778,7 +2246,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 1.39
     }
    ]
@@ -1789,7 +2257,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 1.69
     }
    ]
@@ -1822,7 +2290,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 2.99
     }
    ]
@@ -1855,7 +2323,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 2.99
     }
    ]
@@ -1872,7 +2340,7 @@
     },
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 15.75,
      "precoClube": 13.99
     }
@@ -1889,7 +2357,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 2.29
     }
    ]
@@ -1955,7 +2423,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 12.99
     }
    ]
@@ -1966,7 +2434,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 5.89
     }
    ]
@@ -1988,7 +2456,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 5.99
     }
    ]
@@ -2026,6 +2494,17 @@
     }
    ]
   },
+  "big-oferta|400g bauducco natural panetone": {
+   "mercadoId": "big-oferta",
+   "nome": "Panetone Bauducco 400g Natural",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 19.99
+    }
+   ]
+  },
   "big-oferta|400g bauducco natural panettone": {
    "mercadoId": "big-oferta",
    "nome": "Panettone Bauducco 400g Natural",
@@ -2043,7 +2522,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 3.99
     }
    ]
@@ -2086,6 +2565,17 @@
     }
    ]
   },
+  "big-oferta|400g em int leite mimo po sch": {
+   "mercadoId": "big-oferta",
+   "nome": "Leite em Pó Int. Mimo 400g Sch",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 13.99
+    }
+   ]
+  },
   "big-oferta|400g em integral leite mimmo po sch": {
    "mercadoId": "big-oferta",
    "nome": "Leite em Pó Integral Mimmo 400g Sch",
@@ -2103,7 +2593,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 17.99
     }
    ]
@@ -2125,7 +2615,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 6.99
     }
    ]
@@ -2172,6 +2662,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-29",
      "preco": 4.39
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 3.99
     }
    ]
   },
@@ -2183,6 +2678,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-29",
      "preco": 4.09
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 3.99
     }
    ]
   },
@@ -2194,6 +2694,11 @@
      "de": "2026-12-25",
      "ate": "2026-12-29",
      "preco": 4.19
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 3.99
     }
    ]
   },
@@ -2222,6 +2727,11 @@
      "de": "2026-12-25",
      "ate": "2026-12-29",
      "preco": 5.59
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 4.99
     }
    ]
   },
@@ -2244,6 +2754,11 @@
      "de": "2026-12-25",
      "ate": "2026-12-29",
      "preco": 4.19
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 3.99
     }
    ]
   },
@@ -2379,7 +2894,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 2.39
     }
    ]
@@ -2395,7 +2910,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 3.59
     }
    ]
@@ -2406,7 +2921,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 2.59
     }
    ]
@@ -2423,7 +2938,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 4.49
     }
    ]
@@ -2434,7 +2949,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 4.99
     }
    ]
@@ -2445,7 +2960,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 8.99
     }
    ]
@@ -2456,7 +2971,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 4.39
     }
    ]
@@ -2467,7 +2982,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 6.59
     }
    ]
@@ -2500,8 +3015,19 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 9.99
+    }
+   ]
+  },
+  "big-oferta|500ml ativo claro cloro kit multiuso uau": {
+   "mercadoId": "big-oferta",
+   "nome": "Kit UAU Claro Ativo 500ml (2 Cloro Ativo + 1 Multiuso)",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 10.99
     }
    ]
   },
@@ -2528,7 +3054,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 25.99
     }
    ]
@@ -2539,7 +3065,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 3.29
     }
    ]
@@ -2555,7 +3081,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 26.99
     }
    ]
@@ -2582,7 +3108,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 24.99
     }
    ]
@@ -2593,7 +3119,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 14.99
     }
    ]
@@ -2615,7 +3141,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 20.99
     }
    ]
@@ -2626,7 +3152,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 24.99
     }
    ]
@@ -2642,13 +3168,24 @@
     }
    ]
   },
+  "big-oferta|5kg arroz branco granjeiro tipo1": {
+   "mercadoId": "big-oferta",
+   "nome": "Arroz Granjeiro Branco Tipo1 5kg",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 24.99
+    }
+   ]
+  },
   "big-oferta|5l lava liq roupas suprema": {
    "mercadoId": "big-oferta",
    "nome": "Lava Roupas Líq Suprema 5L",
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 25.99
     }
    ]
@@ -2683,6 +3220,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-29",
      "preco": 7.69
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 7.99
     }
    ]
   },
@@ -2714,7 +3256,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 5.99
     }
    ]
@@ -2753,7 +3295,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 8.99
     }
    ]
@@ -2775,7 +3317,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 5.59
     }
    ]
@@ -2797,7 +3339,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 99.99
     }
    ]
@@ -2808,7 +3350,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 10.99
     }
    ]
@@ -2830,7 +3372,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-24",
+     "ate": "2026-12-30",
      "preco": 2.69
     }
    ]
@@ -2841,7 +3383,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 13.99
     }
    ]
@@ -2852,7 +3394,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 56.99
     }
    ]
@@ -2863,7 +3405,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 99.99
     }
    ]
@@ -2874,7 +3416,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 54.99
     }
    ]
@@ -2902,7 +3444,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 148.99
     }
    ]
@@ -2913,7 +3455,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 12.99
     }
    ]
@@ -2941,7 +3483,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 23.99
     }
    ]
@@ -2975,7 +3517,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 99.99
     }
    ]
@@ -2986,7 +3528,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 24.99
     }
    ]
@@ -2997,7 +3539,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 23.59
     }
    ]
@@ -3008,7 +3550,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 25.99
     }
    ]
@@ -3033,6 +3575,11 @@
      "de": "2026-12-21",
      "ate": "2026-12-29",
      "preco": 15.29
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 16.99
     }
    ]
   },
@@ -3042,7 +3589,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 69.99
     }
    ]
@@ -3053,7 +3600,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 36.89
     }
    ]
@@ -3064,7 +3611,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 69.99
     }
    ]
@@ -3081,7 +3628,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 25.79
     }
    ]
@@ -3092,7 +3639,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 59.99
     }
    ]
@@ -3136,7 +3683,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 2.49
     }
    ]
@@ -3147,7 +3694,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 2.79
     }
    ]
@@ -3158,7 +3705,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 7.99
     }
    ]
@@ -3169,7 +3716,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 7.79
     }
    ]
@@ -3186,7 +3733,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 9.89
     }
    ]
@@ -3208,7 +3755,7 @@
    "pontos": [
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 2.59
     }
    ]
@@ -3219,7 +3766,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 27.99
     }
    ]
@@ -3236,7 +3783,7 @@
     },
     {
      "de": "2026-12-25",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 59.89
     }
    ]
@@ -3247,7 +3794,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 29.99
     }
    ]
@@ -3291,7 +3838,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 4.49,
      "precoClube": 3.99
     }
@@ -3341,7 +3888,7 @@
     },
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 20.99
     }
    ]
@@ -3357,7 +3904,7 @@
     },
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 5.76,
      "precoClube": 4.99
     }
@@ -3385,7 +3932,7 @@
     },
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 13.99
     }
    ]
@@ -3593,7 +4140,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 4.49,
      "precoClube": 3.99
     }
@@ -3622,7 +4169,7 @@
     },
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 7.99
     }
    ]
@@ -3638,7 +4185,7 @@
     },
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 11.2,
      "precoClube": 10.99
     }
@@ -3650,7 +4197,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 11.89
     }
    ]
@@ -3661,7 +4208,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 3.99
     }
    ]
@@ -3683,7 +4230,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 44.99
     }
    ]
@@ -3694,7 +4241,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 45.99
     }
    ]
@@ -3749,7 +4296,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 47.99
     }
    ]
@@ -3760,7 +4307,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 48.99
     }
    ]
@@ -3798,7 +4345,7 @@
     },
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 25.99
     }
    ]
@@ -3864,7 +4411,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 44.99
     }
    ]
@@ -3899,6 +4446,11 @@
      "de": "2026-12-25",
      "ate": "2026-12-28",
      "preco": 47.99
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 45.99
     }
    ]
   },
@@ -3924,7 +4476,7 @@
     },
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 47.99
     }
    ]
@@ -3979,7 +4531,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 16.99
     }
    ]
@@ -4023,7 +4575,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 12.99
     }
    ]
@@ -4034,7 +4586,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 5.99
     }
    ]
@@ -4045,7 +4597,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 9.99
     }
    ]
@@ -4095,7 +4647,7 @@
     },
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 8.75,
      "precoClube": 7.99
     }
@@ -4112,7 +4664,7 @@
     },
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 9.1,
      "precoClube": 8.49
     }
@@ -4245,7 +4797,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 19.99
     }
    ]
@@ -4256,7 +4808,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 22.99
     }
    ]
@@ -4294,7 +4846,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 18.99
     }
    ]
@@ -4365,7 +4917,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 19.99
     }
    ]
@@ -4414,7 +4966,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 42.99
     }
    ]
@@ -4425,7 +4977,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 39.99
     }
    ]
@@ -4463,7 +5015,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 23.99
     }
    ]
@@ -4507,7 +5059,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 29.99
     }
    ]
@@ -4518,7 +5070,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 12.99
     }
    ]
@@ -4529,7 +5081,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 20.99
     }
    ]
@@ -4540,7 +5092,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 13.99
     }
    ]
@@ -4551,7 +5103,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 9.99
     }
    ]
@@ -4562,7 +5114,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 13.99
     }
    ]
@@ -4578,7 +5130,7 @@
     },
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 16.99
     }
    ]
@@ -4660,7 +5212,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 21.99
     }
    ]
@@ -4704,7 +5256,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 8.99
     }
    ]
@@ -4737,7 +5289,7 @@
    "pontos": [
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 3.69
     }
    ]
@@ -4754,7 +5306,7 @@
     },
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 9.17,
      "precoClube": 8.49
     }
@@ -4772,7 +5324,7 @@
     },
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 4.89
     }
    ]
@@ -4783,7 +5335,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 12.99
     }
    ]
@@ -4794,7 +5346,7 @@
    "pontos": [
     {
      "de": "2026-12-23",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 2.89
     }
    ]
@@ -4810,7 +5362,7 @@
     },
     {
      "de": "2026-12-29",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 10.49
     }
    ]
@@ -6773,6 +7325,17 @@
     }
    ]
   },
+  "rede-economia|330ml cerveja long michelob neck": {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja MICHELOB Long Neck 330ml",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 5.99
+    }
+   ]
+  },
   "rede-economia|330ml cerveja long michelob neck ultra": {
    "mercadoId": "rede-economia",
    "nome": "Cerveja MICHELOB Ultra 330ml Long Neck",
@@ -7404,7 +7967,7 @@
    "pontos": [
     {
      "de": "2026-12-21",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 4.99
     }
    ]
@@ -7815,7 +8378,7 @@
    "pontos": [
     {
      "de": "2026-12-26",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 4.59
     }
    ]
@@ -8348,6 +8911,11 @@
      "de": "2026-12-28",
      "ate": "2026-12-29",
      "preco": 42.98
+    },
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 42.9
     }
    ]
   },
@@ -8407,7 +8975,7 @@
    "pontos": [
     {
      "de": "2026-12-22",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 33.99,
      "precoClube": 29.9
     }
@@ -8679,6 +9247,17 @@
     }
    ]
   },
+  "rede-economia|alcatra com inteira kg maminha peca": {
+   "mercadoId": "rede-economia",
+   "nome": "Alcatra com Maminha Peça Inteira kg",
+   "pontos": [
+    {
+     "de": "2026-12-30",
+     "ate": "2026-12-30",
+     "preco": 39.98
+    }
+   ]
+  },
   "rede-economia|alcatra inteira kg maminha peca": {
    "mercadoId": "rede-economia",
    "nome": "Alcatra c/Maminha Peça Inteira kg",
@@ -8806,7 +9385,7 @@
    "pontos": [
     {
      "de": "2026-12-24",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 59.9
     }
    ]
@@ -9032,7 +9611,7 @@
     },
     {
      "de": "2026-12-24",
-     "ate": "2026-12-29",
+     "ate": "2026-12-30",
      "preco": 14.98
     }
    ]
@@ -9043,7 +9622,7 @@
    "pontos": [
     {
      "de": "2026-12-24",
-     "ate": "2026-12-24",
+     "ate": "2026-12-30",
      "preco": 69.9
     }
    ]
