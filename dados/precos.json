@@ -1,10 +1,10 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-30T23:09:59.801Z",
+ "atualizadoEm": "2026-12-31T18:25:54.595Z",
  "encartes": {
   "big-oferta": {
    "fonte": "https://www.supermercadobigoferta.com/encarte.php",
-   "atualizadoEm": "2026-12-30T23:09:59.801Z",
+   "atualizadoEm": "2026-12-31T18:25:54.595Z",
    "imagens": [
     {
      "origem": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
@@ -30,23 +30,23 @@
   },
   "rede-economia": {
    "fonte": "https://www.redeconomia.com.br/encartes/",
-   "atualizadoEm": "2026-12-30T23:09:59.801Z",
+   "atualizadoEm": "2026-12-31T18:25:54.595Z",
    "imagens": [
     {
-     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
-     "hash": "2661c8dae956",
-     "desde": "2026-12-30"
+     "origem": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Capa-de-quinta.jpeg",
+     "hash": "1452fdc75bdc",
+     "desde": "2026-12-31"
     }
    ]
   },
   "atacadao": {
    "fonte": "https://www.atacadao.com.br/loja/cabo-frio",
-   "atualizadoEm": "2026-12-30T23:09:59.801Z",
+   "atualizadoEm": "2026-12-31T18:25:54.595Z",
    "imagens": [
     {
-     "origem": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=156CNisP76IcJIxIX_MDx6fVMpCIb0NY0",
-     "hash": "1e0fdc7c6d53",
-     "desde": "2026-12-30"
+     "origem": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1S6m9pL47ycaWy1BASLP17zgNcjLDimKD",
+     "hash": "94064fbd7f14",
+     "desde": "2026-12-31"
     },
     {
      "origem": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
@@ -71,7 +71,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -81,7 +81,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -93,7 +93,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -103,7 +103,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -113,7 +113,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -125,7 +125,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -135,7 +135,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -145,7 +145,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -155,7 +155,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -167,7 +167,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -177,7 +177,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -187,7 +187,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -197,7 +197,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -207,7 +207,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -219,7 +219,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -231,7 +231,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -241,7 +241,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -253,7 +253,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -265,7 +265,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg01.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -275,7 +275,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -285,7 +285,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -295,7 +295,7 @@
    "validade": "2026-12-31",
    "conferir": true,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -305,7 +305,7 @@
    "validade": "2026-12-31",
    "conferir": true,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -315,7 +315,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -325,7 +325,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -335,7 +335,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -345,7 +345,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -355,7 +355,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -365,7 +365,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -375,7 +375,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -385,7 +385,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -395,7 +395,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -405,7 +405,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -415,7 +415,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -425,7 +425,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -435,7 +435,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -445,7 +445,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -455,7 +455,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -465,7 +465,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -475,7 +475,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -485,7 +485,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -495,7 +495,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -505,7 +505,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -515,7 +515,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -525,7 +525,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -535,7 +535,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -545,7 +545,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -555,7 +555,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -565,7 +565,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -575,7 +575,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -585,7 +585,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -595,7 +595,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -605,7 +605,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -615,7 +615,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -625,7 +625,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -635,7 +635,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -645,7 +645,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -655,7 +655,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -665,7 +665,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -675,7 +675,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -685,7 +685,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -695,7 +695,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -705,7 +705,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -715,7 +715,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -725,7 +725,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -735,7 +735,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -745,7 +745,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -755,7 +755,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg02.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-29"
   },
   {
@@ -765,7 +765,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -775,7 +775,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -785,7 +785,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -795,7 +795,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -805,7 +805,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -815,7 +815,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -825,7 +825,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -835,7 +835,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -845,7 +845,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -855,7 +855,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -865,7 +865,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -875,7 +875,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -885,7 +885,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -895,7 +895,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -905,7 +905,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -915,7 +915,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -925,7 +925,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -935,7 +935,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -945,7 +945,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -955,7 +955,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -965,7 +965,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -975,7 +975,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -985,7 +985,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -995,7 +995,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1005,7 +1005,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1015,7 +1015,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1025,7 +1025,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1035,7 +1035,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1045,7 +1045,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1055,7 +1055,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1065,7 +1065,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1075,7 +1075,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1085,7 +1085,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1095,7 +1095,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1105,7 +1105,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1115,7 +1115,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1125,7 +1125,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1135,7 +1135,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1145,7 +1145,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1155,7 +1155,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1165,7 +1165,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1175,7 +1175,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1185,7 +1185,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1195,7 +1195,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1205,7 +1205,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1215,7 +1215,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1225,7 +1225,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1235,7 +1235,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1245,7 +1245,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1255,7 +1255,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1265,7 +1265,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg03.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1275,7 +1275,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1285,7 +1285,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1295,7 +1295,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1305,7 +1305,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1315,7 +1315,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1325,7 +1325,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1335,7 +1335,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1345,7 +1345,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1355,7 +1355,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1365,7 +1365,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1375,7 +1375,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1385,7 +1385,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1395,7 +1395,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1405,7 +1405,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1415,7 +1415,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1425,7 +1425,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1435,7 +1435,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1445,7 +1445,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1455,7 +1455,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1465,7 +1465,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1475,7 +1475,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1485,7 +1485,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1495,7 +1495,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1505,7 +1505,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1515,7 +1515,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1525,7 +1525,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1535,7 +1535,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1545,7 +1545,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1555,7 +1555,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1565,7 +1565,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1575,7 +1575,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1585,7 +1585,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1595,7 +1595,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1605,7 +1605,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1615,7 +1615,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1625,7 +1625,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1635,7 +1635,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1645,7 +1645,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1655,7 +1655,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1665,7 +1665,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1675,7 +1675,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1685,7 +1685,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1695,7 +1695,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1705,7 +1705,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1715,7 +1715,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1725,7 +1725,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1735,7 +1735,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1745,7 +1745,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1755,7 +1755,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1765,7 +1765,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1775,7 +1775,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1785,7 +1785,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1795,7 +1795,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1805,7 +1805,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1815,7 +1815,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
   },
   {
@@ -1825,7 +1825,7 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-21"
   },
   {
@@ -1835,18 +1835,8 @@
    "validade": "2027-01-03",
    "conferir": false,
    "fonte": "https://www.supermercadobigoferta.com/imagem_encarte/pg04.jpg",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-25"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Alcatra com Maminha Peça Inteira kg",
-   "preco": 39.98,
-   "validade": "2026-12-31",
-   "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
-   "vistoEm": "2026-12-30",
-   "desde": "2026-12-30"
   },
   {
    "mercadoId": "rede-economia",
@@ -1854,8 +1844,8 @@
    "preco": 69.9,
    "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
-   "vistoEm": "2026-12-30",
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Capa-de-quinta.jpeg",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1864,8 +1854,8 @@
    "preco": 59.9,
    "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
-   "vistoEm": "2026-12-30",
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Capa-de-quinta.jpeg",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-26"
   },
   {
@@ -1874,8 +1864,8 @@
    "preco": 14.98,
    "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
-   "vistoEm": "2026-12-30",
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Capa-de-quinta.jpeg",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-28"
   },
   {
@@ -1884,8 +1874,8 @@
    "preco": 42.9,
    "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
-   "vistoEm": "2026-12-30",
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Capa-de-quinta.jpeg",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1896,8 +1886,8 @@
    "clube": "Clube Redeconomia",
    "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
-   "vistoEm": "2026-12-30",
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Capa-de-quinta.jpeg",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-28"
   },
   {
@@ -1906,8 +1896,8 @@
    "preco": 5.99,
    "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
-   "vistoEm": "2026-12-30",
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Capa-de-quinta.jpeg",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -1916,8 +1906,8 @@
    "preco": 4.99,
    "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
-   "vistoEm": "2026-12-30",
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Capa-de-quinta.jpeg",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-26"
   },
   {
@@ -1926,70 +1916,70 @@
    "preco": 4.59,
    "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Caapa-31.12.jpeg",
-   "vistoEm": "2026-12-30",
+   "fonte": "https://www.redeconomia.com.br/wp-content/uploads/2026/12/Capa-de-quinta.jpeg",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-26"
   },
   {
    "mercadoId": "atacadao",
-   "nome": "Ovo Branco Grande Bandeja com 30 unidades",
-   "preco": 15.7,
-   "precoClube": 12.9,
+   "nome": "Limão-taiti Quilo",
+   "preco": 5.99,
+   "precoClube": 4.99,
    "clube": "Meu Atacadão",
-   "validade": "2026-12-30",
+   "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=156CNisP76IcJIxIX_MDx6fVMpCIb0NY0",
-   "vistoEm": "2026-12-30",
-   "desde": "2026-12-30"
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1S6m9pL47ycaWy1BASLP17zgNcjLDimKD",
+   "vistoEm": "2026-12-31",
+   "desde": "2026-12-31"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Picanha Suína Aurora/Frimesa/Lar Congelada Preço por quilo na peça",
+   "preco": 24.9,
+   "validade": "2026-12-31",
+   "conferir": false,
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1S6m9pL47ycaWy1BASLP17zgNcjLDimKD",
+   "vistoEm": "2026-12-31",
+   "desde": "2026-12-31"
   },
   {
    "mercadoId": "atacadao",
    "nome": "Carne Bovina Contra Filé Friboi Resfriada Preço por quilo na peça",
    "preco": 47.9,
-   "validade": "2026-12-30",
+   "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=156CNisP76IcJIxIX_MDx6fVMpCIb0NY0",
-   "vistoEm": "2026-12-30",
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1S6m9pL47ycaWy1BASLP17zgNcjLDimKD",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
    "mercadoId": "atacadao",
-   "nome": "Açúcar Refinado Guarani Pacote com 1kg",
-   "preco": 3.85,
-   "validade": "2026-12-30",
+   "nome": "Energético Baly Vários sabores Pet com 2L",
+   "preco": 7.99,
+   "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=156CNisP76IcJIxIX_MDx6fVMpCIb0NY0",
-   "vistoEm": "2026-12-30",
-   "desde": "2026-12-30"
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1S6m9pL47ycaWy1BASLP17zgNcjLDimKD",
+   "vistoEm": "2026-12-31",
+   "desde": "2026-12-31"
   },
   {
    "mercadoId": "atacadao",
    "nome": "Cerveja Brahma Chopp Latão com 550ml",
    "preco": 4.89,
-   "validade": "2026-12-30",
+   "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=156CNisP76IcJIxIX_MDx6fVMpCIb0NY0",
-   "vistoEm": "2026-12-30",
-   "desde": "2026-12-30"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Cerveja Spaten Lata com 473ml",
-   "preco": 5.29,
-   "validade": "2026-12-30",
-   "conferir": false,
-   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=156CNisP76IcJIxIX_MDx6fVMpCIb0NY0",
-   "vistoEm": "2026-12-30",
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1S6m9pL47ycaWy1BASLP17zgNcjLDimKD",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
    "mercadoId": "atacadao",
    "nome": "Cerveja Moema Pilsen Lata com 350ml",
    "preco": 1.99,
-   "validade": "2026-12-30",
+   "validade": "2026-12-31",
    "conferir": false,
-   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=156CNisP76IcJIxIX_MDx6fVMpCIb0NY0",
-   "vistoEm": "2026-12-30",
+   "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1S6m9pL47ycaWy1BASLP17zgNcjLDimKD",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2001,7 +1991,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2013,7 +2003,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2025,7 +2015,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2037,7 +2027,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2049,7 +2039,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2061,7 +2051,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2073,7 +2063,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2085,7 +2075,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2097,7 +2087,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2109,7 +2099,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2121,7 +2111,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2133,7 +2123,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2145,7 +2135,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2157,7 +2147,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2169,7 +2159,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2181,7 +2171,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2193,7 +2183,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2205,7 +2195,7 @@
    "validade": "2027-01-04",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1Dy2fuLT9qsp8X02Mi0Ld8fUV5-NpOn_W",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2215,7 +2205,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2225,7 +2215,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2235,7 +2225,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2245,7 +2235,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2255,7 +2245,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2265,7 +2255,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2275,7 +2265,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2285,7 +2275,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2295,7 +2285,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2305,7 +2295,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2315,7 +2305,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2325,7 +2315,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2335,7 +2325,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2345,7 +2335,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2355,7 +2345,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   },
   {
@@ -2365,7 +2355,7 @@
    "validade": "2026-12-31",
    "conferir": false,
    "fonte": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/thumbnail/?id=1e_yPSgJatVRkn3tBJZGR-iKUA63yUi30",
-   "vistoEm": "2026-12-30",
+   "vistoEm": "2026-12-31",
    "desde": "2026-12-30"
   }
  ]

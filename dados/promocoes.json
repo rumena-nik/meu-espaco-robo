@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-30T23:09:59.801Z",
+ "atualizadoEm": "2026-12-31T18:25:54.595Z",
  "itens": [
   {
    "mercadoId": "big-oferta",
@@ -30,16 +30,6 @@
    "desde": "2026-12-30",
    "tipo": "baixou",
    "precoCostume": 5.69,
-   "quedaPct": 12
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Linguiça Suína SEARA kg",
-   "preco": 14.98,
-   "validade": "2026-12-31",
-   "desde": "2026-12-28",
-   "tipo": "baixou",
-   "precoCostume": 16.98,
    "quedaPct": 12
   },
   {
@@ -496,28 +486,10 @@
   },
   {
    "mercadoId": "rede-economia",
-   "nome": "Alcatra com Maminha Peça Inteira kg",
-   "preco": 39.98,
-   "validade": "2026-12-31",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "rede-economia",
    "nome": "Picanha PUL Peça kg",
    "preco": 69.9,
    "validade": "2026-12-31",
    "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "rede-economia",
-   "nome": "Espumante Nacional Vero GARIBALDI 750ml",
-   "preco": 33.99,
-   "precoClube": 29.9,
-   "clube": "Clube Redeconomia",
-   "validade": "2026-12-31",
-   "desde": "2026-12-28",
    "tipo": "entrou"
   },
   {
@@ -530,43 +502,43 @@
   },
   {
    "mercadoId": "atacadao",
-   "nome": "Ovo Branco Grande Bandeja com 30 unidades",
-   "preco": 15.7,
-   "precoClube": 12.9,
+   "nome": "Limão-taiti Quilo",
+   "preco": 5.99,
+   "precoClube": 4.99,
    "clube": "Meu Atacadão",
-   "validade": "2026-12-30",
-   "desde": "2026-12-30",
+   "validade": "2026-12-31",
+   "desde": "2026-12-31",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Picanha Suína Aurora/Frimesa/Lar Congelada Preço por quilo na peça",
+   "preco": 24.9,
+   "validade": "2026-12-31",
+   "desde": "2026-12-31",
    "tipo": "entrou"
   },
   {
    "mercadoId": "atacadao",
    "nome": "Carne Bovina Contra Filé Friboi Resfriada Preço por quilo na peça",
    "preco": 47.9,
-   "validade": "2026-12-30",
+   "validade": "2026-12-31",
    "desde": "2026-12-30",
    "tipo": "entrou"
   },
   {
    "mercadoId": "atacadao",
-   "nome": "Açúcar Refinado Guarani Pacote com 1kg",
-   "preco": 3.85,
-   "validade": "2026-12-30",
-   "desde": "2026-12-30",
+   "nome": "Energético Baly Vários sabores Pet com 2L",
+   "preco": 7.99,
+   "validade": "2026-12-31",
+   "desde": "2026-12-31",
    "tipo": "entrou"
   },
   {
    "mercadoId": "atacadao",
    "nome": "Cerveja Brahma Chopp Latão com 550ml",
    "preco": 4.89,
-   "validade": "2026-12-30",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Cerveja Spaten Lata com 473ml",
-   "preco": 5.29,
-   "validade": "2026-12-30",
+   "validade": "2026-12-31",
    "desde": "2026-12-30",
    "tipo": "entrou"
   },
@@ -574,7 +546,7 @@
    "mercadoId": "atacadao",
    "nome": "Cerveja Moema Pilsen Lata com 350ml",
    "preco": 1.99,
-   "validade": "2026-12-30",
+   "validade": "2026-12-31",
    "desde": "2026-12-30",
    "tipo": "entrou"
   },

@@ -6644,7 +6644,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-30"
+  "vistaEm": "2026-12-31"
  },
  "df9c4d2ab06c": {
   "lidaEm": "2026-12-29",
@@ -6944,7 +6944,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-30"
+  "vistaEm": "2026-12-31"
  },
  "72d481ef4f9d": {
   "lidaEm": "2026-12-30",
@@ -7262,7 +7262,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-30"
+  "vistaEm": "2026-12-31"
  },
  "8e94afd2e8bf": {
   "lidaEm": "2026-12-30",
@@ -7628,7 +7628,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-30"
+  "vistaEm": "2026-12-31"
  },
  "2661c8dae956": {
   "lidaEm": "2026-12-30",
@@ -7884,7 +7884,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-30"
+  "vistaEm": "2026-12-31"
  },
  "4b9339f83b29": {
   "lidaEm": "2026-12-30",
@@ -7986,6 +7986,106 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-30"
+  "vistaEm": "2026-12-31"
+ },
+ "1452fdc75bdc": {
+  "lidaEm": "2026-12-31",
+  "itens": [
+   {
+    "nome": "Picanha PUL Peça kg",
+    "preco": 69.9,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Bife Chorizo ou Baby Beef PUL SELECTION Peça kg",
+    "preco": 59.9,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Linguiça Suína SEARA kg",
+    "preco": 14.98,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Espumante CASA PERINI 750ml",
+    "preco": 42.9,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Espumante Nacional Vero GARIBALDI 750ml",
+    "preco": 33.99,
+    "precoClube": 29.9,
+    "clube": "Clube Redeconomia",
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja MICHELOB Long Neck 330ml",
+    "preco": 5.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja SPATEN Latão 473ml",
+    "preco": 4.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja ANTARCTICA Lata 550ml",
+    "preco": 4.59,
+    "validade": "2026-12-31",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-31"
+ },
+ "94064fbd7f14": {
+  "lidaEm": "2026-12-31",
+  "itens": [
+   {
+    "nome": "Limão-taiti Quilo",
+    "preco": 5.99,
+    "precoClube": 4.99,
+    "clube": "Meu Atacadão",
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Picanha Suína Aurora/Frimesa/Lar Congelada Preço por quilo na peça",
+    "preco": 24.9,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Carne Bovina Contra Filé Friboi Resfriada Preço por quilo na peça",
+    "preco": 47.9,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Energético Baly Vários sabores Pet com 2L",
+    "preco": 7.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Brahma Chopp Latão com 550ml",
+    "preco": 4.89,
+    "validade": "2026-12-31",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Moema Pilsen Lata com 350ml",
+    "preco": 1.99,
+    "validade": "2026-12-31",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2026-12-31"
  }
 }
