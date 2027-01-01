@@ -7262,7 +7262,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-31"
+  "vistaEm": "2027-01-01"
  },
  "8e94afd2e8bf": {
   "lidaEm": "2026-12-30",
@@ -7628,7 +7628,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-31"
+  "vistaEm": "2027-01-01"
  },
  "2661c8dae956": {
   "lidaEm": "2026-12-30",
@@ -7884,7 +7884,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2026-12-31"
+  "vistaEm": "2027-01-01"
  },
  "4b9339f83b29": {
   "lidaEm": "2026-12-30",
@@ -8087,5 +8087,257 @@
    }
   ],
   "vistaEm": "2026-12-31"
+ },
+ "cc2a8ba33dde": {
+  "lidaEm": "2027-01-01",
+  "itens": [
+   {
+    "nome": "Pão de Alho Mencucini 300g",
+    "preco": 9.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Batata Bem Brasil 2kg",
+    "preco": 25.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Salsicha Sadia Kg",
+    "preco": 9.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Frango à Passarinho Temperado Lar Pct 700g",
+    "preco": 8.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Coxa e Sobrecoxa c/ Dorso Pct Kg",
+    "preco": 7.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Linguiça Tipo Calabresa Perdigão/ Sadia Kg",
+    "preco": 21.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Filé de Peito de Frango Pct Kg",
+    "preco": 17.29,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Drumete de Frango Pct. Kg",
+    "preco": 13.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Coração de Frango Lar Pct 700g",
+    "preco": 34.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Linguiça de Frango Aurora Kg",
+    "preco": 19.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Linguiça Suína Saudali Kg",
+    "preco": 14.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Bacon Manta Kg",
+    "preco": 24.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Chuleta Suína Temperada Kg",
+    "preco": 16.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Costela Suína Cong. Kg",
+    "preco": 24.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Acém c/ Osso Bovino Kg",
+    "preco": 37.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Lagarto Redondo Bovino Kg",
+    "preco": 48.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Lagarto Plano Bovino Kg",
+    "preco": 48.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Chã Bovina Kg",
+    "preco": 49.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Costela em Tiras Bovina Kg",
+    "preco": 31.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Costela Minga Bovina Kg",
+    "preco": 31.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Ponta de Peito Temperado p/ Churrasco Kg",
+    "preco": 49.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Cupim Bovino Temp. Kg",
+    "preco": 45.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Short Rib Temperado Bovino Kg",
+    "preco": 44.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Fraldinha Bovina Kg",
+    "preco": 49.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Bifão Bovino Temp. p/ Grelha Kg",
+    "preco": 51.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Chuleta Bovina Kg",
+    "preco": 56.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Baby Beef Bovino Kg",
+    "preco": 63.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Bife Ancho Bovino Kg",
+    "preco": 65.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Contra Filé Premium em Tiras Big Oferta Kg",
+    "preco": 65.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Contra Filé Premium Big Oferta Kg",
+    "preco": 65.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Filé Mignon Bovino Kg",
+    "preco": 81.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Picanha Bovina Fresca Kg",
+    "preco": 81.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Fraldinha Valencio Peça Kg",
+    "preco": 51.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Alcatra Bovina Valencio Peça/ Pedaço Kg",
+    "preco": 55.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Contra Filé Trad Valencio Peça/Pedaço Kg",
+    "preco": 57.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Bife de Chorizo Valencio 1998 Peça Kg",
+    "preco": 62.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Picanha Fatiada Valencio Pct Kg",
+    "preco": 59.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Contra Filé Chorizo Pul Selection Peça Kg",
+    "preco": 71.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Baby Beef Pul Selection Minerva Peça Kg",
+    "preco": 69.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Picanha Pul Selection Peça Kg",
+    "preco": 99.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Picanha Pul Minerva Peça Kg",
+    "preco": 84.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2027-01-01"
  }
 }

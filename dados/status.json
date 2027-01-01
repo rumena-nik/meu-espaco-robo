@@ -1,44 +1,44 @@
 {
  "versao": 1,
- "atualizadoEm": "2026-12-31T18:25:54.595Z",
- "dia": "2026-12-31",
+ "atualizadoEm": "2027-01-01T18:44:30.248Z",
+ "dia": "2027-01-01",
  "fontes": {
   "big-oferta": {
-   "ok": true,
-   "imagens": 4,
-   "lidasHoje": 0,
-   "reaproveitadas": 4,
-   "pendentes": 0,
-   "itens": 176,
-   "ultimaColeta": "2026-12-31T18:25:54.595Z",
-   "erros": []
-  },
-  "rede-economia": {
-   "ok": true,
-   "imagens": 1,
-   "lidasHoje": 1,
-   "reaproveitadas": 0,
-   "pendentes": 0,
-   "itens": 8,
-   "ultimaColeta": "2026-12-31T18:25:54.595Z",
-   "erros": []
-  },
-  "atacadao": {
    "ok": true,
    "imagens": 3,
    "lidasHoje": 1,
    "reaproveitadas": 2,
    "pendentes": 0,
-   "itens": 40,
+   "itens": 153,
+   "ultimaColeta": "2027-01-01T18:44:30.248Z",
+   "erros": []
+  },
+  "rede-economia": {
+   "ok": false,
+   "imagens": 0,
+   "lidasHoje": 0,
+   "reaproveitadas": 0,
+   "pendentes": 0,
+   "itens": 0,
    "ultimaColeta": "2026-12-31T18:25:54.595Z",
+   "erros": [
+    "nenhum encarte encontrado na página"
+   ]
+  },
+  "atacadao": {
+   "ok": true,
+   "imagens": 1,
+   "lidasHoje": 0,
+   "reaproveitadas": 1,
+   "pendentes": 0,
+   "itens": 18,
+   "ultimaColeta": "2027-01-01T18:44:30.248Z",
    "erros": []
   },
   "tempo": {
-   "ok": false,
-   "ultimaColeta": "2026-12-30T23:09:59.801Z",
-   "erros": [
-    "tempo 429"
-   ]
+   "ok": true,
+   "ultimaColeta": "2027-01-01T18:44:30.248Z",
+   "erros": []
   }
  }
 }
