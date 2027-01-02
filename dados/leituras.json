@@ -7262,7 +7262,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2027-01-01"
+  "vistaEm": "2027-01-02"
  },
  "8e94afd2e8bf": {
   "lidaEm": "2026-12-30",
@@ -7628,7 +7628,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2027-01-01"
+  "vistaEm": "2027-01-02"
  },
  "2661c8dae956": {
   "lidaEm": "2026-12-30",
@@ -7884,7 +7884,7 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2027-01-01"
+  "vistaEm": "2027-01-02"
  },
  "4b9339f83b29": {
   "lidaEm": "2026-12-30",
@@ -8338,6 +8338,102 @@
     "conferir": false
    }
   ],
-  "vistaEm": "2027-01-01"
+  "vistaEm": "2027-01-02"
+ },
+ "ce47727b580b": {
+  "lidaEm": "2027-01-02",
+  "itens": [
+   {
+    "nome": "Arroz Branco TIO MINGOTE 5kg",
+    "preco": 21.95,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Maionese HELLMANN'S 500g",
+    "preco": 9.98,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Contrafilé Peça kg",
+    "preco": 49.98,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Linguiça Suína SEARA kg",
+    "preco": 14.98,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Coxinha da Asa de Frango Congelada kg",
+    "preco": 11.98,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Filé de Peito de Frango LAR Bandeja 1kg",
+    "preco": 16.98,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja MICHELOB Long Neck 330ml",
+    "preco": 5.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja SPATEN Latão 473ml",
+    "preco": 4.99,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja ANTARCTICA Lata 550ml",
+    "preco": 4.59,
+    "validade": "2027-01-03",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2027-01-02"
+ },
+ "4888ad577093": {
+  "lidaEm": "2027-01-02",
+  "itens": [
+   {
+    "nome": "Ovo Branco Grande Bandeja com 30 unidades",
+    "preco": 14.9,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Carne Bovina Assado de Forno/ Cozido ao Molho/ Carne de Panela Friboi Resfriada kg",
+    "preco": 24.9,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Refresco Líquido Ativ/Lalita Vários sabores Pet com 2L",
+    "preco": 4.79,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Brahma Chopp Latão com 550ml",
+    "preco": 4.89,
+    "validade": "2027-01-03",
+    "conferir": false
+   },
+   {
+    "nome": "Cerveja Antarctica Pilsen Lata com 550ml",
+    "preco": 4.59,
+    "validade": "2027-01-03",
+    "conferir": false
+   }
+  ],
+  "vistaEm": "2027-01-02"
  }
 }

@@ -1,96 +1,16 @@
 {
  "versao": 1,
- "atualizadoEm": "2027-01-01T18:44:30.248Z",
+ "atualizadoEm": "2027-01-02T17:16:53.779Z",
  "itens": [
   {
-   "mercadoId": "big-oferta",
-   "nome": "Cerveja Heineken Latão 473ml",
-   "preco": 4.99,
+   "mercadoId": "rede-economia",
+   "nome": "Linguiça Suína SEARA kg",
+   "preco": 14.98,
    "validade": "2027-01-03",
-   "desde": "2026-12-30",
+   "desde": "2027-01-02",
    "tipo": "baixou",
-   "precoCostume": 5.69,
+   "precoCostume": 16.98,
    "quedaPct": 12
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Grão de Bico Rosa 500g",
-   "preco": 5.59,
-   "validade": "2027-01-03",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Panetone Bauducco 400g Natural",
-   "preco": 19.99,
-   "validade": "2027-01-03",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Matte Leão/ Ice Tea 1,5L",
-   "preco": 7.99,
-   "validade": "2027-01-03",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Arroz Granjeiro Branco Tipo1 5kg",
-   "preco": 24.99,
-   "validade": "2027-01-03",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Tapioca Rosa 500g",
-   "preco": 4.89,
-   "validade": "2027-01-03",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Leite em Pó Int. Mimo 400g Sch",
-   "preco": 13.99,
-   "validade": "2027-01-03",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Bisc Marilan 300g (Exceto Maizena F. c/ Far., Láctea e Fern. Natural)",
-   "preco": 4.99,
-   "validade": "2027-01-03",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Kit UAU Claro Ativo 500ml (2 Cloro Ativo + 1 Multiuso)",
-   "preco": 10.99,
-   "validade": "2027-01-03",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Cr Dental Oral B 4 em 1 70g",
-   "preco": 2.69,
-   "validade": "2027-01-03",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "big-oferta",
-   "nome": "Hidratante Nivea 200ml (S. Milk/C In/Ext. P. Est. Seca/L. Express/P. Negra)",
-   "preco": 12.99,
-   "validade": "2027-01-03",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
   },
   {
    "mercadoId": "big-oferta",
@@ -277,133 +197,99 @@
    "tipo": "entrou"
   },
   {
-   "mercadoId": "atacadao",
-   "nome": "Filé de Peixe Tilápia Copacol/ Aurora Congelado Pacote com 800g",
-   "preco": 34.9,
-   "precoClube": 32.9,
-   "clube": "APP",
-   "validade": "2027-01-04",
-   "desde": "2026-12-30",
+   "mercadoId": "rede-economia",
+   "nome": "Arroz Branco TIO MINGOTE 5kg",
+   "preco": 21.95,
+   "validade": "2027-01-03",
+   "desde": "2027-01-02",
    "tipo": "entrou"
   },
   {
-   "mercadoId": "atacadao",
-   "nome": "Queijo Mussarela Porto Alegre F4 Preço por quilo na peça",
-   "preco": 32.99,
-   "precoClube": 31.99,
-   "clube": "APP",
-   "validade": "2027-01-04",
-   "desde": "2026-12-30",
+   "mercadoId": "rede-economia",
+   "nome": "Maionese HELLMANN'S 500g",
+   "preco": 9.98,
+   "validade": "2027-01-03",
+   "desde": "2027-01-02",
    "tipo": "entrou"
   },
   {
-   "mercadoId": "atacadao",
-   "nome": "Filezinho Sassami Copacol Congelado Pacote com 1kg",
-   "preco": 16.99,
-   "precoClube": 14.95,
-   "clube": "APP",
-   "validade": "2027-01-04",
-   "desde": "2026-12-30",
+   "mercadoId": "rede-economia",
+   "nome": "Contrafilé Peça kg",
+   "preco": 49.98,
+   "validade": "2027-01-03",
+   "desde": "2027-01-02",
    "tipo": "entrou"
   },
   {
-   "mercadoId": "atacadao",
-   "nome": "Macarrão de Sêmola Bertani Espaguete Pacote com 1kg",
-   "preco": 4.19,
-   "precoClube": 3.89,
-   "clube": "APP",
-   "validade": "2027-01-04",
-   "desde": "2026-12-30",
+   "mercadoId": "rede-economia",
+   "nome": "Coxinha da Asa de Frango Congelada kg",
+   "preco": 11.98,
+   "validade": "2027-01-03",
+   "desde": "2027-01-02",
    "tipo": "entrou"
   },
   {
-   "mercadoId": "atacadao",
-   "nome": "Sal Pirâmide Moído - Iodado Pacote com 1kg",
-   "preco": 2.19,
-   "precoClube": 1.99,
-   "clube": "APP",
-   "validade": "2027-01-04",
-   "desde": "2026-12-30",
+   "mercadoId": "rede-economia",
+   "nome": "Filé de Peito de Frango LAR Bandeja 1kg",
+   "preco": 16.98,
+   "validade": "2027-01-03",
+   "desde": "2027-01-02",
    "tipo": "entrou"
   },
   {
-   "mercadoId": "atacadao",
-   "nome": "Vinagre de Álcool Único Colorido Pat com 750ml",
-   "preco": 2.19,
-   "precoClube": 1.99,
-   "clube": "APP",
-   "validade": "2027-01-04",
-   "desde": "2026-12-30",
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja MICHELOB Long Neck 330ml",
+   "preco": 5.99,
+   "validade": "2027-01-03",
+   "desde": "2027-01-02",
    "tipo": "entrou"
   },
   {
-   "mercadoId": "atacadao",
-   "nome": "Cerveja Amstel Lata com 269ml",
-   "preco": 3.19,
-   "precoClube": 2.99,
-   "clube": "APP",
-   "validade": "2027-01-04",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Sidra sem Álcool Cereser Vários tipos Garrafa com 660ml",
-   "preco": 14.9,
-   "precoClube": 11.99,
-   "clube": "APP",
-   "validade": "2027-01-04",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Whisky White Horse Garrafa com 1L",
-   "preco": 79.9,
-   "precoClube": 69.9,
-   "clube": "APP",
-   "validade": "2027-01-04",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Amaciante para Roupas Urca Brisa Bombora com 5L",
-   "preco": 11.75,
-   "precoClube": 10.75,
-   "clube": "APP",
-   "validade": "2027-01-04",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Lava Roupas em Pó Urca Pacota com 4kg",
-   "preco": 18.98,
-   "precoClube": 17.98,
-   "clube": "APP",
-   "validade": "2027-01-04",
-   "desde": "2026-12-30",
-   "tipo": "entrou"
-  },
-  {
-   "mercadoId": "atacadao",
-   "nome": "Batata Bolinha/Cebola para Conserva Quilo",
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja SPATEN Latão 473ml",
    "preco": 4.99,
-   "precoClube": 3.99,
-   "clube": "APP",
-   "validade": "2027-01-04",
-   "desde": "2026-12-30",
+   "validade": "2027-01-03",
+   "desde": "2027-01-02",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "rede-economia",
+   "nome": "Cerveja ANTARCTICA Lata 550ml",
+   "preco": 4.59,
+   "validade": "2027-01-03",
+   "desde": "2027-01-02",
    "tipo": "entrou"
   },
   {
    "mercadoId": "atacadao",
-   "nome": "Abacaxi Unidade",
-   "preco": 7.9,
-   "precoClube": 6.9,
-   "clube": "APP",
-   "validade": "2027-01-04",
-   "desde": "2026-12-30",
+   "nome": "Carne Bovina Assado de Forno/ Cozido ao Molho/ Carne de Panela Friboi Resfriada kg",
+   "preco": 24.9,
+   "validade": "2027-01-03",
+   "desde": "2027-01-02",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Refresco Líquido Ativ/Lalita Vários sabores Pet com 2L",
+   "preco": 4.79,
+   "validade": "2027-01-03",
+   "desde": "2027-01-02",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Cerveja Brahma Chopp Latão com 550ml",
+   "preco": 4.89,
+   "validade": "2027-01-03",
+   "desde": "2027-01-02",
+   "tipo": "entrou"
+  },
+  {
+   "mercadoId": "atacadao",
+   "nome": "Cerveja Antarctica Pilsen Lata com 550ml",
+   "preco": 4.59,
+   "validade": "2027-01-03",
+   "desde": "2027-01-02",
    "tipo": "entrou"
   }
  ]
